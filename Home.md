@@ -1,1 +1,6 @@
-Welcome to the fundamental-ngx wiki!
+Roadmap and future features:
+* implement and support the new component(s) from fundamental-ui v. 1.1 (date picker components and the refactored menus)
+* focus on drag and drop functionality (especially for the table)
+* create a demo application
+* create some 'how-to' and tutorial documents
+* record some 'how-to' video
