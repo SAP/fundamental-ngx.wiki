@@ -4,3 +4,4 @@ Roadmap and future features:
 * create a demo application
 * create some 'how-to' and tutorial documents
 * record some 'how-to' video
+* discuss the lack of responsiveness with fundamental-ui team
