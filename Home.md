@@ -1,6 +1,6 @@
-Roadmap and future features:
+# Roadmap and future features:
 
-July 18 - August 1, 2018
+### July 18 - August 1, 2018
 We will focus on the topics below:
 * simplify, document, and improve
 * implement and support the new component(s) from fundamental-ui v. 1.1 (date picker and popover components and the refactored menus)
