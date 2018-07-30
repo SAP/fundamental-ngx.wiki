@@ -1,0 +1,1 @@
+The goal of this wiki is document in details each change that bring breaking API.
