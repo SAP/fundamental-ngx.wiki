@@ -11,3 +11,11 @@ We will focus on the topics below:
 * record some 'how-to' video
 * discuss the lack of responsiveness with fundamental-ui team
 * implement proper modal functionality
+
+Topics
+* Video and how-to documents
+** create a new component - steps, testing, documentation,
+** extend an existing component - steps, documentation
+* CLI
+** tooling for component generation & documentation
+* SAP WebIDE integration
