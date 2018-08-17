@@ -19,3 +19,8 @@ Topics
 * CLI
 * * tooling for component generation & documentation
 * SAP WebIDE integration
+* Integration with SAP Cloud Platform
+* Components Keyboard support
+* Drag and Drop Functionality
+* Table features - #1
+
