@@ -15,6 +15,7 @@ We will focus on the topics below:
 # Future Topics ( **Q3'18, Q4'18, Q1'19...**)
 * Documentation, simplifying the components, improvements - **all the time**
 * Responsiveness **Q3-Q4**
+* * Mobile Support **Q4**
 * Video and how-to documents **Q3-Q4**
 * * create a new component - steps, testing, documentation,
 * * extend an existing component - steps, documentation
