@@ -14,8 +14,8 @@ We will focus on the topics below:
 
 Topics
 * Video and how-to documents
-** create a new component - steps, testing, documentation,
-** extend an existing component - steps, documentation
+* * create a new component - steps, testing, documentation,
+* * extend an existing component - steps, documentation
 * CLI
-** tooling for component generation & documentation
+* * tooling for component generation & documentation
 * SAP WebIDE integration
