@@ -12,23 +12,24 @@ We will focus on the topics below:
 * discuss the lack of responsiveness with fundamental-ui team
 * implement proper modal functionality
 
-Future Topics ( Q3'18, Q4'18, Q1'19...)
+# Future Topics ( **Q3'18, Q4'18, Q1'19...**)
 * Documentation, simplifying the components, improvements - **all the time**
-* Responsiveness Q3-Q4
-* Video and how-to documents Q3-Q4
+* Responsiveness **Q3-Q4**
+* Video and how-to documents **Q3-Q4**
 * * create a new component - steps, testing, documentation,
 * * extend an existing component - steps, documentation
-* CLI - Q4
+* CLI - **Q4**
 * * tooling for component generation & documentation
-* SAP WebIDE integration - Q4
-* Integration with SAP Cloud Platform - Q4
-* Components Keyboard support - Q3,Q4,Q1
-* Drag and Drop Functionality - Q4
-* Table features - #1 - Q1
+* SAP WebIDE integration - **Q4**
+* Integration with SAP Cloud Platform - **Q4**
+* Components Keyboard support - **Q3, Q4, Q1**
+* Drag and Drop Functionality - **Q4**
+* Table features - #1 - **Q1**
 * Demo Application(s) - **all the time**
-* Modular component styling imports - Q3
-* Online code-sharing tool - Q1
+* Modular component styling imports - **Q3**
+* Online code-sharing tool - **Q1**
 * More Components - **all the time**
-* Performance improvements Q4
+* Performance improvements **Q4**
+* Meetups in SAP's offices - **Q4, Q1**
 
 
