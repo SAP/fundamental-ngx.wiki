@@ -23,4 +23,7 @@ Topics
 * Components Keyboard support
 * Drag and Drop Functionality
 * Table features - #1
+* Demo Application(s)
+* Modular component styling imports
+* Online code-sharing tool
 
