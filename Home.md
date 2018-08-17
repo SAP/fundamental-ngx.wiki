@@ -13,22 +13,22 @@ We will focus on the topics below:
 * implement proper modal functionality
 
 Future Topics ( Q3'18, Q4'18, Q1'19...)
-* Documentation, simplifying the components, improvements
-* Responsiveness 
-* Video and how-to documents
+* Documentation, simplifying the components, improvements - **all the time**
+* Responsiveness Q3-Q4
+* Video and how-to documents Q3-Q4
 * * create a new component - steps, testing, documentation,
 * * extend an existing component - steps, documentation
-* CLI
+* CLI - Q4
 * * tooling for component generation & documentation
-* SAP WebIDE integration
-* Integration with SAP Cloud Platform
-* Components Keyboard support
-* Drag and Drop Functionality
-* Table features - #1
-* Demo Application(s)
-* Modular component styling imports
-* Online code-sharing tool
-* More Components
-* Performance improvements
+* SAP WebIDE integration - Q4
+* Integration with SAP Cloud Platform - Q4
+* Components Keyboard support - Q3,Q4,Q1
+* Drag and Drop Functionality - Q4
+* Table features - #1 - Q1
+* Demo Application(s) - **all the time**
+* Modular component styling imports - Q3
+* Online code-sharing tool - Q1
+* More Components - **all the time**
+* Performance improvements Q4
 
 
