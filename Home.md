@@ -12,7 +12,8 @@ We will focus on the topics below:
 * discuss the lack of responsiveness with fundamental-ui team
 * implement proper modal functionality
 
-Topics
+Future Topics ( Q3'18, Q4'18, Q1'19...)
+* Documentation, simplifying the components, improvements
 * Responsiveness 
 * Video and how-to documents
 * * create a new component - steps, testing, documentation,
@@ -28,5 +29,6 @@ Topics
 * Modular component styling imports
 * Online code-sharing tool
 * More Components
+* Performance improvements
 
 
