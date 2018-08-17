@@ -13,6 +13,7 @@ We will focus on the topics below:
 * implement proper modal functionality
 
 Topics
+* Responsiveness 
 * Video and how-to documents
 * * create a new component - steps, testing, documentation,
 * * extend an existing component - steps, documentation
@@ -26,4 +27,6 @@ Topics
 * Demo Application(s)
 * Modular component styling imports
 * Online code-sharing tool
+* More Components
+
 
