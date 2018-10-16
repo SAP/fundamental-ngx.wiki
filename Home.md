@@ -17,7 +17,7 @@
    - unit test for the current set of components
    - implement fundamental-ui v. 1.2 components
    - directionality ( right to left) - depends on fundamental-ui
-   - review properties' names - try to use common terms and naming
+   - review properties' names - try to use common terms, naming, vocabulary
    - documentation improvements;  - documentation for developers
        - record video
            - how to create a new component(including unit testing)
