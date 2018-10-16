@@ -11,7 +11,7 @@
 
 # Versions Plan - draft
 * v. 1.0 - target Q1/19
-   - CI/CD
+   - CI/CD - Travis
    - review components and decide whether to have experimental (add experimental set of components)
    - accessibility(keyboard support) for most of the components we have delivered
    - unit test for the current set of components
