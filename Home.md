@@ -23,6 +23,7 @@
            - how to create a new component(including unit testing)
            - how to extend a component
            - how to implement the keyboard support
+  - DEMO prep
 * v. 1.1 - target Q1-Q2/19
    - import styling within the components
    - accessibility(screen reader) for most of the components we have delivered
