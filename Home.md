@@ -31,6 +31,6 @@
    - CLI - tooling for component generation & documentation
    - drag-and-drop v.1
 * Beyond
-** Templates and Pages
+   - Templates and Pages
 
 
