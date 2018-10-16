@@ -34,3 +34,25 @@ We will focus on the topics below:
 * Meetups in SAP's offices - **Q4, Q1**
 
 
+- v. 1.0 - Q1/19
+   - CI/CD
+   - review components and decide whether to have experimental (add experimental set of components)
+   - accessibility(keyboard support) for most of the components we have delivered
+   - unit test for the current set of components
+   - implement fundamental-ui v. 1.2 components
+   - directionality ( right to left) - depends on fundamental-ui
+   - documentation improvements;  - documentation for developers
+       - record video
+           - how to create a new component(including unit testing)
+           - how to extend a component
+           - how to implement the keyboard support
+- v. 1.1 - Q1-Q2/19
+   - import styling within the components
+   - accessibility(screen reader) for most of the components we have delivered
+   - remove dependencies - e.g. ng-bootstrap
+   - responsive support(mobile and tablet support) - depend on fundamental-ui
+   - implement fundamental-ui 1.2+  version
+   - CLI - tooling for component generation & documentation
+   - drag-and-drop v.1
+
+
