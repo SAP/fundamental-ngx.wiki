@@ -30,5 +30,7 @@
    - implement fundamental-ui 1.2+  version
    - CLI - tooling for component generation & documentation
    - drag-and-drop v.1
+* Beyond
+** Templates and Pages
 
 
