@@ -22,7 +22,7 @@ onDismiss: EventEmitter<undefined> = new EventEmitter<undefined>();
 
 Private properties do not need to be documented.
 
-Properties that are not private nor inputs/outputs should be documented.
+Properties that are not private nor inputs/outputs should be documented, unless they should not be used by the user.
 
 ## Functions
 Functions should be documented if they are not private.
