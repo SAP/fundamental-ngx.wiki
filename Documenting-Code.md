@@ -39,6 +39,17 @@ public open(content: TemplateRef<any> | Type<any> | string, alertConfig: AlertCo
 }
 ```
 
+## Lifecycle Hooks
+Documenting hooks serves no purpose to the user. These should be tagged with `@hidden` unless they can be shown to be useful to a user of the library.
+
+```typescript
+/** @hidden */
+ngOnInit(): void {
+    ...
+    ...
+}
+```
+
 ## Classes
 Classes should be given a quick explanation with any relevant information the user would need.
 
@@ -81,6 +92,13 @@ export class ModalTitleDirective {
 Functions or properties that the user will not use should be tagged as `@hidden` if they are not private. 
 
 In particular, for Angular, constructors do need bring anything useful to a documentation. As such, it is better to tag them as hidden.
+
+```typescript
+/** @hidden */
+constructor(private elRef: ElementRef) {}
+```
+
+HostBindings are equivalently useless to document, generally. There are exceptions here of course.
 
 ```typescript
 /** @hidden */
