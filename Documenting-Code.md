@@ -1,4 +1,3 @@
-# Documentation Syntax
 The list of accepted tags and formats can be found [here](https://typedoc.org/guides/doccomments/). The following guide consists of examples in documenting different scenarios.
 
 For development, you will need to run `npm run compile-typedoc` to see the API files. They are not hot-reloaded.
