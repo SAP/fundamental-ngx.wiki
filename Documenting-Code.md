@@ -5,16 +5,16 @@ For development, you will need to run `npm run compile-typedoc` to see the API f
 ## Properties
 Inputs, outputs and other flags/variables should be documented in a uniform fashion. Typically, one line is enough for these.
 
-**Inputs** should be tagged as such.
+**Inputs** should always be documented.
 ```typescript
-/** @Input Whether the alert is dismissible. */
+/** Whether the alert is dismissible. */
 @Input()
 dismissible: boolean = true;
 ```
 
-**Outputs** should be tagged as such.
+**Outputs** should always be documented.
 ```typescript
-/** @Output Event fired when the alert is dismissed. */
+/** Event fired when the alert is dismissed. */
 @Output()
 onDismiss: EventEmitter<undefined> = new EventEmitter<undefined>();
 ```
