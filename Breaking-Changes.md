@@ -1,8 +1,7 @@
-The goal of this wiki is document in details each change that bring breaking API.
+The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature version bumps, independent pages will be setup and linked here.
 
-### Version 0.0.11-beta breaking changes:
-* fd-button input `type` has been renamed to input `fdType` so it doesn't interfere with the native button attribute `input` with values like `submit` or `button`. If you want to create a `primary` button then you can write:
-
-`
-<button fd-button [fdType]="'primary'">My primary button</button>
-`
+### [0.5.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.5.0-Breaking-Changes)
+* Form label component is now a directive.
+* Form legend component is now a directive.
+* Panel title component is now a directive.
+* Calendar mondayStartOfWeek input is now startingDayOfWeek number input.
