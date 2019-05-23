@@ -1,5 +1,10 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be setup and linked here to provide more details for the upgrading process.
 
+### 0.5.1 Breaking Changes
+* Table component is now a directive.
+
+***
+
 ### [0.5.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.5.0-Breaking-Changes)
 * Action bar title component is now a directive.
 * Button state input has been removed.
