@@ -2,6 +2,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### 0.5.3 Breaking Changes
 * Arrow input on both popover directive and component is now noArrow and requires the reverse of what it did before. Done to conform to other fundamental libraries and popper.js itself.
+* List is now a directive which can be applied to a ul or ol element.
 
 ### 0.5.1 Breaking Changes
 * Table component is now a directive.
