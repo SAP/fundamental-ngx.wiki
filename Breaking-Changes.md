@@ -1,5 +1,8 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be setup and linked here to provide more details for the upgrading process.
 
+### [0.7.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.7.0-Breaking-Changes)
+* isStatusLabel label input is now a directive called status-label.
+
 ### [0.6.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.6.0-Breaking-Changes)
 * Arrow input on both popover directive and component is now noArrow and requires the reverse of what it did before. Done to conform to other fundamental libraries and popper.js itself.
 * List is now a directive which can be applied to a ul or ol element.
