@@ -2,6 +2,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.7.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.7.0-Breaking-Changes) [In Development]
 * isStatusLabel label input is now a directive called fd-status-label.
+* Some side navigation components are now directives.
 
 ### [0.6.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.6.0-Breaking-Changes)
 * Arrow input on both popover directive and component is now noArrow and requires the reverse of what it did before. Done to conform to other fundamental libraries and popper.js itself.
