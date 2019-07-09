@@ -1,6 +1,12 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be setup and linked here to provide more details for the upgrading process.
 
-### [0.7.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.7.0-Breaking-Changes) [In Development]
+### [0.8.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.8.0-Breaking-Changes) [In Development]
+* Search input is now deprecated. 
+* Search input highlight is now called highlighting.
+* Renamed combobox input to combobox.
+* Combobox highlight input is now called highlighting.
+
+### [0.7.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.7.0-Breaking-Changes)
 * isStatusLabel label input is now a directive called fd-status-label.
 * Some side navigation components are now directives.
 
