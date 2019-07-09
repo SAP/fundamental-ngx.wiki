@@ -5,6 +5,7 @@ The goal of this page is to document all the breaking changes that take place in
 * Search input highlight is now called highlighting.
 * Renamed combobox input to combobox.
 * Combobox highlight input is now called highlighting.
+* Combobox no longer comes with the 'add new item' functionality. It can be implemented by the user, however.
 
 ### [0.7.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.7.0-Breaking-Changes)
 * isStatusLabel label input is now a directive called fd-status-label.
