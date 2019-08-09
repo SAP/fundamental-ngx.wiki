@@ -13,7 +13,9 @@
 * Refactor, Check: https://github.com/SAP/fundamental-ngx/wiki/0.9.0-Breaking-Changes
 ### 5. Menu Component
 * Add separated service responsible for keyboard support
-### 6. Time
+### 6. Shellbar
+* Add Option to close popover after any option selection on `fd-shellbar-actions`
+### 7. Time
 * Refactor, remove useless variables.
 * Add possibility of changing the name of the meridian modifier by providing service.
 * Add possibility of changing the name of placeholders by providing service.
