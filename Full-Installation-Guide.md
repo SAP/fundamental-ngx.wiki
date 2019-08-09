@@ -1,4 +1,4 @@
-## 0.9.0 only.
+**Note that this document concerns version 0.9.0 only.**
 
 For an existing Angular application,
 
