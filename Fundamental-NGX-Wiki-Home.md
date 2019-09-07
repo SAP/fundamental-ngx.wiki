@@ -1,3 +1,6 @@
+## Installation Guides
+* [Full Installation Guide](https://github.com/SAP/fundamental-ngx/wiki/Full-Installation-Guide)
+
 ## Breaking Changes
 * Breaking Changes [overview](https://github.com/SAP/fundamental-ngx/wiki/Breaking-Changes)
 * version 0.9 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.9.0-Breaking-Changes)
