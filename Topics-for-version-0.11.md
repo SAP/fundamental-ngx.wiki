@@ -26,5 +26,5 @@
 * Options for communications
   * create short video explaining the changes
   * organize a special demo
-  * wiki/email/blog
+  * wiki/email/blog/social media
   * CoP
