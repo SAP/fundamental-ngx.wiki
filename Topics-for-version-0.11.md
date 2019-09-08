@@ -1,7 +1,12 @@
 ## Communication Strategy for all the disruptive changes
-* new package(s) name
-* Angular version support - what will be supported in each version; manage the expectations
-* module name prefix
+* Here are the list of the topics we need to cover
+  * new package(s) name
+  * Angular version support - what will be supported in each version; manage the expectations
+  * module name prefix
+* Options for communications
+  * create short video explaining the changes
+  * organize a special demo
+  * wiki/email/blog
 
 ## Angular 8 Support
 * Define and Implement Strategy for supporting multiple angular versions
