@@ -20,6 +20,8 @@
   * module name prefix
   * self-contained styling from `fundamental-styles`
 * Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
+  * preparing for Ivy - why
+
 
 * Options for communications
   * create short video explaining the changes
