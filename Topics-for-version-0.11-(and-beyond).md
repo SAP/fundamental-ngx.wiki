@@ -5,7 +5,8 @@
 * create an archived branch for Angular 7 and document what the scope of supporting older angular versions
   * maybe create and maintain different package for each angular version (e.g.
 
-## Fundamental Styles self-contained files version `0.2`
+## `fundamental-styles` self-contained files version `0.2`
+* issue to track what needs to be done and progress - [#1234](https://github.com/SAP/fundamental-ngx/issues/1234)
 * remove from `angular.json` importing the file `fundamental-styles.min.css`
 * include the corresponding css file in each component/directive
 * update documentation and wiki
