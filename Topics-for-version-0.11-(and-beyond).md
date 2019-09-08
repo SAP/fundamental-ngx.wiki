@@ -38,7 +38,8 @@
   * wiki/email/blog/social media
   * CoP
 
-## Action Items:
+## Action Items/Questions:
+* shall we assign champions per topic?
 * think about which feature should be done in which release
 * Workshop needed - do we need to have a workshop where we would need to brainstorm more(maybe bring Jedrzej in Mtl if possible)
 * Learning needed - are there topics that we need to learn; read; understand more
