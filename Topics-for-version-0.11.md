@@ -1,5 +1,6 @@
 ## Angular 8 Support
 * Define and Implement Strategy for supporting multiple angular versions
+* Test with Ivy enabled
 * create an archived branch for Angular 7 and document what the scope of supporting older angular versions
   * maybe create and maintain different package for each angular version (e.g.
 
