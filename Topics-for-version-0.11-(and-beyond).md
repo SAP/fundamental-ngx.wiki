@@ -34,6 +34,8 @@
   * CoP
 
 ## Action Items:
+* think about which feature should be done in which release
 * Workshop needed - do we need to have a workshop where we would need to brainstorm more
 * Learning needed - are there topics that we need to learn; read; understand more
 * Identify and breakdown tasks
+* Ideas and topics for future releases
