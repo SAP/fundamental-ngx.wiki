@@ -17,6 +17,7 @@
 ## Less Disruptive Features
 * Form controls state support
 * Accessibility
+* Shell-bar and Side Navigation refactoring
 
 ## Communication Strategy for all the disruptive changes
 * Here are the list of the topics we need to cover
