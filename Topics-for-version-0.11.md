@@ -13,6 +13,9 @@
 * prefix each module name with `Fd`
 * document the breaking changes
 
+## Less Disruptive Features
+* Form controls state support
+
 ## Communication Strategy for all the disruptive changes
 * Here are the list of the topics we need to cover
   * new package(s) name/structure
