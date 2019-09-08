@@ -27,6 +27,7 @@
   * module name prefix
   * self-contained styling from `fundamental-styles`
   * theming explained
+  * who should be involved
 * Motivation; Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
   * preparing for Ivy - why
 
