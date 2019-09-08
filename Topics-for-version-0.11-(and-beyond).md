@@ -8,6 +8,7 @@
 * remove from `angular.json` importing the file `fundamental-styles.min.css`
 * include the corresponding css file in each component/directive
 * update documentation and wiki
+* theming support
 
 ## Prefix all the component module names with `Fd`
 * prefix each module name with `Fd`
