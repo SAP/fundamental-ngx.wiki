@@ -1,17 +1,3 @@
-## Communication Strategy for all the disruptive changes
-* Here are the list of the topics we need to cover
-  * new package(s) name
-  * Angular version support - what will be supported in each version; manage the expectations
-  * module name prefix
-  * self-contained styling from `fundamental-styles`
-* Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
-
-* Options for communications
-  * create short video explaining the changes
-  * organize a special demo
-  * wiki/email/blog
-  * CoP
-
 ## Angular 8 Support
 * Define and Implement Strategy for supporting multiple angular versions
 * create an archived branch for Angular 7 and document what the scope of supporting older angular versions
@@ -25,3 +11,17 @@
 ## Prefix all the component module names with `Fd`
 * prefix each module name with `Fd`
 * document the breaking changes
+
+## Communication Strategy for all the disruptive changes
+* Here are the list of the topics we need to cover
+  * new package(s) name
+  * Angular version support - what will be supported in each version; manage the expectations
+  * module name prefix
+  * self-contained styling from `fundamental-styles`
+* Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
+
+* Options for communications
+  * create short video explaining the changes
+  * organize a special demo
+  * wiki/email/blog
+  * CoP
