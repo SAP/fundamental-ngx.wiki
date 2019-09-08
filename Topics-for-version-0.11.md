@@ -3,10 +3,13 @@
   * new package(s) name
   * Angular version support - what will be supported in each version; manage the expectations
   * module name prefix
+* Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
+
 * Options for communications
   * create short video explaining the changes
   * organize a special demo
   * wiki/email/blog
+  * CoP
 
 ## Angular 8 Support
 * Define and Implement Strategy for supporting multiple angular versions
