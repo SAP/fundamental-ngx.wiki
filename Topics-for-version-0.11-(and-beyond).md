@@ -15,6 +15,7 @@
 
 ## Less Disruptive Features
 * Form controls state support
+* Accessibility
 
 ## Communication Strategy for all the disruptive changes
 * Here are the list of the topics we need to cover
