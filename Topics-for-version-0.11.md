@@ -23,7 +23,7 @@
   * Angular version support - what will be supported in each version; manage the expectations
   * module name prefix
   * self-contained styling from `fundamental-styles`
-* Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
+* Motivation; Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
   * preparing for Ivy - why
 
 
