@@ -26,10 +26,14 @@
 * Motivation; Reasons for doing all the changes - we should try to explain in details why we are doing those; why all this is important;
   * preparing for Ivy - why
 
-
 * Options for communications
   * Review and update documentation
   * create short video explaining the changes
   * organize a special demo
   * wiki/email/blog/social media
   * CoP
+
+## Action Items:
+* Workshop needed - do we need to have a workshop where we would need to brainstorm more
+* Learning needed - are there topics that we need to learn; read; understand more
+* Identify and breakdown tasks
