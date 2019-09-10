@@ -42,7 +42,7 @@
   * CoP
 
 ## Action Items/Questions:
-* shall we assign champions per topic?
+* shall we assign champions per topic? - maybe scrum master can do that?
 * think about which feature should be done in which release
 * Workshop needed - do we need to have a workshop where we would need to brainstorm more(maybe bring Jedrzej in Mtl if possible)
 * Learning needed - are there topics that we need to learn; read; understand more
