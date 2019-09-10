@@ -13,7 +13,7 @@
 * theming support
 
 ## Prefix all the component module names with `Fd`
-* prefix each module name with `Fd`
+* prefix each module (and components) name with `Fd`
 * document the breaking changes
 
 ## Less Disruptive Features
