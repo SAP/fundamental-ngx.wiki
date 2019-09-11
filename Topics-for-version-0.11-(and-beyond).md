@@ -2,12 +2,12 @@
 * Define and Implement Strategy for supporting multiple angular versions
 * Test with [Ivy](https://blog.angular.io/a-plan-for-version-8-0-and-ivy-b3318dfc19f7)(Angular's next-generation compilation and rendering pipeline) enabled
 * pipeline updates
-* create an archived branch for Angular 7 and document what the scope of supporting older angular versions - we can achieve by releasing a minor version with angular 7 and the minor versions after would be supporting angular 8. This will allow us to fix issues the last minor version with angular 7. Examples(it is not final and the example just illustrate the idea:
-  * `@fundamental-ngx/core` 0.10 - last version with Angular 7
-  * `@fundamental-ngx/core` 0.11 - first version with Angular 8
-...
-  * `@fundamental-ngx/core` 0.15 - last version with Angular 8
-  * `@fundamental-ngx/core` 0.16 - first version with Angular 9
+* create dedicated archived branches for older angular versions and 
+  * `@fundamental-ngx/core` 0.10 - last version with Angular 7 - branch `fd-ngx-core-ng7`
+  * `@fundamental-ngx/core` 0.11 - first version with Angular 8 - branch `master`
+  * ...
+  * `@fundamental-ngx/core` 0.15 - last version with Angular 8 - branch `fd-ngx-core-ng8`
+  * `@fundamental-ngx/core` 0.16 - first version with Angular 9 - branch `master`
 
 ## `fundamental-styles` self-contained files version `0.2`
 * issue to track what needs to be done and progress - [#1234](https://github.com/SAP/fundamental-ngx/issues/1234)
