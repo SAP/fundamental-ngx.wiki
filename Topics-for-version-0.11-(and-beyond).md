@@ -42,7 +42,7 @@
   * Review and update documentation
   * create short video explaining the changes
   * organize a special demo
-  * wiki/email/blog/social media
+  * wiki/slack/email/blog/social media
   * CoP
 
 ## Action Items/Questions:
