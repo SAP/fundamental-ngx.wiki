@@ -2,7 +2,8 @@ This document describes some ideas that needs to be applied on `@fundamental-ngx
 
 There are many component on enterprise level that works with large set of data such as:
    - Datatables
-   - InputSearch (Autocomplete)
+   - InputSearch 
+   - ComboBox (Autocomplete)
    - Tree
    - List
    - and much more... 
