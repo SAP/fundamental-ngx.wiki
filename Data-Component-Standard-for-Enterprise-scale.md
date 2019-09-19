@@ -64,7 +64,7 @@ class MySearchPage {
 ```
 
 * Need to introduce complexity into `MySearchPage` component to do different data manipulation. 
-   * this is probably the most naive usage. On application level you don't really want to use users[] directly. 
+   * On application level you don't really want to use users[] directly. 
       **Why** ?
          * When developing our rest services we usually use rxjs to subcribe and manipulate our data but what we don't do is; in most of the cases we dont unsubscribe and release any open subsription. 
    * Developers needs to start adding unessesary logic to handle selection, suggestions, fetch or any CRUD based operation. 
