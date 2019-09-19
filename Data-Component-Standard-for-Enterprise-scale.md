@@ -185,7 +185,7 @@ class MySearchPage {
 And you can end up with something like this:
 
 ```html
-<w-autocomplete placeholder="Search..."  [type]="User" (onSelection)="OnlyInterestedOnSelection($event)">
+<w-autocomplete placeholder="Search..."  [type]="dataType" (onSelection)="OnlyInterestedOnSelection($event)">
 </w-autocomplete >
 ```
 
