@@ -194,7 +194,7 @@ We need to ask:
  * What is the minimum amount of code I need to write to get something working ?
  * How to provide components which can boost productity ? 
 
-We need to start thinking different and each area have different needs....
+
 
 
 
