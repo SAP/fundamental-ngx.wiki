@@ -171,7 +171,7 @@ class MySearchPage {
 }
 ```
 
- We don't have to even deal with `dataSource` in the view, let the component to get its data. 
+ We don't have to even deal with `dataSource` in the view, let the component to get its data directly. 
 
 * Again you can  have your own instance of DataSource or you would use Common one
 * You could provide API for DataSource Registry, where on application level we would configure a mappings
