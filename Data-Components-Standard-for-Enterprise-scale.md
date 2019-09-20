@@ -1,4 +1,4 @@
-This document describes some ideas that needs to be applied on `@fundamental-ngx/platform` level in order to simplify development cycle for accessing the enterprise resources (such data).
+This document describes some methods that needs to be applied on `@fundamental-ngx/platform` level in order to simplify development cycle for accessing the enterprise resources (such data).
 
 There are many component on enterprise level that works with large set of data such as:
    - Datatables
