@@ -68,7 +68,8 @@ class MySearchPage {
 
 * If we look over several view we are duplicating allot of code. 
 * When we use detection strategy `onPush`, we also have to trigger detect changes so our view is aware that our data changed and view needs to be refreshed. 
-* When using **observable** instead passing arrays directly, we let Angular handler all the updates, subsriptions. 
+
+### * When using **observable** instead passing arrays directly, we let Angular handler all the updates, subsriptions for us. It also nicelly work with change detections. 
 
 
 
