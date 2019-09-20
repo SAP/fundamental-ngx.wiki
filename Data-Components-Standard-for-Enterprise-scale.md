@@ -1,4 +1,4 @@
-This document describes data handling method which needs to be applied on `@fundamental-ngx/platform` level in order to simplify development cycle for accessing the enterprise resources (such data).
+This document describes data handling method which needs to be applied on `@fundamental-ngx/platform` level in order to simplify development cycle for accessing the enterprise resources (data).
 
 There are many component on enterprise level that works with large set of data such as:
    - Datatables
