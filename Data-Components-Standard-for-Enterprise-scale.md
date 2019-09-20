@@ -8,7 +8,7 @@ There are many component on enterprise level that works with large set of data s
    - List
    - and much more... 
 
-and for those we need to unify the way we access our data as we leave most of the complex data access or manipulation on application which leads different implementation approaches and allot of duplication. 
+and for these we need to unify the way we access a data. Currenlty we leave most of the complex data access or data manipulation on application developoper which leads different implementation approaches and allot of duplication. 
 
 Regardles whether we work on Front-end or backend the principals are identical, therefore I will try apply some of them in here.
 
