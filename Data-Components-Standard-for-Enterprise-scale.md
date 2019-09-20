@@ -35,7 +35,7 @@ Let's use  component from a libray:
 </w-autocomplete >
 ```
 
-To make it all work application developer needs implement all above handlers and much more:
+Plus implement all above handlers and much more:
 
 ```ts
 
@@ -61,26 +61,26 @@ class MySearchPage {
 }
 ```
 
-* Need to introduce complexity into `MySearchPage` component to do different data manipulation. 
-   * On application level you don't really want to use users[] directly. 
-      **Why** ?
-         * When developing our rest services we usually use rxjs to subcribe and manipulate our data but what we don't do is; in most of the cases we dont unsubscribe and release any open subsription. 
+* We are introducing a complexity into `MySearchPage` component to do different data manipulation. 
+   * On application level you don't really want to use `users[] `directly. 
+         * When developing our rest services we usually use `rxjs` to subcribe and manipulate our data but what we don't do is; in most of the cases we dont unsubscribe and release any open subsription. 
    * Developers needs to start adding unessesary logic to handle selection, suggestions, fetch or any CRUD based operation. 
 
 * If we look over several view we are duplicating allot of code. 
 * When we use detection strategy `onPush`, we also have to trigger detect changes so our view is aware that our data changed and view needs to be refreshed. 
+* When using **observable** instead passing arrays directly, we let Angular handler all the updates, subsriptions. 
 
 
-* We need to start working more with observables and be more reactive that removes above pain !
 
 
 
 # Proposed Solution  
 
-Instead of duplicating all this functionality we need to aggregate and extract as much as common functionality into `DataSources` something we used already 15 years ago. There are certain approches that does not change over time, the only thing that can change how we implement all this. 
-I will use as example **Material Design (CDK)** as I can see they went similar way. 
+Instead of duplicating all this functionality we need to aggregate and extract as much as common functionality into `DataSources` something we used already 15 years ago. These approches does not change over time, the only thing that can change how we implement all this. 
 
-The whole idea is to hide as much as common logic into this Adapter like class and not to worry about this on the application level otherwise we are not simplifiying we are introducing more problem. 
+For the following chapter I will use as example **Material Design (CDK)** as they took similar approach.
+
+The whole idea is to hide as much as common logic into this Adapter like class and not to worry about this on the application level otherwise we are not simplifiying we are introducing more problems. 
 
 
 Let's have a common Interface we can call:
@@ -95,7 +95,9 @@ export interface DataSource<T> {
 }
 ```
 
-Each type of component such Autocomplete, DataTable, List,.. needs to provide its own specific implementation to handle specific usecase. Let's see this pseudo code (based on cdk)
+`Observable<T[]>` is our reactive stream, that changes its content based on what it pushed into it using `.next()`.
+
+Each type of data component such Autocomplete, DataTable, List,.. needs to provide its own specific implementation to handle specific usecase. Let's see this pseudo code (based on cdk)
 
 
 ```ts
@@ -149,7 +151,7 @@ Then on application level we dont really need to do all this heavy lifting and j
 <w-autocomplete placeholder="Search..."  [dataSource]="userSource">
 </w-autocomplete >
 ```
-All this search triggering, input monitoring would happen internally (hidden) and there would be clear interface between data component and `DataSource`. Then our component can be simplified to:
+All these tasks which we had to implement every time we accessed some data (search triggering, input monitoring)  would happen internally (hidden) and there would be clear interface between data component and `DataSource`. Then our component can be simplified to:
 
 
 
@@ -169,7 +171,7 @@ class MySearchPage {
 }
 ```
 
- We don't have to even deal with `dataSource` in the view, let the component to get its data directly. 
+ Maybe we don't really have to deal with `dataSource` in the view, let the component to get its data directly. 
 
 * Again you can  have your own instance of DataSource or you would use Common one
 * You could provide API for DataSource Registry, where on application level we would configure a mappings
@@ -191,7 +193,6 @@ We need to ask:
 
  * What is the minimum amount of code I need to write to get something working ?
  * How to provide components which can boost productity ? 
-
 
 
 
