@@ -24,11 +24,11 @@
 
 ### Attributes:
 
-id==> Holds id of the button component.
-compact==>Holds the value of compact or not it is boolean.
-glyph==>for images
-fdType==> holds 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main' | ''
-options==>'light' | 'emphasized' | '';
+* id==> Holds id of the button component.
+* compact==>Holds the value of compact or not it is boolean.
+* glyph==>for images
+* fdType==> holds 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main' | ''
+* options==>'light' | 'emphasized' | '';
 
 User can enter
 size, onclick events.
