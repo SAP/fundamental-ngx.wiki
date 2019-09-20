@@ -13,7 +13,7 @@ There could be many component on enterprise level that works with large set of d
 and for these we need to unify the way we access a data. Currenlty we leave most of the complex data access or data manipulation on application developer which leads to different implementation approaches and allot of code duplication. 
 
 
-It is common practice when working with different data input sources we try to apply some Design patterns  e.g. `Adapter Pattern` that provides us with guidelines how different interfaces can talk to each other and from here we can derive another pattern so called `Datasource pattern` which is high-level architectural pattern using `adapter pattern` to abstract data and internal resources access (DB calls, Rest calls, domain objects) with a mininal amount a code.
+It is common practice when working with different data input sources we try to apply some Design patterns  e.g. `Adapter Pattern` that provides us with guidelines how different interfaces can talk to each other and from here we can derive another pattern so called `Datasource pattern` which is high-level architectural pattern to abstract data and internal resources access (DB calls, Rest calls, domain objects) with a mininal amount a code.
 
 
 What we want to achive is to define abstract layer where each specific resource needs to implement and move all the related logic into reusable `DataSources`. 
