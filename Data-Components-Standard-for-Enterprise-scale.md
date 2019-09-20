@@ -1,3 +1,5 @@
+# Context
+
 This document describes data handling method which needs to be applied on `@fundamental-ngx/platform` level in order to simplify development cycle for accessing the enterprise resources (data).
 
 There could be many component on enterprise level that works with large set of data such as:
