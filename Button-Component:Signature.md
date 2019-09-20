@@ -1,27 +1,28 @@
-Button component with all attributes and enable mode.
+### Signature:
+**Button component with all attributes and enable mode.**
 
-<fdp-button
-        [id]='id'
-        [compact]='compact' 
-        [glyph]='glyph'
-        [fdType]='fdType'
-        [options]='options'>
-         buttonlabel
-</fdp-button>
+`<fdp-button`
+        `[id]='id'`
+        `[compact]='compact' `
+        `[glyph]='glyph'`
+        `[fdType]='fdType'`
+        `[options]='options'>`
+         `buttonlabel`
+`</fdp-button>`
 
-Button component with all attributes and disable mode.
+**Button component with all attributes and disable mode.**
 
-<fdp-button
-        [id]='id'
-        [compact]='compact' 
-        [glyph]='glyph'
-        [fdType]='fdType'
-        [options]='options' disabled>
-         buttonlabel
-</fdp-button>
+`<fdp-button`
+        `[id]='id'`
+        `[compact]='compact' `
+        `[glyph]='glyph'`
+        `[fdType]='fdType'`
+        `[options]='options' disabled>`
+         `buttonlabel`
+`</fdp-button>`
 
 
-Attributes:
+### Attributes:
 
 id==> Holds id of the button component.
 compact==>Holds the value of compact or not it is boolean.
