@@ -8,14 +8,13 @@ There are many component on enterprise level that works with large set of data s
    - List
    - and much more... 
 
-and for these we need to unify the way we access a data. Currenlty we leave most of the complex data access or data manipulation on application developer which leads different implementation approaches and allot of duplication. 
+and for these we need to unify the way we access a data. Currenlty we leave most of the complex data access or data manipulation on application developer which leads to different implementation approaches and allot of code duplication. 
 
-Regardles whether we work on Front-end or backend the principals are identical, therefore I will try apply some of them in here.
 
 
 # Context
 
-It is common practice when working with different data input sources we use e.g. `Adapter Pattern` that provides us with guidelines how different interfaces can talk to each other but also from here we were able to derive another pattern so called `Datasource pattern` which is high-level architectural pattern using `adapter pattern` and some other ones depending on the usage (Proxy, Interceptor, you name it) to really abstract the way how we access internal resources (DB calls, Rest calls, domain objects) with a mininal amount a code.
+It is common practice when working with different data input sources we try to apply some Design patterns  e.g. `Adapter Pattern` that provides us with guidelines how different interfaces can talk to each other and from here we were able to derive another pattern so called `Datasource pattern` which is high-level architectural pattern using `adapter pattern` and some other ones depending on the usage (Proxy, Interceptor, ...) to really abstract the way how we access internal resources (DB calls, Rest calls, domain objects) with a mininal amount a code.
 
 
 What we want to achive is to define abstract layer where each specific resource needs to implement and move all the related logic into reusable `DataSources`. 
