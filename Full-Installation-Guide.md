@@ -46,8 +46,7 @@ For an existing Angular application,
 
     ```javascript
     import { FundamentalNgxModule } from '@fundamental-ngx/core';
-
-    For versions prior to 0.10 use fundamental-ngx
+    //For versions prior to 0.10 use fundamental-ngx
 
     
     @NgModule({
