@@ -6,9 +6,9 @@ For an existing Angular application,
 
     ```
     npm install --save @fundamental-ngx/core
-    ```
-    For versions prior to 0.10 use fundamental-ngx
+    //For versions prior to 0.10 use fundamental-ngx
 
+    ```
 
 2. **Include Fundamental Styles CSS in the `styles` array of the `angular.json` file.**
 
