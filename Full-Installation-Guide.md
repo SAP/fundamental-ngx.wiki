@@ -5,8 +5,10 @@ For an existing Angular application,
 1. **Install Fundamental-ngx.**
 
     ```
-    npm install --save fundamental-ngx
+    npm install --save @fundamental-ngx/core
     ```
+    For versions prior to 0.10 use fundamental-ngx
+
 
 2. **Include Fundamental Styles CSS in the `styles` array of the `angular.json` file.**
 
@@ -43,7 +45,10 @@ For an existing Angular application,
     To add the entire library, add the following import to your main application module.
 
     ```javascript
-    import { FundamentalNgxModule } from 'fundamental-ngx';
+    import { FundamentalNgxModule } from '@fundamental-ngx/core';
+
+    For versions prior to 0.10 use fundamental-ngx
+
     
     @NgModule({
         ...
@@ -57,7 +62,10 @@ For an existing Angular application,
     For example, to use Toggles, add the following import to your main application module.
 
     ```javascript
-    import { ToggleModule } from 'fundamental-ngx';
+    import { ToggleModule } from '@fundamental-ngx/core';
+
+    //For versions prior to 0.10 use fundamental-ngx
+
     
     @NgModule({
         ...
