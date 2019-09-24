@@ -3,12 +3,12 @@
 
 ```html
 <fdp-button
-        id='id'
-        [compact]='compact' 
+        [size]='size' 
         [glyph]='glyph'
-        [fdType]='fdType'
+        [type]='type'
         (action)='onClicked($event)'
-        [options]='options'>
+        [options]='options'
+        [disabled]='diabled'>
          buttonlabel
 </fdp-button>
 
@@ -17,12 +17,12 @@
 
 ```html
 <fdp-button
-       id='id'
-       [compact]='compact'
+       [size]='size'
        [glyph]='glyph'
-       [fdType]='fdType'
+       [type]='type'
        (action)='onClicked($event)'
-       [options]='options' disabled>
+       [options]='options'
+       [disabled]='diabled'>
       buttonlabel
 </fdp-button>
 ```
