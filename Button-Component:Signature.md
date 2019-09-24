@@ -34,7 +34,7 @@
 * glyph==>for images
 * fdType==> holds 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main' | ''
 * options==>'light' | 'emphasized' | '';
-*disabled==>boolean, if it true then button will be disabled
+* disabled==>boolean, if it true then button will be disabled
 
 User can enter
 size, id, Onclick events how ever they want
