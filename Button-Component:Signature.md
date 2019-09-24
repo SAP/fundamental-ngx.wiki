@@ -16,14 +16,14 @@
 **Button component with all attributes and disable mode.**
 
 `<fdp-button`
-        `id='id'`
-        `[compact]='compact' `
-        `[glyph]='glyph'`
-        `[fdType]='fdType'`
-        `(action)='onClicked($event)'`
-        `[options]='options' disabled>`
-         `buttonlabel`
-`</fdp-button>`
+        ```id='id'```
+       ```[compact]='compact' ```
+       ```[glyph]='glyph'```
+       ```[fdType]='fdType'```
+       ```(action)='onClicked($event)'```
+       ```[options]='options' disabled>```
+      ` ``buttonlabel```
+```</fdp-button>```
 
 
 ### Attributes:
