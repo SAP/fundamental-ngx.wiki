@@ -29,12 +29,12 @@
 
 ### Attributes:
 
-* id==> id of the button is defined
 * action==>onClicked event
-* compact==>Holds the value of compact or not it is boolean.
+* size==>Holds the value of size - small-28px and normal 36px.
 * glyph==>for images
 * fdType==> holds 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main' | ''
 * options==>'light' | 'emphasized' | '';
+*disabled==>boolean, if it true then button will be disabled
 
 User can enter
 size, id, Onclick events how ever they want
