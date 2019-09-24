@@ -8,7 +8,7 @@
         [type]='type'
         (action)='onClicked($event)'
         [options]='options'
-        [disabled]='diabled'>
+        [disabled]='disabled'>
          buttonlabel
 </fdp-button>
 
@@ -22,7 +22,7 @@
        [type]='type'
        (action)='onClicked($event)'
        [options]='options'
-       [disabled]='diabled'>
+       [disabled]='disabled'>
       buttonlabel
 </fdp-button>
 ```
