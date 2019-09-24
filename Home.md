@@ -1,3 +1,9 @@
+## Angular Version Compatibility
+Last version that will be supported by angular 7 is 0.11.*. There will be only minor fix patches pushed to this version.
+
+The 0.12.* version will be supported by angular 8 and will allow to use IVY compilation by project.
+
+
 ## Installation Guides
 * [Full Installation Guide](https://github.com/SAP/fundamental-ngx/wiki/Full-Installation-Guide)
 
