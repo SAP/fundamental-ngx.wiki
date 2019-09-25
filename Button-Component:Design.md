@@ -40,3 +40,6 @@ This is signature design for button component in Platform library.
 
 User can enter
 size, id, Onclick events how ever they want
+
+### Comments:
+Manav- How do we control the width of buttons? did not see anything in the attributes for that.
