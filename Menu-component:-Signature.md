@@ -6,7 +6,8 @@
         #menuData 
         [separator]='true|false'
         [scrolling]='true|false' 
-        [scrollLimit]='any number'>
+        [scrollLimit]='any number'
+        [width]="'width-in-px'" >
 </fdp-menu>
 ```
 
@@ -32,6 +33,7 @@ where,
 
 `scrollLimit` specifies the number of items to be displayed after which scrolling begins
 
+`width` specifies the maximum width the Menu should take. Minimum width is 192px.
 
 An example of how `menuData` would look like is:
 ```
