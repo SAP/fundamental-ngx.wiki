@@ -1,3 +1,5 @@
+This is signature design for button component in Platform library.
+
 ### Signature:
 **Button component with all attributes and enable mode.**
 
