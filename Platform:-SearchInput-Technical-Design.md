@@ -140,9 +140,10 @@ And we are showing how it is implemented internally. What if we change the imple
 * `inputText` - is it only used as initial search term value? Or you use it as actual input `value`? and thsi can be also used with 2-way binding?  to set the selected value if needed ? If yes, let be generic and rename this to `value` to share common input behavior and structure with other inputs. If not we must make it clear that this `SearchInput` only passes selected item over event
 
 * Do we need to support handling complext object? 
-   * Again if allow application to use this to search e.g. over purchase order like I think this will be the case, we need to suport complext object. so I can use it in my dashboard to search purchase orders. 
-    * Accepting list of purchase order, plus once something is selected I want to set purchase order. 
-
+   * Again if allow application to use this to search e.g. over purchase order like I think this will be the case, we need to suport complext object. 
+    * e.g.: Accepting list of purchase order, plus once something is selected I want to set purchase order. 
+    
+  
 *  Do we need to support `ControlValueAccessor` ? By implementing this on `core` leve fundamental says this control can be part of the FORM. 
     * if we introduce a `value` to set initial inputText as well as we use it to set selected value (next to emiting events) then we dont need `ControlValueAccessor`, we dont need `[(ngModel)]` Do we? 
 * Need to keep in mind that every component we develop should use `OnPush` CD strategy
