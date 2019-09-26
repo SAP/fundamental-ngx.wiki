@@ -18,6 +18,7 @@ The input field will have "clear" input button, represented by a cancel ("X") ic
     [categoryValues]="categoryValues"
     [categoryLabel]="'Category'"
     [isLoading]="loading"
+    [hideButtonBorder]=true
     (inputChange)="onInputChange($event)"
     (searchSubmit)="onSearchSubmit($event)"
     (cancelSearch)="onCancelSearch()">
@@ -64,7 +65,11 @@ The user has the option of hiding the category label by setting the "hideCategor
 
 The "isLoading" property, when set to "true", will put the component in a loading state. In the loading state, the search button icon will be replaced by a loading icon. When the user hovers over the search button, while in loading state, the loading icon will turn into a cancel icon.
 
-Clicking on the search button with the cancel icon will emit a `cancelSearch` event, and the icon will turn back to a searcg icon.
+Clicking on the search button with the cancel icon will emit a `cancelSearch` event, and the icon will turn back to a search icon.
+
+#### `hideButtonBorder: boolean`
+
+The "hideButtonBorder" when set to true will remove the border between the input field and search button.
 
 ---
 
