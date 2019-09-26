@@ -128,7 +128,7 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 ## Questions
 
 * Does clicking on the "clear input" button reset the category selection?
-* `Fundamentals are deprecating this component in favor Compobox (Autocomplete)`
+* `Fundamentals are deprecating this component in favor Combobox (Autocomplete)`
    * This component was originally used only in the shellbar and `Combobox` has the same functionality
    * styles starting 0.2.0. - removed this completly (no supporting styles)
    * as I just found it that this desition was made while ago. 
