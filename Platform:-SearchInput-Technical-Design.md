@@ -168,7 +168,8 @@ Based on discussion with **kevin**, its unclear what all usecases we need to sup
       PO1234, Microsoft, Contractor.. 
       PO1234, Microsoft, New Laptop for Sushma
   * You select one and you get to the detail of that specific record.  
+  * I can image usage for Ariba Buyer, where Category values will be [Requisition, Purchase Order, Receipt, Invoice] and you select one and start your search on top of specific entity
    
-*  There will be no `ControlValueAccessor` as it is used inside InputSearch (core)
+
 
 
