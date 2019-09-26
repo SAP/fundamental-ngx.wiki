@@ -128,18 +128,25 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 ## Questions
 
 * Does clicking on the "clear input" button reset the category selection?
-* Let's rename `dropdownValues` to `list` and have this common across all components that accepts list of values. We dont need follow the same path as `core`. Otherwise `Combo` 
-* size should not be a string but we will create a type e.g.: 
+* Let's rename `dropdownValues` to `list` and have this common across all components that accepts list of values. Otherwise it will be confusing e.g. having `ComboBox` and calling list of values `dropdownValue` when its not a dropdown. And we are showing how it is implemented internally. 
+
+* size just like any other input where we have predefined list of values should not be a string but we will create a type e.g.: 
 
 ```ts
    export type SearchInptSize = 'small' | 'big' ...
 ```
 
-* This component will deal with large number data and we need to comeup with better handling 'DataSource'
-  * This can be done in the next round
-* We need to standardize on naming espetially when this will be part of the form, FormField, where components needs to inherit common behavior
-   * Each input field needs to have `value`, where in this case `value` can be represented with current `inputText`. If we rename this `inputfield` to value to represent currently set value inside the control it will better capture common approach we need to apply to all component
-* We cannot skip handling complex object objects. How are they going to be handled? 
+* I have already mentioned this before the components which deals with large number data and we need to come up with better handling 'DataSource' that is common in enterprise. How to make it easier for the application and how to improve this compared to `core` solution?
+   * This can be done in the next round
+
+* We need to standardize on naming. Even this is not typical Form input (even it can be according to core exampe), just like we can make it generic across similar components for the binding `[list]` we dont need to say `inputText` but just a `value`. We will apply similar pattern across all input components. I see fundamentals-ngx can set a directly value or they can trigger a seach.
+    * This way we can also ask programatically in generic way what is the current value of the component. Otherwise if each component will have different name for the initialValue it will be hard to consolidate. 
+
+* We cannot skip handling complex object. How are they going to be handled? I want to use it in the dashboard page to search for the PurchaseOrders. I think we already pre-discussed this to ahve some interface to represent `Item`. If this will be a solution this needs to be applied across all component that received list of values. 
+
+*  Do we need to support `ControlValueAccessor` ? By implementing this fundamentals say this control can be part of the FORM. 
+    * if we introduce a `value` to set initial inputText as well as we use it to set selected value (next to emiting events) then we dont need `ControlValueAccessor`, we dont need `[(ngModel)]` Do we? 
+* Need to keep in mind that every component we develop should use `OnPush` CD strategy
 
 
 ## Comments
