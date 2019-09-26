@@ -137,7 +137,7 @@ And we are showing how it is implemented internally. What if we change the imple
    export type SearchInptSize = 'small' | 'big' ...
 ```
 
-* `inputText` - is it only used as initial search term value? Or you use it as actual input `value`? and thsi can be also used with 2-way binding?  to set the selected value if needed ? If yes, let be generic and rename this to `value`. If not we must make it clear that this `SearchInput` only passes selected item over event
+* `inputText` - is it only used as initial search term value? Or you use it as actual input `value`? and thsi can be also used with 2-way binding?  to set the selected value if needed ? If yes, let be generic and rename this to `value` to share common input behavior and structure with other inputs. If not we must make it clear that this `SearchInput` only passes selected item over event
 
 * Do we need to support handling complext object? 
    * Again if allow application to use this to search e.g. over purchase order like I think this will be the case, we need to suport complext object. so I can use it in my dashboard to search purchase orders. 
