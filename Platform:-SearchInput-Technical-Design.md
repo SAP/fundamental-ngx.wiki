@@ -128,7 +128,18 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 ## Questions
 
 * Does clicking on the "clear input" button reset the category selection?
+* Let's rename `dropdownValues` to `list` and have this common across all components that accepts list of values. We dont need follow the same path as `core`. Otherwise `Combo` 
+* size should not be a string but we will create a type e.g.: 
 
----
+```ts
+   export type SearchInptSize = 'small' | 'big' ...
+```
+
+* This component will deal with large number data and we need to comeup with better handling 'DataSource'
+  * This can be done in the next round
+* We need to standardize on naming espetially when this will be part of the form, FormField, where components needs to inherit common behavior
+   * Each input field needs to have `value`, where in this case `value` can be represented with current `inputText`. If we rename this `inputfield` to value to represent currently set value inside the control it will better capture common approach we need to apply to all component
+* We cannot skip handling complex object objects. How are they going to be handled? 
+
 
 ## Comments
