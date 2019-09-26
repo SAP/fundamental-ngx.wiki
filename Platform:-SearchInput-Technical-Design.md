@@ -144,7 +144,7 @@ And we are showing how it is implemented internally. What if we change the imple
     * e.g.: Accepting list of purchase order, plus once something is selected I want to set purchase order. 
     
   
-*  Do we need to support `ControlValueAccessor` ? By implementing this on `core` leve fundamental says this control can be part of the FORM. 
+*  Do we need to support `ControlValueAccessor` ? By implementing this on `core` level fundamental says this control can be part of the FORM. 
     * if we introduce a `value` to set initial inputText as well as we use it to set selected value (next to emiting events) then we dont need `ControlValueAccessor`, we dont need `[(ngModel)]` Do we? 
 * Need to keep in mind that every component we develop should use `OnPush` CD strategy
 
