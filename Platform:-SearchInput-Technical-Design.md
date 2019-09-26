@@ -130,13 +130,13 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 * Does clicking on the "clear input" button reset the category selection?
 * `Fundamentals are deprecating this component in favor Compobox (Autocomplete)`
    * This component was originally used only in the shellbar and `Combobox` has the same functionality
-   * styles starting 0.2.0. - will no longer have it at all. 
+   * styles starting 0.2.0. - removed this completly (no supporting styles)
    * as I just found it that this desition was made while ago. 
    * This make sense as `Combobox` has autocomplete feature plus can trigger search + can be part of the form - more reusable.
  
 
 
-Regardles of this above my comments would be [we might use them also for Combo]:
+### Regardles of this above my comments would be [we might use them also for Combo]:
 
 * Let's rename `dropdownValues` to `suggestions` and have this common across all components that accepts list of values shows some search result in place. From first look, you are not sure if `dropdownValues` is a input source for it or suggestion.  
 And we are showing how it is implemented internally. What if we change the implementation in the future? are we going to rename it? 
