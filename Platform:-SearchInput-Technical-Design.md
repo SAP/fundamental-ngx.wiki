@@ -137,7 +137,7 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 ```
 
 * I have already mentioned this before the components which deals with large number data and we need to come up with better handling 'DataSource' that is common in enterprise. How to make it easier for the application and how to improve this compared to `core` solution?
-   * This can be done in the next round
+   * This can be done in the next round => Let's create issue or backlog item for this as once people will start using this in the enterprise this will be must have thing
 
 * We need to standardize on naming. Even this is not typical Form input (even it can be according to core exampe), just like we can make it generic across similar components for the binding `[list]` we dont need to say `inputText` but just a `value`. We will apply similar pattern across all input components. I see fundamentals-ngx can set a directly value or they can trigger a seach.
     * This way we can also ask programatically in generic way what is the current value of the component. Otherwise if each component will have different name for the initialValue it will be hard to consolidate. 
