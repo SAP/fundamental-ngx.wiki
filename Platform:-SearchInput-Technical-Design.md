@@ -131,7 +131,6 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 * `Fundamentals are deprecating this component in favor Combobox (Autocomplete)`
    * This component was originally used only in the shellbar and `Combobox` has the same functionality
    * styles starting 0.2.0. - removed this completly (no supporting styles)
-   * as I just found it that this desition was made while ago. 
    * This make sense as `Combobox` has autocomplete feature plus can trigger search + can be part of the form - more reusable.
  
 
