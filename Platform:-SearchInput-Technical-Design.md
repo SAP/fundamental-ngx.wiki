@@ -128,7 +128,8 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 ## Questions
 
 * Does clicking on the "clear input" button reset the category selection?
-* Let's rename `dropdownValues` to `list` and have this common across all components that accepts list of values. Otherwise it will be confusing e.g. having `ComboBox` and calling list of values `dropdownValue` when its not a dropdown. And we are showing how it is implemented internally. 
+* Let's rename `dropdownValues` to `suggestions` and have this common across all components that accepts list of values shows some search result in place. From first look, you are not sure if `dropdownValues` is a input source for it or suggestion.  
+And we are showing how it is implemented internally. What if we change the implementation in the future? are we going to rename it? 
 
 * size just like any other input where we have predefined list of values should not be a string but we will create a type e.g.: 
 
@@ -136,17 +137,16 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
    export type SearchInptSize = 'small' | 'big' ...
 ```
 
-* I have already mentioned this before the components which deals with large number data and we need to come up with better handling 'DataSource' that is common in enterprise. How to make it easier for the application and how to improve this compared to `core` solution?
-   * This can be done in the next round => Let's create issue or backlog item for this as once people will start using this in the enterprise this will be must have thing
+* `inputText` - is it only used as initial search term value? Or you use it as actual input `value`? and thsi can be also used with 2-way binding?  to set the selected value if needed ? If yes, let be generic and rename this to `value`. If not we must make it clear that this `SearchInput` only passes selected item over event
 
-* We need to standardize on naming. Even this is not typical Form input (even it can be according to core exampe), just like we can make it generic across similar components for the binding `[list]` we dont need to say `inputText` but just a `value`. We will apply similar pattern across all input components. I see fundamentals-ngx can set a directly value or they can trigger a seach.
-    * This way we can also ask programatically in generic way what is the current value of the component. Otherwise if each component will have different name for the initialValue it will be hard to consolidate. 
-
-* We cannot skip handling complex object. How are they going to be handled? I want to use it in the dashboard page to search for the PurchaseOrders. I think we already pre-discussed this to ahve some interface to represent `Item`. If this will be a solution this needs to be applied across all component that received list of values. 
+* Do we need to support handling complext object? 
+   * Again if allow application to use this to search e.g. over purchase order like I think this will be the case, we need to suport complext object. so I can use it in my dashboard to search purchase orders. 
+    * Accepting list of purchase order, plus once something is selected I want to set purchase order. 
 
 *  Do we need to support `ControlValueAccessor` ? By implementing this on `core` leve fundamental says this control can be part of the FORM. 
     * if we introduce a `value` to set initial inputText as well as we use it to set selected value (next to emiting events) then we dont need `ControlValueAccessor`, we dont need `[(ngModel)]` Do we? 
 * Need to keep in mind that every component we develop should use `OnPush` CD strategy
 
+* `core` -> has some additional option to tell if inside shellbar or not do we need this too? 
 
 ## Comments
