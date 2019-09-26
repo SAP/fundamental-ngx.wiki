@@ -144,7 +144,7 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 
 * We cannot skip handling complex object. How are they going to be handled? I want to use it in the dashboard page to search for the PurchaseOrders. I think we already pre-discussed this to ahve some interface to represent `Item`. If this will be a solution this needs to be applied across all component that received list of values. 
 
-*  Do we need to support `ControlValueAccessor` ? By implementing this fundamentals say this control can be part of the FORM. 
+*  Do we need to support `ControlValueAccessor` ? By implementing this on `core` leve fundamental says this control can be part of the FORM. 
     * if we introduce a `value` to set initial inputText as well as we use it to set selected value (next to emiting events) then we dont need `ControlValueAccessor`, we dont need `[(ngModel)]` Do we? 
 * Need to keep in mind that every component we develop should use `OnPush` CD strategy
 
