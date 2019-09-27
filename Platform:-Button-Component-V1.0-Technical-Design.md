@@ -39,9 +39,6 @@ The type of the button.
 #### `options: ButtonOptions | ButtonOptions[]`
 ButtonOptions include 'light' | 'emphasized' | ''
 
-#### `options: ButtonOptions | ButtonOptions[]`
-ButtonOptions include 'light' | 'emphasized' | ''
-
 ---
 
 ### Event Bindings
