@@ -63,7 +63,7 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 
 **Frank**:
 
-* Besides having instantiable component we want to alo hide as much as we can inside. So the expection is we pass list of choices and dropdown will render 
+* Besides having instantiable component we want to also hide as much as we can inside. So the expection is we pass list of choices and dropdown will render 
 * What is button Type binding? 
 * Each input will have a `value` which you have and those one that accept list of choices will have also binding `[list]` to pass list of object to work with
    * we can have more contentual naming so for this case we can have `[options]`
