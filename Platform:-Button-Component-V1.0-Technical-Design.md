@@ -98,3 +98,7 @@ then css will be:
 *According to spec tooltips should have a black background color. Whereas fundamentals do not have it. Should behave the black background in @ariba-pi/platform as specs are more specific to Ariba?
 or I can have the same in @fundamental-ngx/platform which will be used by non Ariba products as well?
 
+
+Frank: We are not really making things specifics to Ariba more Fiori3, we take things from ariba to enhance existing requirements, but in terms of colors, it should stay Fiori3. We will be using theming that will be defined once using css variables and with custom colors we woudl mess it up. 
+
+
