@@ -110,6 +110,7 @@ or I can have the same in @fundamental-ngx/platform which will be used by non Ar
  Is there a requirements to truncate ?
 * Since fd is directive you are free to specific your own width, so maybe we should keep this behavior. 
 * when we introduce width we need to also create some kind of content wrapping strategy, that by default do full width like it is now or truncate. 
+ * User shoudl have a choice, truncate yes /no
 
 
 
