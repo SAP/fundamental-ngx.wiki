@@ -33,12 +33,14 @@ is a local reference variable which consists of items of type MenuItems or MenuG
     * `icon`- icon to display in front of the menu label. (Optional)
     * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
     * `disabled`- if this item is to appear in disabled state. (Optional)
+    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
     * `callback()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
 
 ##### MenuGroup 
     MenuGroup consists of: 
     * `label`- the name of the group header. (Optional)
     * `icon`- icon to display for all items part of this group. (Optional)
+    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
     * `children`- all the MenuItems that are part of this group. (Required)
 
 An example of how `menuData` would look like is:
@@ -62,6 +64,7 @@ const data = [{
            },
            {
               label: 'Item 2 in Group 1',
+              customLabel: 'Another item',
               callback: () => {
                 alert('Item 2 in Group 1');
               }
@@ -130,6 +133,8 @@ export interface MenuItem {
 
     disabled?: boolean;
 
+    customLabel?: string;
+
     callback(): void;
 }
 ```
@@ -142,7 +147,7 @@ export interface MenuGroup {
 
     icon?: string;
 
-    isRadioGroup?: boolean;
+    customLabel?: string;
 
     children: MenuItem[];
 }
