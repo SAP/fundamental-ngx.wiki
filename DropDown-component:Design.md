@@ -11,9 +11,9 @@
         [maxHeight]="'250px'">
 <fdp-option value="xyz">xyzzy</fdp-option>
 </fdp-select>
-``
+```
 
-Property Bindings
+**Property Bindings**
 
 btnType: string
 
