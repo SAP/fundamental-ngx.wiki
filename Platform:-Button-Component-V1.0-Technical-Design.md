@@ -8,8 +8,13 @@ The button lets users trigger an action by clicking or tapping it, or by pressin
 ## Design
 
 ```html
- <fdp-button [options]="options" [size]="size" [glyph]="glyph" [disabled]="disabled" (click)="onBtnClick($event)"
-    [fdType]="type">Button Content</fdp-button>
+ <fdp-button 
+         [options]="options"
+         [size]="size"
+         [glyph]="glyph"
+         [disabled]="disabled" 
+         (click)="onBtnClick($event)"
+         [fdType]="type">Button Content</fdp-button>
 ```
 
 ### Property Bindings
