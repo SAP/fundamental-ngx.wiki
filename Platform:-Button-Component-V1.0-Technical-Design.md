@@ -81,11 +81,11 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 
 ## Questions
 
-* Does button label should be truncated and appended with an ellipsis? If, yes can we have an option for width where based on user input value truncation will be started.
+* Does button label should be truncated and appended with an ellipsis? Or it should be responsive based on the content entered and user should be taking care from when on they can have truncation.
  
 example:
 
-<fdp-button [width]='30px'.........
+<fdp-button width='30px'.........
 
 then css will be:
   width: 30px; (user input value)
@@ -93,4 +93,8 @@ then css will be:
   white-space: nowrap;
   display: block;
   text-overflow: ellipsis;
+
+
+*According to spec tooltips should have a black background color. Whereas fundamentals do not have it. Should behave the black background in @ariba-pi/platform as specs are more specific to Ariba?
+or I can have the same in @fundamental-ngx/platform which will be used by non Ariba products as well?
 
