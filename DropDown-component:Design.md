@@ -72,7 +72,7 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
    * Try to think you are able to pass list of e.g. `Invoices` and how you can set initial object
     how you can match with list of items 
    * When you click on item you will pass the selected object
-* Once the `ngFor` with option items will be hidden inside we need to emit selection event 
+* Since the `ngFor` with option items will be hidden inside we need to emit selection event 
 * We should also allow to customize the rendering item in the LIST, as well as the actuall selected item
    * we can use `<ng-tamplate>` for this
 * Dropdown (selects) usually needs to support no-option support, where you either have only list of option to pick from or also some `--` empty value
