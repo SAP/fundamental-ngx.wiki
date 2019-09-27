@@ -50,7 +50,7 @@ ButtonOptions include 'light' | 'emphasized' | ''
 
 #### `buttonClicked = new EventEmitter();`
 
-The "buttonClicked" event binding emits an event whenever user clicks on button.
+* The "buttonClicked" event binding emits an event whenever user clicks on button.
 ---
 
 ### Two-Way Bindings
