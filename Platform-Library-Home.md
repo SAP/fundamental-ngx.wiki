@@ -2,4 +2,4 @@
 
 Components
 * [Button](https://github.com/SAP/fundamental-ngx/wiki/Button-Component:Design)
-* [Menu](https://github.com/SAP/fundamental-ngx/wiki/Menu-component:Design)
+* [Menu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design)
