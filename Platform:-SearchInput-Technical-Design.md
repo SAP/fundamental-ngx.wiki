@@ -12,7 +12,7 @@ The input field will have "clear" input button, represented by a cancel ("X") ic
 ```html
 <fdp-search-input
     [placeholder]="'Search'"
-    [dropdownValues]="dropdownValues"
+    [suggestions]="suggestions"
     [inputText]="inputText"
     [size]="'medium'"
     [categoryValues]="categoryValues"
@@ -31,9 +31,9 @@ The input field will have "clear" input button, represented by a cancel ("X") ic
 
 The "placeholder" property allows the user to set the "placeholder" text for the input field.
 
-#### `dropdownValues: string[]`
+#### `suggestions: SuggestionItem[]`
 
-The "dropdownValues" property accepts an array of strings, and uses these values to populate the dropdown menu of suggested search terms.
+The "suggestions" property accepts an array of SuggestionItems, and uses these values to populate the dropdown menu of suggested search terms.
 
 #### `inputText: string`
 
@@ -111,8 +111,18 @@ N/A
 
 ```ts
 export interface SearchInput {
-    text: string;
-    category: string;
+    text: string;     // search keyword text
+    category: string; // category value
+}
+```
+
+#### `SuggestionItem`
+
+```ts
+export interface SuggestionItem {
+    value: string;         // text of suggestion which appears in dropdown
+    isHistorical: boolean; // is the suggestion pulled from user history
+    data: any;             // additional application data
 }
 ```
 
