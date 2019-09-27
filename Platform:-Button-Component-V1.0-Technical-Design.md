@@ -99,9 +99,14 @@ then css will be:
 or I can have the same in @fundamental-ngx/platform which will be used by non Ariba products as well?
 
 
-Frank: We are not really making things specifics to Ariba more Fiori3, we take things from ariba to enhance existing requirements, but in terms of colors, it should stay Fiori3. We will be using theming that will be defined once using css variables and with custom colors we woudl mess it up. 
+**Frank** 
 
+* There should be one specs aligned with fiori 3
+* We are not really making things specifics to Ariba more Fiori3, we take things from ariba to enhance existing requirements, but in terms of colors, it should stay Fiori3. We will be using theming that will be defined once using css variables and with custom colors we woudl mess it up. 
 ` @ariba-pi/platform` needs to follow also Fiori 3 scheme. Here might have some some Ariba specific components but it does not mean we will not inherit Fiori 3 styling. 
 
+**Frank**: 
+* Button size: Current behavior have two sizes that pre-sets the width and height, if the text is larger I think it will take up full available width and button gets wider. 
+ Is there a requirements to truncate ?
 
 
