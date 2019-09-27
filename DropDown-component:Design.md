@@ -57,3 +57,35 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 ### Additional Notes
 
 ---
+
+
+# Comments
+
+**Frank**:
+
+* Besides having instantiable component we want to alo hide as much as we can inside. So the expection is we pass list of choices and dropdown will render 
+* What is button Type binding? 
+* Each input will have a `value` which you have and those one that accept list of choices will have also binding `[list]` to pass list of object to work with
+   * we can have more contentual naming so for this case we can have `[options]`
+
+* We should not only support `string[]` but also complex object to be passed in. 
+   * Try to think you are able to pass list of e.g. `Invoices` and how you can set initial object
+    how you can match with list of items 
+   * When you click on item you will pass the selected object
+* Once the `ngFor` with option items will be hidden inside we need to emit selection event 
+* We should also allow to customize the rendering item in the LIST, as well as the actuall selected item
+   * we can use `<ng-tamplate>` for this
+* Dropdown (selects) usually needs to support no-option support, where you either have only list of option to pick from or also some `--` empty value
+* Select usually represent single selection of a few options, what about multiselection? How are we going to handle those ?
+* Since this is input we need to support `id`
+* I woudl support event emmiting not only on selection but also on opening/closing
+* Also support programatic approach like `core` make sure we have the methods close/open - simple toggle
+* Why do we need to set `maxHeight` heigh must stay 
+* You should not call `isOpenChangeHandle` - the `handle`  is usually the one who is handling this event
+   * For this you want more `openedChange: EventEmitter<boolean>`
+* just like with the other controls we dont need to say ` [compact]='true|false` as this does not scale for hte future as we have only 2 sizes, let's have binding `size` with two sizes
+
+
+
+
+
