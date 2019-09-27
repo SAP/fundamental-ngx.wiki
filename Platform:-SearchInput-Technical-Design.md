@@ -47,9 +47,9 @@ This is an optional field. If it is not set it will default to "medium".
 
 Default value: "medium"
 
-#### `categoryValues: string[]`
+#### `categoryValues: ValueLabelItem[]`
 
-The "categoryValues" property is an array of strings which are used to populate the dropdown menu for category selection.
+The "categoryValues" property is an array of ValueLabelItems which are used to populate the dropdown menu for category selection.
 
 If the "categoryValues" property is set, then the category button and dropdown menu will be displayed next to the input text field. If the "categoryValues" property is null, undefined or the length of the array is zero then the category button will not be displayed.
 
@@ -111,7 +111,7 @@ N/A
 
 ```ts
 export interface SearchInput {
-    text: string;     // search keyword text
+    value: string;     // search keyword text
     category: string; // category value
 }
 ```
@@ -123,6 +123,15 @@ export interface SuggestionItem {
     value: string;         // text of suggestion which appears in dropdown
     isHistorical: boolean; // is the suggestion pulled from user history
     data: any;             // additional application data
+}
+```
+
+#### `ValueLabelItem`
+
+```ts
+export interface ValueLabelItem {
+    value: string;   // value of item
+    label: string;   // display label for item
 }
 ```
 
