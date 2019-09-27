@@ -39,7 +39,7 @@ The "suggestions" property accepts an array of SuggestionItems, and uses these v
 
 The "inputText" property sets the value of the input field.
 
-#### `size: string`
+#### `size: SearchInputSize`
 
 The "size" property sets the vertical height of the search input component. There are two sizes allowed: "medium" (height: 36px) and "small" (height: 28px).
 
@@ -105,7 +105,7 @@ N/A
 
 ---
 
-### Interfaces
+### Interfaces and Types
 
 #### `SearchInput`
 
@@ -135,6 +135,11 @@ export interface ValueLabelItem {
 }
 ```
 
+#### `SearchInputSize`
+
+```ts
+export type SearchInputSize = 'small' | 'medium';
+```
 ---
 
 ### Related Modules
