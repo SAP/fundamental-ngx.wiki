@@ -15,7 +15,7 @@ The input field will have "clear" input button, represented by a cancel ("X") ic
     [suggestions]="suggestions"
     [inputText]="inputText"
     [size]="'medium'"
-    [categoryValues]="categoryValues"
+    [categories]="categories"
     [categoryLabel]="'Category'"
     [isLoading]="loading"
     [hideButtonBorder]=true
@@ -47,11 +47,11 @@ This is an optional field. If it is not set it will default to "medium".
 
 Default value: "medium"
 
-#### `categoryValues: ValueLabelItem[]`
+#### `categories: ValueLabelItem[]`
 
-The "categoryValues" property is an array of ValueLabelItems which are used to populate the dropdown menu for category selection.
+The "categories" property is an array of ValueLabelItems which are used to populate the dropdown menu for category selection.
 
-If the "categoryValues" property is set, then the category button and dropdown menu will be displayed next to the input text field. If the "categoryValues" property is null, undefined or the length of the array is zero then the category button will not be displayed.
+If the "categories" property is set, then the category button and dropdown menu will be displayed next to the input text field. If the "categoryValues" property is null, undefined or the length of the array is zero then the category button will not be displayed.
 
 #### `categoryLabel: string`
 
