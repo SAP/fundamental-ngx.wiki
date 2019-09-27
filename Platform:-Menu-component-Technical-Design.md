@@ -1,0 +1,160 @@
+# Menu Component
+
+## Summary
+The menu is a list of related actions or items that users can select from. It appears when users interact with a button or an icon. It's used to display content when composing dropdown buttons or popovers. 
+
+The Menu component allows user to specify if the menu should scroll, and if it should, after how many items the scrolling should begin. One can also specify the width of the menu, if the items should have a separator line for better look-and-feel.
+
+An array of options is also provided in the way the user sends information on the content to be displayed. A menu item can be customized to be selectable, disabled, perform its own click action, have its own icon(s), and also be part of a group under a group header.
+
+
+ ## Design:
+
+```html
+<fdp-menu 
+        #menuData 
+        [separator]='true|false'
+        [scrolling]='true|false' 
+        [scrollLimit]='any number'
+        [width]="'width-in-px'" >
+</fdp-menu>
+```
+
+### Template Local Variable
+
+#### `#menuData : MenuItems[] or MenuGroup[]` 
+is a local reference variable which consists of items of type MenuItems or MenuGroup. 
+
+##### MenuItems
+    MenuItems consists of: 
+    * `label`- the name of the item. (Required)
+    * `selectable`- menu item selectable. If item is selectable, then it will display selected/non-selected state when toggled. (Optional)
+    * `selected`- if this item is selected. (Optional)
+    * `icon`- icon to display in front of the menu label. (Optional)
+    * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
+    * `disabled`- if this item is to appear in disabled state. (Optional)
+    * `callback()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
+
+##### MenuGroup 
+    MenuGroup consists of: 
+    * `label`- the name of the group header. (Optional)
+    * `icon`- icon to display for all items part of this group. (Optional)
+    * `children`- all the MenuItems that are part of this group. (Required)
+
+An example of how `menuData` would look like is:
+```
+const data = [{
+        label: 'First Item',
+        icon: 'sap-icon--vehicle-repair',
+        secondaryIcon: 'sap-icon--grid',
+        callback: () => {
+          alert("First");
+        }
+      }, {
+        label: 'Group 1',
+        children: [
+           {
+              label: 'Item 1 in Group 1',
+              disabled: true,
+              callback: () => {
+                alert("Item 1 in Group 1 called");
+              }
+           },
+           {
+              label: 'Item 2 in Group 1',
+              callback: () => {
+                alert('Item 2 in Group 1');
+              }
+           }
+        ]
+      }, {
+        label: 'Third Item',
+        selectable: true,
+        selected: true,
+        callback: () => {
+          alert("Third");
+        }
+      }];
+```
+
+### Property Bindings
+
+#### `separator: boolean`
+
+`separator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
+
+#### `scrolling: boolean`
+
+`scrolling` specifies if the menu should scroll. This field is optional. Default is set to false.
+
+#### `scrollLimit: number`
+`scrollLimit` specifies the number of items to be displayed after which scrolling begins. This field is optional. Default is set to the total number of items in order to display all items.
+
+#### `width: string`
+`width` specifies the maximum width the Menu should take. Minimum width is set to 192px. This field is optional.
+
+---
+
+### Event Bindings
+
+N/A
+
+---
+
+### Two-Way Bindings
+
+N/A
+
+---
+
+### Content Projection
+
+N/A
+
+---
+### Interfaces
+
+#### `MenuItem`
+
+```ts
+export interface MenuItem {
+    label: string;
+
+    selectable?: boolean;
+
+    selected?: boolean;
+
+    icon?: string;
+
+    secondaryIcon?: string;
+
+    disabled?: boolean;
+
+    callback(): void;
+}
+```
+
+#### `MenuGroup`
+
+```ts
+export interface MenuGroup {
+    label?: string;
+
+    icon?: string;
+
+    isRadioGroup?: boolean;
+
+    children: MenuItem[];
+}
+```
+
+### Related Modules
+
+N/A
+
+### Additional Notes
+
+---
+
+## Questions
+
