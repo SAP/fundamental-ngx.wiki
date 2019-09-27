@@ -101,4 +101,7 @@ or I can have the same in @fundamental-ngx/platform which will be used by non Ar
 
 Frank: We are not really making things specifics to Ariba more Fiori3, we take things from ariba to enhance existing requirements, but in terms of colors, it should stay Fiori3. We will be using theming that will be defined once using css variables and with custom colors we woudl mess it up. 
 
+` @ariba-pi/platform` needs to follow also Fiori 3 scheme. Here might have some some Ariba specific components but it does not mean we will not inherit Fiori 3 styling. 
+
+
 
