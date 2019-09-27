@@ -31,9 +31,9 @@ The input field will have "clear" input button, represented by a cancel ("X") ic
 
 The "placeholder" property allows the user to set the "placeholder" text for the input field.
 
-#### `suggestions: SuggestionItem[]`
+#### `suggestions: SuggestionItem[] | Observable<SuggestionItem[]>`
 
-The "suggestions" property accepts an array of SuggestionItems, and uses these values to populate the dropdown menu of suggested search terms.
+The "suggestions" property accepts an array of SuggestionItems (or Observable of SuggestionItems), and uses these values to populate the dropdown menu of suggested search terms.
 
 #### `inputText: string`
 
