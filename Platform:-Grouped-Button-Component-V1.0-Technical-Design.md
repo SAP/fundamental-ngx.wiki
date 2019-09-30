@@ -190,7 +190,7 @@ export interface GroupBtnItem {
 
  ```html
 
-button.component.ts
+**button.component.ts**
 import { Component, Input, ElementRef, Output, EventEmitter, OnInit } from '@angular/core';
 
 export type ButtonType = 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main';
@@ -240,7 +240,7 @@ export class ButtonComponent {
         this.buttonClicked.emit();
     }
 
-ButtonGoupComponent.ts
+**ButtonGoupComponent.ts**
 @Component({
     selector: 'fdp-group-button',
     templateUrl: './buttonGroup.component.html',
@@ -270,7 +270,7 @@ export class ButtonGoupComponent {
 }
 
 
-button-group.component.html
+**button-group.component.html**
 
 <div class="fd-button--grouped" >
           <fdp-button *ngFor="let button of groupBtnItems;><ng-content><ng-content></fdp-button>   
