@@ -92,6 +92,10 @@ export type AlertType = 'warning' | 'success' | 'information' | 'error' | 'defau
 
 This method displays the alert component.
 
+#### `dismiss()`
+
+This method hides the alert component.
+
 ---
 
 ## Questions
