@@ -131,10 +131,12 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 * Can I use the existing fdp-button component to append features of the fd-button-group directive?
 
 @Manju,
+
  In FRD it is mentioned max 3 buttons can be grouped. Does this mean I need to add any restrictions for the user not to add more than 3 and less than 2? As per my understanding user should have the freedom on number of buttons they want to add in the group. Please do let me know in case my understanding is wrong on this.
 
 
 @Kit,kenny,
+
 On hover and on select CSS colors for segmented/grouped button will be same as a normal button? if yes, then how I can calculate the values of colors if the grouped buttons are used in the different background color.
 For example: on behalf of the bar background color is #323C4C in this case How I have to decide?
 
