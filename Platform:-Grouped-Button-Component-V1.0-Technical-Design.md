@@ -21,6 +21,7 @@ This is a composite component consisting of two or more normal buttons logically
                       [fdButtonGroupedClass]=true
                       [glyph]="glyph"
                       [disabled]="disabled" 
+                       *ngFor="let button of buttonlist"
                       (click)="onBtnClick($event)">Button Content
               </fdp-button>
 </fdp-buttons-group>
