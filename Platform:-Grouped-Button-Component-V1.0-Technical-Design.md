@@ -13,8 +13,8 @@ This is a composite component consisting of two or more normal buttons logically
  <fdp-buttons-group>
          <fdp-button
                       [fdButtonGroupedClass]=true
-                      [btnSize]="size"
-                      [btnState]="state" 
+                      [size]="size"
+                      [state]="state" 
                       [options]="options"
                       [compress]="compress"
                       [glyph]="glyph"
@@ -24,9 +24,9 @@ This is a composite component consisting of two or more normal buttons logically
        </fdp-button>
        <fdp-button
                       [fdButtonGroupedClass]=true
-                      [btnSize]="size"
+                      [size]="size"
                       [glyph]="glyph"
-                      [btnState]="state" 
+                      [state]="state" 
                       [compress]="compress"
                       (click)="onBtnClick($event)"
                       >Button Content
