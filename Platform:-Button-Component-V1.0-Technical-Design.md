@@ -133,6 +133,9 @@ or I can have the same in @fundamental-ngx/platform which will be used by non Ar
 `}`
  * Now default width is taken from --fd-form-height in fundamental-ngx/core. As per my understanding width is set based on the real estate available.
 
+* We should not forget also about Anchors (so maybe make option) to render it as button or hyperlink
+
+
 
 *@Frank:
  for Grouped buttons we have an attribute called size which handles the size of small, xs, and largely based on the form where it is placed, hence to have a compact mode in button, placing an attribute called compressed to avoid ambiguity  when fdp button is used along with grouped-buttons.- Need confirmation  on the same from Frank
