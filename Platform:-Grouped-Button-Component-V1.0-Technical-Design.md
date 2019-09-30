@@ -139,5 +139,56 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 
 On hover and on select CSS colors for segmented/grouped button will be same as a normal button? if yes, then how I can calculate the values of colors if the grouped buttons are used in the different background color.
 For example: on behalf of the bar background color is #323C4C in this case How I have to decide?
+    * We are using fundamentals we should redirect this question to them. 
+
+@Frank
+
+* Yes we should reuse existing buttons yes. Just like I already comment let;s not use  btnxxx => `btnSize` we are working with buttons no need to say bTN in the binding, just size. The same applies for FD as fundamentals. 
+
+* When dealing with button group we need to be able to specify if single / multi. 
+   * When I press 1 butotn others will pop ups. so only 1 button at the time is pushed
+   * or multi mode where I can pre 1 or all. 
+* Button should have a name / ID . I know we said that we dont need `id` but we will need it here the 'id'
+* Does it make sense to let application developer specify all these bindings every time? Wwhen we have button group in 99% we have size identical, so does other bindings. 
+    * let's have some bindings on hte button group as well, and button inside will inherit/ 
+       * I can specify e.g. size only once
+* I woudl like to see also programatic way of assembing Button Groups, Introduce a interface to represent button
+
+e.g. for the first case I mentioned it could be :
+```html
+
+<fdp-buttons-group size="XL" click="clickEvent($event)" options="ddd">
+
+<fdp-button
+                      [fdButtonGroupedClass]=true
+                      [btnState]="state" 
+                      [glyph]="glyph"
+                      [disabled]="disabled" 
+                      [type]="type">Button Content
+       </fdp-button>
+
+
+```   
+   * Group buttons will have have some uniformity, It cant really happen that for 1 button we will have text for other not. This is why we should be able to have some bindings that could be applied here. 
+
+The programatic way could be:
+
+```
+<fdp-buttons-group [buttons]="buttonList"> 
+<fdp-buttons-group>
+
+```    
+
+```ts
+export interface GroupBtnItem {
+  size: number,
+  state: BtnState,
+  ... 
+}
+
+```
+    * but this is more nice to have
+    * Can button appear vertical ? 
+
 
  
