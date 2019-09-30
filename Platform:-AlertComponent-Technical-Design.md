@@ -54,19 +54,27 @@ Setting the `fillBackground` property to 'true' will change the alert display to
 
 Default: false
 
+---
+
 ### Event Bindings
 
 #### `dismissed: EventEmitter<void>`
 
 A `dismissed` event will get emitted when the user dismisses the alert or when the alert duration expires.
 
+---
+
 ### Two-way Bindings
 
 N/A
 
+---
+
 ### Content Projection
 
 Whatever content is added between the start and end `<fd-alert>` tags will be inserted into the body of the alert.
+
+---
 
 ### Interfaces & Types
 
@@ -76,6 +84,7 @@ Whatever content is added between the start and end `<fd-alert>` tags will be in
 export type AlertType = 'warning' | 'success' | 'information' | 'error';
 ```
 
+---
 ### Questions
 
 * Does the core AlertComponent meet the needs of the FRD?
