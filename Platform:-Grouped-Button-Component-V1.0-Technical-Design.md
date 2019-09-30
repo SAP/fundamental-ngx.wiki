@@ -10,29 +10,19 @@ This is a composite component consisting of two or more normal buttons logically
 ## Design
 
 ```html
- <fdp-buttons-group>
-         <fdp-button
-                      [id]="id"
-                      [fdButtonGroupedClass]=true
+ <fdp-buttons-group 
                       [size]="size"
                       [state]="state" 
                       [options]="options"
                       [compress]="compress"
-                      [glyph]="glyph"
-                      [disabled]="disabled" 
-                      (click)="onBtnClick($event)"
-                      [type]="type">Button Content
-       </fdp-button>
-       <fdp-button    
+                      [type]="type">
+              <fdp-button
                       [id]="id"
                       [fdButtonGroupedClass]=true
-                      [size]="size"
                       [glyph]="glyph"
-                      [state]="state" 
-                      [compress]="compress"
-                      (click)="onBtnClick($event)"
-                      >Button Content
-      </fdp-button>
+                      [disabled]="disabled" 
+                      (click)="onBtnClick($event)">Button Content
+              </fdp-button>
 </fdp-buttons-group>
 ```
 
