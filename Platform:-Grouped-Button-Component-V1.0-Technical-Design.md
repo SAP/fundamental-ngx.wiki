@@ -260,7 +260,7 @@ export class ButtonGoupComponent {
     disabled: boolean;
 
     /** The type of the button. Types include 'standard', 'positive', 'medium', and 'negative'.
-     * Leave empty for default (Action button).'*/
+     * Leave empty for default.'*/
     @Input() type: ButtonType;
 
     /** Button options.  Options include 'emphasized' and 'light'. Leave empty for default.' */
@@ -272,7 +272,7 @@ export class ButtonGoupComponent {
 
 **button-group.component.html**
 
-<div class="fd-button--grouped" >
-          <fdp-button *ngFor="let button of groupBtnItems;><ng-content><ng-content></fdp-button>   
+<div class="fd-button--grouped" *ngFor="let button of groupBtnItems;>
+          <fdp-button><ng-content><ng-content></fdp-button>   
 </div>
 ```
