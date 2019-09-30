@@ -2,7 +2,7 @@
 
 ## Summary
 
-The Alert Component is used to inform the user about select application statuses or events.
+The Alert Component is used to inform the user about select application statuses or events. The application developer will be able to craft their customized message in the alert component and display it as one of five alert types: 'information', 'warning', 'error', 'success', and 'default'.
 
 ## Design
 
@@ -22,9 +22,9 @@ The Alert Component is used to inform the user about select application statuses
 
 #### `type: AlertType`
 
-The `type` property sets the display style of the alert component. It can be set to 'warning', 'success', 'information', 'error' or left undefined.
+The `type` property sets the display style of the alert component. It can be set to 'warning', 'success', 'information', 'error' or 'default'.
 
-Default: undefined
+Default: 'default'
 
 #### `dismissible: boolean`
 
@@ -81,14 +81,23 @@ Whatever content is added between the start and end `<fd-alert>` tags will be in
 #### AlertType
 
 ```ts
-export type AlertType = 'warning' | 'success' | 'information' | 'error';
+export type AlertType = 'warning' | 'success' | 'information' | 'error' | 'default';
 ```
 
 ---
-### Questions
+
+### Methods
+
+#### `open()`
+
+This method displays the alert component.
+
+---
+
+## Questions
 
 * Does the core AlertComponent meet the needs of the FRD?
 * Are there restrictions on the content body of the alert?
 
 
-### Comments
+## Comments
