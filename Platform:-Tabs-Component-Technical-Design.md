@@ -54,7 +54,7 @@ N/A
 
 export interface Tab {
         title: string;  // specifies the tab title
-        label:string;
+        label:string;  // specifies label for each tab item
         disabled: boolean; // option for disabling the tab
         active: boolean; // user can able specify the current active tab 
         index: number; // specifies the tab index nnumber
