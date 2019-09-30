@@ -35,31 +35,10 @@ This is a composite component consisting of two or more normal buttons logically
 ```
 
 ### Property Bindings in ==> button component V1.0
+***
 
-#### `compress: boolean`
 
-The "compress" property allows the user to compress it. It will act as compact button.
-compressed=> button height will be 28px.
-non compressed==> height will be 36px.
-
-#### `glyph: string`
-
-The icon to include in the button
-
-#### `disabled: boolean`
-
-For making button disabled.
-Default value:false ==>Button will be enabled
-true==> button will be disabled.
-
-#### `type: ButtonType`
-
-The type of the button. 
-*Types include 'standard', 'positive', 'medium', and 'negative'.
-*Empty for default (button)
-
-#### `options: ButtonOptions | ButtonOptions[]`
-ButtonOptions include 'light' | 'emphasized' | ''
+Along with the existing options in button component below options will be added in it.
 
 #### `state: is-selected | is-disabled | is-default`
 In state user can set the state of the button by default it will be in dafult state
@@ -72,13 +51,43 @@ if it true then button will act as grouped button
     @HostBinding('class.fd-button--grouped')
     fdButtonGroupedClass: boolean = false;
 
+### Property Bindings in ==> Grouped button component V1.0
+***
+
+
+Along with the existing options in button component below options will be added in it.
+
+#### ` fdButtonGroupClass: boolean = true;`
+ It will be binded with fd-button-group class by defaulr
+                 /** @hidden */
+                @HostBinding('class.fd-button-group')
+                fdButtonGroupClass: boolean = true;
 ---
 
-### Event Bindings
+### Event Bindings==> button component V1.0
+***
+  /**Hiden**/
+onChangeValues(data: any) {
+    this.data = data;
+    const clickedElement = data.target || data.srcElement;
+    const isCertainButtonAlreadyActive = clickedElement.parentElement.querySelector(
+      '.is-selected'
+    );
+    if (isCertainButtonAlreadyActive) {
+      isCertainButtonAlreadyActive.classList.remove('is-selected');
+      isCertainButtonAlreadyActive.classList.add('is-default');
+      clickedElement.classList.remove('is-default');
+      clickedElement.classList.add('is-selected');
+    }
+  }
+This will fix the grouped button bugs found in fundamental-ngx/core. 
+1. On select of another button previous button remains selected.
+2. On click, on the screen anywhere the selected button will become unselected.
 
-#### `buttonClicked = new EventEmitter();`
+### Event Bindings==> group button component V1.0
+***
+Nothing required
 
-* The "buttonClicked" event binding emits an event whenever user clicks on button.
 ---
 
 ### Two-Way Bindings
@@ -101,63 +110,23 @@ N/A
 
 The following components and/or directives from `@fundamental-ngx/core` will be used:
 
-* [buttonModule](https://sap.github.io/fundamental-ngx/button)
+* [ButtonGroupModule, ButtonModule](https://sap.github.io/fundamental-ngx/button)
 
 ### Additional Notes
 
 ---
 
 ## Questions
+@Frank,@Kevin,
 
-* Does button label should be truncated and appended with an ellipsis? Or it should be responsive based on the content entered and user should be taking care from when on they can have truncation.
+* Can I use the existing fdp-button component to append features of the fd-button-group directive?
+
+@Manju,
+ In FRD it is mentioned max 3 buttons can be grouped. Does this mean I need to add any restrictions for the user not to add more than 3 and less than 2? As per my understanding user should have the freedom on number of buttons they want to add in the group. Please do let me know in case my understanding is wrong on this.
+
+
+@Kit,kenny,
+On hover and on select CSS colors for segmented/grouped button will be same as a normal button? if yes, then how I can calculate the values of colors if the grouped buttons are used in the different background color.
+For example: on behalf of the bar background color is #323C4C in this case How I have to decide?
+
  
-example:
-
-<fdp-button width='30px'.........
-
-then css will be:
-  width: 30px; (user input value)
-  overflow: hidden;
-  white-space: nowrap;
-  display: block;
-  text-overflow: ellipsis;
-
-
-*According to spec tooltips should have a black background color. Whereas fundamentals do not have it. Should behave the black background in @ariba-pi/platform as specs are more specific to Ariba?
-or I can have the same in @fundamental-ngx/platform which will be used by non Ariba products as well?
-
-
-**Frank** 
-
-* There should be one specs aligned with fiori 3
-* We are not really making things specifics to Ariba more Fiori3, we take things from ariba to enhance existing requirements, but in terms of colors, it should stay Fiori3. We will be using theming that will be defined once using css variables and with custom colors we woudl mess it up. 
-` @ariba-pi/platform` needs to follow also Fiori 3 scheme. Here might have some some Ariba specific components but it does not mean we will not inherit Fiori 3 styling. 
-> **Kit and Manju*** need your confirmation on this as well.
-
-**Frank**: 
-* Button size: Current behavior have two sizes that pre-sets the width and height, if the text is larger I think it will take up full available width and button gets wider. 
- Is there a requirement to truncate ?
-==>`_truncation requirement I got yesterday in FRD, tho design is not yet available on this._`
-
-* Since fd is directive you are free to specific your own width, so maybe we should keep this behavior. => `_I agree more flexibility to user in this case_`
-* when we introduce width we need to also create some kind of content wrapping strategy, that by default do full width like it is now or truncate. 
- * User shoudl have a choice, truncate yes /no => `possible, in this case we need the limitation of expected width` 
-
-
-`<fdp-button [truncate]='on' [width]='30px'`
-
-`then in my ts will be:`
-`if(turncate && width!=0)`
-`{`
-`elementref._addClass......(truncation);`
-`}`
-
-`.truncation{`
-  `width: 30px; (user input value)`
-  `overflow: hidden;`
-  `white-space: nowrap;`
-  `display: block;`
-  `text-overflow: ellipsis;`
-`}`
- * Now default width is taken from --fd-form-height in fundamental-ngx/core. As per my understanding width is set based on the real estate available.
-* for Grouped buttons we have an attribute called size which handles the size of small, xs, and largely based on the form where it is placed, hence to have a compact mode in button, placing an attribute called compressed to avoid ambiguity  when fdp button is used along with grouped-buttons.- Need confirmation  on the same from Frank
