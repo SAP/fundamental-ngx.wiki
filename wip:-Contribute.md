@@ -69,7 +69,7 @@ if you look at the format of our npm packages you will see following:
 `0.11.0-rc.10` where you can read this as `MAJOR` . `MINOR` . `PATCH PR-BUILD`.
   
 and depending on the PR title we increment one of these numbers. 
-  * As part of the release process there is CI behind this that reads your **PR Title (not commit message)** and decide which number to increment. 
+  * This is happening as part of the CI process that reads your **PR Title (not commit message)** and decide which number to increment. 
 
 ### PR Title Format
 
@@ -94,7 +94,7 @@ chore: Updated package.json
 
 
 
-The PR check process fails if you put something else then `feat|chore|test|doc|fix`
+The PR check process fails if you put something else then `WIP|feat|chore|test|doc|fix`
 
 Here are following rules behind the PR title message:
 
