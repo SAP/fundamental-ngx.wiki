@@ -2,22 +2,39 @@
 
 ## Summary
 
-The button lets users trigger an action by clicking or tapping it, or by pressing certain keys, such as Enter or the space bar.
+Also called Segmented buttons:
+
+This is a composite component consisting of two or more normal buttons logically grouped. For each individual button, the functionality and design are as defined for normal button component.
 
 
 ## Design
 
 ```html
- <fdp-button 
-         [options]="options"
-         [compress]="compress"
-         [glyph]="glyph"
-         [disabled]="disabled" 
-         (click)="onBtnClick($event)"
-         [type]="type">Button Content</fdp-button>
+ <fdp-buttons-group>
+         <fdp-button
+                      [fdButtonGroupedClass]=true
+                      [btnSize]="size"
+                      [btnState]="state" 
+                      [options]="options"
+                      [compress]="compress"
+                      [glyph]="glyph"
+                      [disabled]="disabled" 
+                      (click)="onBtnClick($event)"
+                      [type]="type">Button Content
+       </fdp-button>
+       <fdp-button
+                      [fdButtonGroupedClass]=true
+                      [btnSize]="size"
+                      [glyph]="glyph"
+                      [btnState]="state" 
+                      [compress]="compress"
+                      (click)="onBtnClick($event)"
+                      >Button Content
+      </fdp-button>
+</fdp-buttons-group>
 ```
 
-### Property Bindings
+### Property Bindings  in button component
 
 #### `compress: boolean`
 
@@ -43,6 +60,17 @@ The type of the button.
 
 #### `options: ButtonOptions | ButtonOptions[]`
 ButtonOptions include 'light' | 'emphasized' | ''
+
+#### `state: is-selected | is-disabled | is-default`
+In state user can set the state of the button by default it will be in dafult state
+
+#### `size: small | xtra-small | large`
+Button size can be set based on the form where it is placed as small, xtra small and large.
+
+#### `fdButtonGroupedClass: boolean = false;`
+if it true then button will act as grouped button
+    @HostBinding('class.fd-button--grouped')
+    fdButtonGroupedClass: boolean = false;
 
 ---
 
@@ -132,3 +160,4 @@ or I can have the same in @fundamental-ngx/platform which will be used by non Ar
   `text-overflow: ellipsis;`
 `}`
  * Now default width is taken from --fd-form-height in fundamental-ngx/core. As per my understanding width is set based on the real estate available.
+* for Grouped buttons we have an attribute called size which handles the size of small, xs, and largely based on the form where it is placed, hence to have a compact mode in button, placing an attribute called compressed to avoid ambiguity  when fdp button is used along with grouped-buttons.- Need confirmation  on the same from Frank
