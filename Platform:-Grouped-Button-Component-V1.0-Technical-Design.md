@@ -34,7 +34,7 @@ This is a composite component consisting of two or more normal buttons logically
 </fdp-buttons-group>
 ```
 
-### Property Bindings  in button component
+### Property Bindings in ==> button component V1.0
 
 #### `compress: boolean`
 
