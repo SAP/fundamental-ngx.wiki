@@ -138,4 +138,7 @@ or I can have the same in @fundamental-ngx/platform which will be used by non Ar
 
 
 *@Frank:
- for Grouped buttons we have an attribute called size which handles the size of small, xs, and largely based on the form where it is placed, hence to have a compact mode in button, placing an attribute called compressed to avoid ambiguity  when fdp button is used along with grouped-buttons.- Need confirmation  on the same from Frank
+ for Grouped buttons we have an attribute called size which handles the size of small, xs, and largely based on the form where it is placed, hence to have a compact mode in button, placing an attribute called compressed to avoid ambiguity  when fdp button is used along with grouped-buttons.
+   * ??? What is the relation between size (xs,s,m) and size of the button. Developer gets confused, can we maybe do some mapping and combine them together with buttons sizes? 
+
+- Need confirmation  on the same from Frank
