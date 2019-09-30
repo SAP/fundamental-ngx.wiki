@@ -182,5 +182,9 @@ export interface GroupBtnItem {
     * but this is more nice to have
     * Can button appear vertical ? 
 
+          ==> Split button requirements speaks about it. As per my understanding, it handles it. 
+
+            @Manju can confirm on the same
+
 
  
