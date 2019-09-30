@@ -47,6 +47,7 @@ In state user can set the state of the button by default it will be in dafult st
 Button size can be set based on the form where it is placed as small, xtra small and large.
 
 #### `fdButtonGroupedClass: boolean = false;`
+
 if it true then button will act as grouped button
     @HostBinding('class.fd-button--grouped')
     fdButtonGroupedClass: boolean = false;
@@ -58,15 +59,16 @@ if it true then button will act as grouped button
 Along with the existing options in button component below options will be added in it.
 
 #### ` fdButtonGroupClass: boolean = true;`
- It will be binded with fd-button-group class by defaulr
-                 /** @hidden */
+***
+ It will be binded with fd-button-group class by default
+                 /** @hidden **/
                 @HostBinding('class.fd-button-group')
                 fdButtonGroupClass: boolean = true;
 ---
 
 ### Event Bindings==> button component V1.0
 ***
-  /**Hiden**/
+  /**@Hiden**/
 onChangeValues(data: any) {
     this.data = data;
     const clickedElement = data.target || data.srcElement;
