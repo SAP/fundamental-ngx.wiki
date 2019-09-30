@@ -273,6 +273,6 @@ export class ButtonGoupComponent {
 button-group.component.html
 
 <div class="fd-button--grouped" >
-          <fdp-button *ngFor="let button of buttonsGroup.toArray();><ng-content><ng-content></fdp-button>   
+          <fdp-button *ngFor="let button of groupBtnItems;><ng-content><ng-content></fdp-button>   
 </div>
 ```
