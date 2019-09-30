@@ -49,8 +49,10 @@ Button size can be set based on the form where it is placed as small, xtra small
 #### `fdButtonGroupedClass: boolean = false;`
 
 if it true then button will act as grouped button
+```html
     @HostBinding('class.fd-button--grouped')
     fdButtonGroupedClass: boolean = false;
+```
 
 ### Property Bindings in ==> Grouped button component V1.0
 ***
@@ -61,14 +63,18 @@ Along with the existing options in button component below options will be added 
 #### ` fdButtonGroupClass: boolean = true;`
 ***
  It will be binded with fd-button-group class by default
+```html
                  /** @hidden **/
                 @HostBinding('class.fd-button-group')
                 fdButtonGroupClass: boolean = true;
+```
 ---
+
 
 ### Event Bindings==> button component V1.0
 ***
-  /**@Hiden**/
+```html 
+ /**@Hiden**/
 onChangeValues(data: any) {
     this.data = data;
     const clickedElement = data.target || data.srcElement;
@@ -82,6 +88,7 @@ onChangeValues(data: any) {
       clickedElement.classList.add('is-selected');
     }
   }
+```
 This will fix the grouped button bugs found in fundamental-ngx/core. 
 1. On select of another button previous button remains selected.
 2. On click, on the screen anywhere the selected button will become unselected.
