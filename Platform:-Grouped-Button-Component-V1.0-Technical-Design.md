@@ -188,4 +188,91 @@ export interface GroupBtnItem {
             @Manju can confirm on the same
 
 
- 
+ ```html
+
+button.component.ts
+import { Component, Input, ElementRef, Output, EventEmitter, OnInit } from '@angular/core';
+
+export type ButtonType = 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main';
+export type ButtonOptions = 'light' | 'emphasized' | '';
+
+export interface GroupBtnItem {
+                    size:string;
+                    state:string;
+                    options:string;
+                    compress:boolean;
+                    type:type;
+}
+
+@Component({
+    selector: 'fdp-button',
+    templateUrl: './button.component.html',
+    styleUrls: ['./button.component.scss']
+})
+export class ButtonComponent {
+    private _elementRef: ElementRef;
+
+    /** Whether to compress the button. */
+    @Input() compress: boolean;
+
+    /** The icon to include in the button */
+    @Input() glyph: string;
+
+    /** Whether the button is disabled. */
+    @Input()
+    disabled: boolean;
+
+    /** The type of the button. Types include 'standard', 'positive', 'medium', and 'negative'.
+     * Leave empty for default (Action button).'*/
+    @Input() type: ButtonType;
+
+    /** Button options.  Options include 'emphasized' and 'light'. Leave empty for default.' */
+    @Input() options: ButtonOptions | ButtonOptions[];
+
+    /** Event sent when button is clicked */
+    @Output()
+    buttonClicked = new EventEmitter();
+
+    /**
+     *  Handles button click
+     */
+    public onBtnClick($event: any) {
+        this.buttonClicked.emit();
+    }
+
+ButtonGoupComponent.ts
+@Component({
+    selector: 'fdp-group-button',
+    templateUrl: './buttonGroup.component.html',
+    styleUrls: ['./buttonGroup.component.scss']
+})
+export class ButtonGoupComponent {
+    private _elementRef: ElementRef;
+
+    /** Whether to compress the button. */
+    @Input() compress: boolean;
+
+    /** The icon to include in the button */
+    @Input() glyph: string;
+
+    /** Whether the button is disabled. */
+    @Input()
+    disabled: boolean;
+
+    /** The type of the button. Types include 'standard', 'positive', 'medium', and 'negative'.
+     * Leave empty for default (Action button).'*/
+    @Input() type: ButtonType;
+
+    /** Button options.  Options include 'emphasized' and 'light'. Leave empty for default.' */
+    @Input() options: ButtonOptions | ButtonOptions[];
+
+   @Input() groupBtnItems: GroupBtnItem[];
+}
+
+
+button-group.component.html
+
+<div class="fd-button--grouped" >
+          <fdp-button *ngFor="let button of buttonsGroup.toArray();><ng-content><ng-content></fdp-button>   
+</div>
+```
