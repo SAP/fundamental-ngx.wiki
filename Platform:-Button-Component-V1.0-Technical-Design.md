@@ -10,20 +10,20 @@ The button lets users trigger an action by clicking or tapping it, or by pressin
 ```html
  <fdp-button 
          [options]="options"
-         [size]="size"
+         [compress]="compress"
          [glyph]="glyph"
          [disabled]="disabled" 
          (click)="onBtnClick($event)"
-         [fdType]="type">Button Content</fdp-button>
+         [type]="type">Button Content</fdp-button>
 ```
 
 ### Property Bindings
 
-#### `size: sizeType`
+#### `compress: boolean`
 
-The "size" property allows the user to set the sizes of the button such as small. Which will act as compact button.
-small=> button height will be 28px.
-default or no value set==> height will be 36px.
+The "compress" property allows the user to compress it. It will act as compact button.
+compressed=> button height will be 28px.
+non compressed==> height will be 36px.
 
 #### `glyph: string`
 
