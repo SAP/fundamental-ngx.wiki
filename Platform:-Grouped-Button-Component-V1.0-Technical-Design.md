@@ -133,8 +133,17 @@ onChangeValues(data: any) {
          {{grpButton.label}}
 </fdp-button>   
 </div>
+```
 
 
+### button-GroupBtnItem.ts
+export interface GroupBtnItem {
+                   size:string;
+                   state:string;
+                   options:string;
+                   compress:boolean;
+                   type:type;
+}
 ---
 
 ### Two-Way Bindings
