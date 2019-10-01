@@ -39,7 +39,6 @@ Note:
 
 -`MegaMenuItems` with `children` cannot be selectable or disabled.
 
--although _`children` are optional, a menu qualifies to be a Mega Menu if there is at least one item with `children`. Is this understanding right?_
 
 ##### MegaMenuSubItems
     MegaMenuSubItems consists of: 
@@ -51,7 +50,7 @@ Note:
     * `disabled`- if this item is to appear in disabled state. (Optional)
     * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
     * `callback()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
-_should this have `children` or `groupItems`? Since this is only 2 level, is it required?_
+    * `children`- sub-sub-items for this child menu. (Optional)
 
 An example of how `menuData` would look like is:
 ```
@@ -109,12 +108,12 @@ const data = [{
 
 `separator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
 
-_#### `scrolling: boolean`_
+#### `scrolling: boolean`
 
-_`scrolling` specifies if the menu should scroll. This field is optional. Default is set to false._
+`scrolling` specifies if the menu should scroll. This will apply scrolling to Mega Menu globally; to parent and its sub-menus. This field is optional. Default is set to false.
 
-_#### `scrollLimit: number`_
-_`scrollLimit` specifies the number of items to be displayed after which scrolling begins. This field is optional. Default is set to the total number of items in order to display all items._
+#### `scrollLimit: number`
+`scrollLimit` specifies the number of items to be displayed after which scrolling begins. This will apply scrolling to Mega Menu globally; to parent and its sub-menus. This field is optional. Default is set to the total number of items in order to display all items.
 
 #### `width: string`
 `width` specifies the maximum width the Menu and sub-menu should take. Minimum width is set to 192px. This field is optional.
@@ -178,6 +177,8 @@ export interface MegaMenuSubItems {
     customLabel?: string;
 
     callback(): void;
+
+    children: MegaMenuSubItems[];
 }
 ```
 
@@ -225,3 +226,5 @@ _---  Parent item can be marked as `disabled`. However, it does not affect the `
 _Parent cannot be marked as `selectable`, but its `children` can be._
 
 ---
+
+## Comments
