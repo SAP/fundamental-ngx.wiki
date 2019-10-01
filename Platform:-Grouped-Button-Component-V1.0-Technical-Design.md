@@ -25,7 +25,7 @@ This is a composite component consisting of two or more normal buttons logically
 ```html
 export class ButtonGoupeExampleComponent implements ngInit{
 
-//*****instance of the groupBtn it holds common values to all the buttons.***/
+//*****it holds the list of buttons added by user along with the values.***/
 
  @Input() buttonList: ButtonComponent[]=[];
           
