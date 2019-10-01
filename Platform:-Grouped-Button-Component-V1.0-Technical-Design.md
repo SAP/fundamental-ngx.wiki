@@ -11,22 +11,23 @@ This is a composite component consisting of two or more normal buttons logically
 
 ```html
  <fdp-buttons-group 
-                      [size]="size"
-                      [state]="state" 
-                      [options]="options"
-                      [compress]="compress"
-                      [type]="type">
-              <fdp-button
-                      [id]="id"
-                      [fdButtonGroupedClass]=true
-                      [glyph]="glyph"
-                      [disabled]="disabled" 
-                       *ngFor="let button of buttonlist"
-                      (click)="onBtnClick($event)">Button Content
-              </fdp-button>
-</fdp-buttons-group>
+         [buttons]="buttonList" 
+         [size]='xs'
+         [type]='type'
+         [options]='option'
+         [compact]='true|false'>
+<fdp-buttons-group>
 ```
-
+***buttonGroupExample.component.ts**
+export class ButtonGoupeExampleComponent implements ngInit{
+//instance of the groupBtn it holds common values to all the buttons.
+ @Input() buttonList<fd-button>: GroupBtnItems[]=[];
+          
+         ngOninit(){
+         this.buttonList.push(new GroupBtnItem('button1', 'btn1'...));
+         this.buttonList.push(new GroupBtnItem('button2', 'btn2',...));}
+}
+}
 ### Property Bindings in ==> button component V1.0
 ***
 
