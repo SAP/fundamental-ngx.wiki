@@ -63,6 +63,8 @@ In state user can set the state of the button by default it will be in dafult st
 ### Property Bindings in ==> button Group component V1.0
 ***
 ```html
+`@viewChildren('title') buttonCmps: Querylist<ButtonComponent>'
+access the button component to set the size,type and options from group.
 `@Input() type:string;`
 `@Input() options: string;`
 `@Input() size: small | xtra-small | large`
@@ -105,9 +107,17 @@ import {GroupBtnItem} from ./GroupButtonItems;
 })
 export class ButtonGoupComponent implements ngInit,GroupBtnItem{
 //instance of the groupBtn it holds common values to all the buttons.
+ @viewChildren('title') buttonCmps: Querylist<ButtonComponent>;
  @Input() buttons: ButtonComponent[]=[];
  @Input() size: string;
  @Input() type:string;
+
+constructor()
+{
+this.buttonCmps.foreach(e==> e.size ='this.size')}
+this.buttonCmps.foreach(e==>e.options='this.option')}
+this.buttonCmps.foreach(e==>e.type='this.type')}
+}
  /**@Hiden**/
 onChangeValues(data: any) {
     this.data = data;
