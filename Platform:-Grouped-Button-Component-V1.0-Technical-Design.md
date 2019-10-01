@@ -196,13 +196,12 @@ import { Component, Input, ElementRef, Output, EventEmitter, OnInit } from '@ang
 export type ButtonType = 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main';
 export type ButtonOptions = 'light' | 'emphasized' | '';
 
-export class GroupBtnItem {
+export interface GroupBtnItem {
                     size:string;
                     state:string;
                     options:string;
                     compress:boolean;
                     type:type;
-  Constructer(public size:string, public state:string:string, public options:string, public type:string)
 }
 
 @Component({
@@ -251,9 +250,12 @@ import {GroupBtnItem} from ./GroupButtonItems;
     templateUrl: './buttonGroup.component.html',
     styleUrls: ['./buttonGroup.component.scss']
 })
-export class ButtonGoupComponent implements ngInit{
+export class ButtonGoupComponent implements ngInit,GroupBtnItem{
 //instance of the groupBtn it holds common values to all the buttons.
- @Input() buttons: GroupBtnItems[]=[];
+ @Input() buttons: ButtonComponent[]=[];
+ @Input() size: string;
+ @Input() type:string;
+
          ngOninit(){}
 }
 }
@@ -262,19 +264,20 @@ export class ButtonGoupComponent implements ngInit{
 **button-group.component.html**
 
 <div class="fd-button--grouped" *ngFor="let grpButton of buttons">
-          <fdp-button [label]='grpButton.label' [id]='grpButton.id' [size]='grpButton.size'>
-          <ng-content><ng-content>
+          <fdp-button [id]='grpButton.id' [size]='grpButton.size'>
+         {{grpButton.label}}
 </fdp-button>   
 </div>
 **buttonGroupExample.component.html**
-<fdp-buttons-group [buttons]="buttonList"><fdp-buttons-group>
+<fdp-buttons-group [buttons]="buttonList" [size]='xs' [type]='option'><fdp-buttons-group>
 ***buttonGroupExample.component.ts**
 export class ButtonGoupeExampleComponent implements ngInit{
 //instance of the groupBtn it holds common values to all the buttons.
  @Input() buttonList: GroupBtnItems[]=[];
+          
          ngOninit(){
-         this.buttonList.push(new GroupBtnItem('button1', 'btn1',......));
-         this.buttonList.push(new GroupBtnItem('button2', 'btn2',......));}
+         this.buttonList.push(new GroupBtnItem('button1', 'btn1'...));
+         this.buttonList.push(new GroupBtnItem('button2', 'btn2',...));}
 }
 }
          
