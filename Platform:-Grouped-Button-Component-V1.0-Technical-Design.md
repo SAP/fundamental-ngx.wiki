@@ -155,11 +155,10 @@ onChangeValues(data: any) {
 ### button-GroupBtnItem.ts
 ```html
 export interface GroupBtnItem {
-                   size:string;
-                   state:string;
-                   options:string;
-                   compress:boolean;
-                   type:type;
+                   size?:string;
+                   options?:string;
+                   compress?:boolean;
+                   type?:type;
 }
 ```
 ---
