@@ -242,32 +242,15 @@ export class ButtonComponent {
     }
 
 **ButtonGoupComponent.ts**
+import {GroupBtnItem} from ./GroupButtonItems;
 @Component({
     selector: 'fdp-group-button',
     templateUrl: './buttonGroup.component.html',
     styleUrls: ['./buttonGroup.component.scss']
 })
-export class ButtonGoupComponent {
-    private _elementRef: ElementRef;
-
-    /** Whether to compress the button. */
-    @Input() compress: boolean;
-
-    /** The icon to include in the button */
-    @Input() glyph: string;
-
-    /** Whether the button is disabled. */
-    @Input()
-    disabled: boolean;
-
-    /** The type of the button. Types include 'standard', 'positive', 'medium', and 'negative'.
-     * Leave empty for default.'*/
-    @Input() type: ButtonType;
-
-    /** Button options.  Options include 'emphasized' and 'light'. Leave empty for default.' */
-    @Input() options: ButtonOptions | ButtonOptions[];
-
-   @Input() groupBtnItems: GroupBtnItem[];
+export class ButtonGoupComponent implements ngInit{
+//instance of the groupBtn it holds common values to all the buttons.
+ @Input() groupBtnItems: GroupBtnItem[]=[];
 }
 
 
