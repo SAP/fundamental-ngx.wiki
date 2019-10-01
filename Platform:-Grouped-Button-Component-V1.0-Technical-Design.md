@@ -62,11 +62,11 @@ In state user can set the state of the button by default it will be in dafult st
 
 ### Property Bindings in ==> button Group component V1.0
 ***
-
-### `@Input() type:string;`
-### `@Input() options: string;`
-### `@Input() size: small | xtra-small | large`
-
+```html
+`@Input() type:string;`
+`@Input() options: string;`
+`@Input() size: small | xtra-small | large`
+```
 Button size can be set based on the form where it is placed as small, xtra small and large.
 
 Implemented from GroupButton interface used for all the button components.
@@ -93,7 +93,7 @@ This will fix the grouped button bugs found in fundamental-ngx/core.
 1. On select of another button previous button remains selected.
 2. On click, on the screen anywhere the selected button will become unselected.
 
-### button-goup-component.ts
+### button-group-component.ts
 
 ```html
 **ButtonGoupComponent.ts**
