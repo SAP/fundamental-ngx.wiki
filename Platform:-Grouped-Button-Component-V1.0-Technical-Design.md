@@ -73,6 +73,7 @@ it will hold the number of button components to be created along with the requir
 
 #### `  @Input() size: string;`
 #### `  @Input() type:string;`
+#### `  @Input() options: string;`
 Implemented from GroupButton interface used for all the button components.
 
 
@@ -106,10 +107,38 @@ This will fix the grouped button bugs found in fundamental-ngx/core.
 Nothing required
 
 
+### Sample code in the files
 
+```html
+**ButtonGoupComponent.ts**
+import {GroupBtnItem} from ./GroupButtonItems;
+@Component({
+    selector: 'fdp-group-button',
+    templateUrl: './buttonGroup.component.html',
+    styleUrls: ['./buttonGroup.component.scss']
+})
+export class ButtonGoupComponent implements ngInit,GroupBtnItem{
+//instance of the groupBtn it holds common values to all the buttons.
+ @Input() buttons: ButtonComponent[]=[];
+ @Input() size: string;
+ @Input() type:string;
 
+         ngOninit(){}
+}
+}
 
+```
 
+```html
+**button-group.component.html**
+
+<div class="fd-button--grouped" *ngFor="let grpButton of buttons">
+          <fdp-button [id]='grpButton.id' [size]='grpButton.size'>
+         {{grpButton.label}}
+</fdp-button>   
+</div>
+
+```
 #### `state: is-selected | is-disabled | is-default`
 In state user can set the state of the button by default it will be in dafult state
 
