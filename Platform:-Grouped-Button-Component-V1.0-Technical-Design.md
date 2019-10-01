@@ -18,9 +18,15 @@ This is a composite component consisting of two or more normal buttons logically
          [compact]='true|false'>
 <fdp-buttons-group>
 ```
-***buttonGroupExample.component.ts**
+
+
+
+***buttonGroupExample.component.ts***
+
 export class ButtonGoupeExampleComponent implements ngInit{
-//instance of the groupBtn it holds common values to all the buttons.
+
+//*****instance of the groupBtn it holds common values to all the buttons.***/
+
  @Input() buttonList<fd-button>: GroupBtnItems[]=[];
           
          ngOninit(){
