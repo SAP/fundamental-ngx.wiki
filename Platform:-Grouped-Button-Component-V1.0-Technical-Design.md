@@ -173,7 +173,7 @@ The programatic way could be:
 ```    
 
 ```ts
-export interface GroupBtnItem {
+export class GroupBtnItem {
   size: number,
   state: BtnState,
   ... 
@@ -196,12 +196,13 @@ import { Component, Input, ElementRef, Output, EventEmitter, OnInit } from '@ang
 export type ButtonType = 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main';
 export type ButtonOptions = 'light' | 'emphasized' | '';
 
-export interface GroupBtnItem {
+export class GroupBtnItem {
                     size:string;
                     state:string;
                     options:string;
                     compress:boolean;
                     type:type;
+  Constructer(public size:string, public state:string:string, public options:string, public type:string)
 }
 
 @Component({
