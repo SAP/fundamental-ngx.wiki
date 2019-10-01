@@ -30,8 +30,8 @@ export class ButtonGoupeExampleComponent implements ngInit{
  @Input() buttonList: ButtonComponent[]=[];
           
          ngOninit(){
-         this.buttonList.push(new GroupBtnItem('button1', 'btn1'...));
-         this.buttonList.push(new GroupBtnItem('button2', 'btn2',...));}
+         this.buttonList.push(new ButtonComponent('button1', 'btn1'...));
+         this.buttonList.push(new ButtonComponent('button2', 'btn2',...));}
 }
 }
 
