@@ -50,6 +50,9 @@ if it true then button will act as grouped button
     @HostBinding('class.fd-button--grouped')
     fdButtonGroupedClass: boolean = false;
 ```
+```
+#### `state: is-selected | is-disabled | is-default`
+In state user can set the state of the button by default it will be in dafult state
 
 ### Property Bindings in ==> Grouped button component V1.0
 ***
@@ -74,6 +77,10 @@ it will hold the number of button components to be created along with the requir
 #### `  @Input() size: string;`
 #### `  @Input() type:string;`
 #### `  @Input() options: string;`
+
+#### ` @Input() size: small | xtra-small | large`
+Button size can be set based on the form where it is placed as small, xtra small and large.
+
 Implemented from GroupButton interface used for all the button components.
 
 
@@ -135,12 +142,7 @@ export class ButtonGoupComponent implements ngInit,GroupBtnItem{
 </fdp-button>   
 </div>
 
-```
-#### `state: is-selected | is-disabled | is-default`
-In state user can set the state of the button by default it will be in dafult state
 
-#### `size: small | xtra-small | large`
-Button size can be set based on the form where it is placed as small, xtra small and large.
 ---
 
 ### Two-Way Bindings
