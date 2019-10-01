@@ -2,7 +2,7 @@
 
 ## Summary
 
-The Alert Component is used to inform the user about select application statuses or events. The application developer will be able to craft their customized message in the alert component and display it as one of five alert types: 'information', 'warning', 'error', 'success', and 'default'.
+The Alert Component is used to inform the user about select application statuses or events. The application developer will be able to craft their customized message in the alert component and display it as one of five alert types: 'information', 'warning', 'error', 'success', and 'default'. The Alert Component can be configured to be dismissed by user action or after a set duration.
 
 ## Design
 
@@ -28,7 +28,9 @@ Default: 'default'
 
 #### `dismissible: boolean`
 
-The `dismissible` property toggles whether or not the alert can be dismissed by the user. If set to 'true', then the dismiss icon ('X') will not be displayed.
+The `dismissible` property toggles whether or not the alert can be dismissed by the user. If set to 'true', then the a dismiss icon ('X') will be displayed in the upper corner of the alert box.
+
+Default: true
 
 #### `duration: number`
 
