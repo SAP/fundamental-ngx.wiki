@@ -1,4 +1,4 @@
-# Button Component
+# Grouped Button Component
 
 ## Summary
 
@@ -101,7 +101,7 @@ This will fix the grouped button bugs found in fundamental-ngx/core.
 **ButtonGoupComponent.ts**
 import {GroupBtnItem} from ./GroupButtonItems;
 @Component({
-    selector: 'fdp-group-button',
+    selector: 'fdp-group-buttons',
     templateUrl: './buttonGroup.component.html',
     styleUrls: ['./buttonGroup.component.scss']
 })
