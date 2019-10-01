@@ -27,7 +27,7 @@ export class ButtonGoupeExampleComponent implements ngInit{
 
 //*****instance of the groupBtn it holds common values to all the buttons.***/
 
- @Input() buttonList<fd-button>: GroupBtnItems[]=[];
+ @Input() buttonList<buttonComponent>: GroupBtnItems[]=[];
           
          ngOninit(){
          this.buttonList.push(new GroupBtnItem('button1', 'btn1'...));
