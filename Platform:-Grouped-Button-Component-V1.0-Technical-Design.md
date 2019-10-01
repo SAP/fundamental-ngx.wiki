@@ -137,6 +137,7 @@ onChangeValues(data: any) {
 
 
 ### button-GroupBtnItem.ts
+```html
 export interface GroupBtnItem {
                    size:string;
                    state:string;
@@ -144,6 +145,7 @@ export interface GroupBtnItem {
                    compress:boolean;
                    type:type;
 }
+```
 ---
 
 ### Two-Way Bindings
