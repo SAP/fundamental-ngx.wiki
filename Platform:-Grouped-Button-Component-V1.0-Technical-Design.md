@@ -8,7 +8,7 @@ This is a composite component consisting of two or more normal buttons logically
 
 
 ## Design
-
+***buttonGroupExample.component.html/signature***
 ```html
  <fdp-buttons-group 
          [buttons]="buttonList" 
