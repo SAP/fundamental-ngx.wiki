@@ -141,7 +141,7 @@ onChangeValues(data: any) {
 ### button-group.component.html
 ```html
 <div class="fd-button--grouped" *ngFor="let grpButton of buttons">
-          <fdp-button [fdButtonGroupedClass]='true' [id]='grpButton.id' [size]='parent.size' [type]='parent.type'.......>
+          <fdp-button [fdButtonGroupedClass]='true' [id]='grpButton.id' [size]='size' [type]='type'.......>
          {{grpButton.label}}
 </fdp-button>   
 </div>
