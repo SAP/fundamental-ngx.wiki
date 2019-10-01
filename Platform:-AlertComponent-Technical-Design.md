@@ -106,4 +106,8 @@ This method hides the alert component.
 * Are there restrictions on the content body of the alert?
 
 
+@Frank
+
+Can render an alert from the code? Just pasing text adn type? (From Service)
+
 ## Comments
