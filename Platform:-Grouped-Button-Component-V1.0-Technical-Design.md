@@ -44,18 +44,21 @@ export class ButtonGoupeExampleComponent implements ngInit{
 ***
 Along with the existing options in button component below options will be added in it
 ```html
-### `fdButtonGroupedClass: boolean = false;`
+ `fdButtonGroupedClass: boolean = false;`
 ```
 if it true then the button will act as a grouped button
 ```html
     @HostBinding('class.fd-button--grouped')
     fdButtonGroupedClass: boolean = false;
-```
-```
-#### `state: is-selected | is-disabled | is-default`
+
+### `state: is-selected | is-disabled | is-default`
 In state user can set the state of the button by default it will be in dafult state
 
-------
+```
+
+
+
+
 
 ### Property Bindings in ==> button Group component V1.0
 ***
