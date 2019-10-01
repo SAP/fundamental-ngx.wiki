@@ -53,10 +53,9 @@ if it true then button will act as grouped button
 ```
 #### `state: is-selected | is-disabled | is-default`
 In state user can set the state of the button by default it will be in dafult state
-
-### Property Bindings in ==> Grouped button component V1.0
+---
+### Property Bindings in ==> button component V1.0
 ***
-
 
 Along with the existing options in button component below options will be added in it.
 
