@@ -27,7 +27,7 @@ export class ButtonGoupeExampleComponent implements ngInit{
 
 //*****instance of the groupBtn it holds common values to all the buttons.***/
 
- @Input() buttonList<buttonComponent>: GroupBtnItems[]=[];
+ @Input() buttonList: ButtonComponent[]=[];
           
          ngOninit(){
          this.buttonList.push(new GroupBtnItem('button1', 'btn1'...));
@@ -108,7 +108,11 @@ import {GroupBtnItem} from ./GroupButtonItems;
 export class ButtonGoupComponent implements ngInit,GroupBtnItem{
 //instance of the groupBtn it holds common values to all the buttons.
  @viewChildren('title') buttonCmps: Querylist<ButtonComponent>;
+
+//holds number of buttons added by user
  @Input() buttons: ButtonComponent[]=[];
+
+
  @Input() size: string;
  @Input() type:string;
 
