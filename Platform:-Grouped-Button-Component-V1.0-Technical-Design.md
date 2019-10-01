@@ -212,6 +212,9 @@ export class GroupBtnItem {
 })
 export class ButtonComponent {
     private _elementRef: ElementRef;
+    /** instance of group button to access the values based on the object ref***/
+     @Input 
+     grpbtn:GroupBtnItem;
 
     /** Whether to compress the button. */
     @Input() compress: boolean;
@@ -260,7 +263,14 @@ export class ButtonGoupComponent implements ngInit{
 
 **button-group.component.html**
 
-<div class="fd-button--grouped" *ngFor="let button of groupBtnItems;>
-          <fdp-button><ng-content><ng-content></fdp-button>   
+<div class="fd-button--grouped" *ngFor="let button of groupBtnItems">
+          <fdp-button [label]='button.label' [id]='button.id' [size]='button.size'>
+          <ng-content><ng-content>
+</fdp-button>   
 </div>
+**button.component.html**
+
+<button fd-button []>
+          <ng-content><ng-content>  
+</button>
 ```
