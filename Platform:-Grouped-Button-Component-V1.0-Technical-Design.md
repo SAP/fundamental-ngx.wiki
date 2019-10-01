@@ -104,10 +104,9 @@ This will fix the grouped button bugs found in fundamental-ngx/core.
 
 ### Event Bindings==> group button component V1.0
 ***
-Nothing required
 
 
-### Sample code in the files
+### ButtonGoupComponent.ts
 
 ```html
 **ButtonGoupComponent.ts**
@@ -128,12 +127,10 @@ export class ButtonGoupComponent implements ngInit,GroupBtnItem{
 }
 
 ```
-
+### button-group.component.html
 ```html
-**button-group.component.html**
-
 <div class="fd-button--grouped" *ngFor="let grpButton of buttons">
-          <fdp-button [id]='grpButton.id' [size]='grpButton.size'>
+          <fdp-button [fdButtonGroupedClass]='true' [id]='grpButton.id' [size]='parent.size' [type]='parent.type'.......>
          {{grpButton.label}}
 </fdp-button>   
 </div>
