@@ -53,38 +53,17 @@ if it true then button will act as grouped button
 ```
 #### `state: is-selected | is-disabled | is-default`
 In state user can set the state of the button by default it will be in dafult state
+
 ---
-### Property Bindings in ==> button component V1.0
+
+### Property Bindings in ==> button Group component V1.0
 ***
-
-Along with the existing options in button component below options will be added in it.
-
-#### ` fdButtonGroupClass: boolean = true;`
-***
- It will be binded with fd-button-group class by default
-```html
-                 /** @hidden **/
-                @HostBinding('class.fd-button-group')
-                fdButtonGroupClass: boolean = true;
-```
-
-
-#### ` @Input() buttons: ButtonComponent[]=[];`
-
-it will hold the number of button components to be created along with the required data.
-
-#### `  @Input() size: string;`
 #### `  @Input() type:string;`
 #### `  @Input() options: string;`
-
 #### ` @Input() size: small | xtra-small | large`
 Button size can be set based on the form where it is placed as small, xtra small and large.
 
 Implemented from GroupButton interface used for all the button components.
-
-
----
-
 
 ### Event Bindings==> button Group component V1.0
 ***
@@ -108,11 +87,7 @@ This will fix the grouped button bugs found in fundamental-ngx/core.
 1. On select of another button previous button remains selected.
 2. On click, on the screen anywhere the selected button will become unselected.
 
-### Event Bindings==> group button component V1.0
-***
-
-
-### ButtonGoupComponent.ts
+### button-goup-component.ts
 
 ```html
 **ButtonGoupComponent.ts**
@@ -127,6 +102,20 @@ export class ButtonGoupComponent implements ngInit,GroupBtnItem{
  @Input() buttons: ButtonComponent[]=[];
  @Input() size: string;
  @Input() type:string;
+ /**@Hiden**/
+onChangeValues(data: any) {
+    this.data = data;
+    const clickedElement = data.target || data.srcElement;
+    const isCertainButtonAlreadyActive = clickedElement.parentElement.querySelector(
+      '.is-selected'
+    );
+    if (isCertainButtonAlreadyActive) {
+      isCertainButtonAlreadyActive.classList.remove('is-selected');
+      isCertainButtonAlreadyActive.classList.add('is-default');
+      clickedElement.classList.remove('is-default');
+      clickedElement.classList.add('is-selected');
+    }
+  }
 
          ngOninit(){}
 }
