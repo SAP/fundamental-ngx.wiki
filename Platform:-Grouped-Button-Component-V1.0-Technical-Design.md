@@ -173,7 +173,7 @@ The programatic way could be:
 ```    
 
 ```ts
-export class GroupBtnItem {
+export interface GroupBtnItem {
   size: number,
   state: BtnState,
   ... 
