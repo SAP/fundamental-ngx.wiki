@@ -251,6 +251,10 @@ import {GroupBtnItem} from ./GroupButtonItems;
 export class ButtonGoupComponent implements ngInit{
 //instance of the groupBtn it holds common values to all the buttons.
  @Input() groupBtnItems: GroupBtnItem[]=[];
+         ngOninit(){
+         this.groupBtnItems.push(new GroupBtnItem('button1', 'btn1',......));
+         this.groupBtnItems.push(new GroupBtnItem('button2', 'btn2',......));
+}
 }
 
 
