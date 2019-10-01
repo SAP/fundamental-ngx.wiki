@@ -62,9 +62,9 @@ In state user can set the state of the button by default it will be in dafult st
 
 ### Property Bindings in ==> button Group component V1.0
 ***
-#### `  @Input() type:string;`
-#### `  @Input() options: string;`
-#### ` @Input() size: small | xtra-small | large`
+`  @Input() type:string;`
+`  @Input() options: string;`
+` @Input() size: small | xtra-small | large`
 Button size can be set based on the form where it is placed as small, xtra small and large.
 
 Implemented from GroupButton interface used for all the button components.
