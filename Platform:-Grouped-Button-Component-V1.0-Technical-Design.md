@@ -22,7 +22,7 @@ This is a composite component consisting of two or more normal buttons logically
 
 
 ***buttonGroupExample.component.ts***
-
+```html
 export class ButtonGoupeExampleComponent implements ngInit{
 
 //*****instance of the groupBtn it holds common values to all the buttons.***/
@@ -34,18 +34,15 @@ export class ButtonGoupeExampleComponent implements ngInit{
          this.buttonList.push(new GroupBtnItem('button2', 'btn2',...));}
 }
 }
+
+```
+
+
+
+
 ### Property Bindings in ==> button component V1.0
 ***
-
-
-Along with the existing options in button component below options will be added in it.
-
-#### `state: is-selected | is-disabled | is-default`
-In state user can set the state of the button by default it will be in dafult state
-
-#### `size: small | xtra-small | large`
-Button size can be set based on the form where it is placed as small, xtra small and large.
-
+Along with the existing options in button component below options will be added in it
 #### `fdButtonGroupedClass: boolean = false;`
 
 if it true then button will act as grouped button
@@ -68,10 +65,21 @@ Along with the existing options in button component below options will be added 
                 @HostBinding('class.fd-button-group')
                 fdButtonGroupClass: boolean = true;
 ```
+
+
+#### ` @Input() buttons: ButtonComponent[]=[];`
+
+it will hold the number of button components to be created along with the required data.
+
+#### `  @Input() size: string;`
+#### `  @Input() type:string;`
+Implemented from GroupButton interface used for all the button components.
+
+
 ---
 
 
-### Event Bindings==> button component V1.0
+### Event Bindings==> button Group component V1.0
 ***
 ```html 
  /**@Hiden**/
@@ -97,6 +105,16 @@ This will fix the grouped button bugs found in fundamental-ngx/core.
 ***
 Nothing required
 
+
+
+
+
+
+#### `state: is-selected | is-disabled | is-default`
+In state user can set the state of the button by default it will be in dafult state
+
+#### `size: small | xtra-small | large`
+Button size can be set based on the form where it is placed as small, xtra small and large.
 ---
 
 ### Two-Way Bindings
