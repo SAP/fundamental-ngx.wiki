@@ -194,14 +194,34 @@ N/A
 For Manju-
 1. Does the child menu also need to be grouped? It can become more complex than it already is. 
 
+_--- The child menu need not be grouped, since it already defines 'menu items of a particular type'. Groups can remain in parent level alone._
+
 2. FRD specifies max of 2-level nesting. What do we mean by 2-level nesting; 2 sub-sub-levels or 1 parent and 1 sub-level?
+
+_--- 2-level means parent->sub-menu->sub-sub-menu._
 
 3. Since it is 2-level nesting, should sub-items themselves have children->sub-sub-items?
 
+_--- yes, same as above, but not more than that._
+
 4. Are we defining scrolling for sub-menus as well? If yes, we need to think how user will specify scrolling for sub-menu and if he can give separate values to parent menu and sub-menu. i.e. `scrolling false` for parent, and `true` for sub-menu.
+
+_--- Two ways to go about this:_
+
+_1. scrolling should be present for child as well as parent, but how will we customise `scrolling` and `scrollLimit` for parent and child separately? - low priority_
+
+_2. same values of `scrollLimit` apply across all levels. For now, we should implement this._
+
+
 
 5. What if user does not specify any child elements? Are we forcing user to specify `children` to qualify as mega menu? Should `children` be mandatory for at least one item?
 
+_---  `children` need not be mandatory. It can be optional, but it should look like a normal menu component. We are not enforcing any restriction to enforce Mega Menu, it is just a guideline._
+
 6. Parent menu that has children(sub-menu) cannot be selectable or disabled, or can it be? Is there a requirement that if parent is marked as selected or disabled, its child sub-menu items are all marked disabled/selected?
 
+_---  Parent item can be marked as `disabled`. However, it does not affect the `children`(sub-menu), since mouse pointer anyway does not work. However, children can individually be marked disabled and need not reflect the same to parent(in case for 3 child-items, all 3 are marked disabled, the parent item need not be marked disabled)._
 
+_Parent cannot be marked as `selectable`, but its `children` can be._
+
+---
