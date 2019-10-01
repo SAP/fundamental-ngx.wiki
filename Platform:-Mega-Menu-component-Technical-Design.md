@@ -1,0 +1,207 @@
+# Mega Menu Component
+
+## Summary
+
+The mega menu is a menu with a multi-level hierarchy. It has a top-level menu and submenus. The expand icon beside a menu item triggers the submenu. 
+
+Like the [Menu Component](https://github.com/SAP/fundamental-ngx/wiki/Platform%3A-Menu-component-Technical-Design), Mega Menu can also contain icons, separators, and grouped items. A Mega Menu can be nested up to 2 levels.
+
+The items in the parent menu can be grouped(still part of parent-menu), have children(the sub-menu), be selected, have custom labels and can have callbacks for specific click actions.
+
+## Design:
+
+```html
+<fdp-mega-menu 
+        #megaMenuData 
+        [separator]='true|false'
+        [scrolling]='true|false' 
+        [scrollLimit]='any number' 
+        [width]="'width-in-px'" >
+</fdp-mega-menu>
+```
+
+### Template Local Variable
+
+#### `#megaMenuData : MegaMenuItems[] or MegaMenuSubItems[]` 
+is a local reference variable which consists of items of type MegaMenuItems or MegaMenuSubItems. 
+
+##### MegaMenuItems 
+    MegaMenuItems consists of: 
+    * `label`- the name of the parent item or group header. (Required)
+    * `icon`- icon to display for all items part of this group. (Optional)
+    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `groupItems`- all the **MegaMenuItems** that are part of this group. (Optional)
+    * `children`- all the **MegaMenuSubItems** that will form the sub-menu. (Optional)
+    * `callback`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
+Note: 
+
+-`callback` should not be allowed if item has `children`, since clicking on parent item only opens sub-menu and does nothing else. Similarly, `callback` should not be allowed if item has `groupItems`, since clicking on group header does nothing else.
+
+-`MegaMenuItems` with `children` cannot be selectable or disabled.
+
+-although _`children` are optional, a menu qualifies to be a Mega Menu if there is at least one item with `children`. Is this understanding right?_
+
+##### MegaMenuSubItems
+    MegaMenuSubItems consists of: 
+    * `label`- the name of the item. (Required)
+    * `selectable`- menu item selectable. If item is selectable, then it will display selected/non-selected state when toggled. (Optional)
+    * `selected`- if this item is selected. (Optional)
+    * `icon`- icon to display in front of the menu label. (Optional)
+    * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
+    * `disabled`- if this item is to appear in disabled state. (Optional)
+    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `callback()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
+_should this have `children` or `groupItems`? Since this is only 2 level, is it required?_
+
+An example of how `menuData` would look like is:
+```
+const data = [{
+        label: 'First Parent Item',
+        icon: 'sap-icon--vehicle-repair',
+        children: [{                        //Represents sub-menu items
+              label: 'First Parent Sub Item 1',
+              selectable: true,
+              selected: true,
+              callback: () => {
+                alert("First Parent Sub Item 1 called");
+              }
+            },
+            {
+              label: 'First Parent Sub Item 2',
+              disabled: true,
+              customLabel: 'Second level item',
+              callback: () => {
+                alert("First Parent Sub Item 2 called");
+              }
+            }]
+      },
+      {
+        label: 'Parent Group 1',
+        groupItems: [                    //Represents group header and its items in parent menu
+           {
+              label: 'Item 1 in Group 1',
+              disabled: true,
+              callback: () => {
+                alert("Item 1 in Group 1 called");
+              }
+           },
+           {
+              label: 'Item 2 in Group 1',
+              customLabel: 'Another item',
+              callback: () => {
+                alert('Item 2 in Group 1');
+              }
+           }
+        ]
+      },
+      {
+        label: 'Third Parent Item',
+        icon: 'sap-icon--grid',
+        callback: () => {
+          alert('Third parent item called');
+        }
+      }]
+```
+
+### Property Bindings
+
+#### `separator: boolean`
+
+`separator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
+
+_#### `scrolling: boolean`_
+
+_`scrolling` specifies if the menu should scroll. This field is optional. Default is set to false._
+
+_#### `scrollLimit: number`_
+_`scrollLimit` specifies the number of items to be displayed after which scrolling begins. This field is optional. Default is set to the total number of items in order to display all items._
+
+#### `width: string`
+`width` specifies the maximum width the Menu and sub-menu should take. Minimum width is set to 192px. This field is optional.
+
+---
+
+### Event Bindings
+
+N/A
+
+---
+
+### Two-Way Bindings
+
+N/A
+
+---
+
+### Content Projection
+
+N/A
+
+---
+### Interfaces
+
+#### `MegaMenuItems`
+
+```ts
+export interface MegaMenuItems {
+    label: string;
+
+    icon?: string;
+
+    customLabel?: string;
+
+    children: MegaMenuSubItems[];
+
+    groupItems?: MegaMenuItems[];
+
+    callback()?: void;
+}
+```
+
+
+#### `MegaMenuSubItems`
+
+```ts
+export interface MegaMenuSubItems {
+    label: string;
+
+    selectable?: boolean;
+
+    selected?: boolean;
+
+    icon?: string;
+
+    secondaryIcon?: string;
+
+    disabled?: boolean;
+
+    customLabel?: string;
+
+    callback(): void;
+}
+```
+
+### Related Modules
+
+N/A
+
+### Additional Notes
+
+---
+
+## Questions
+
+For Manju-
+1. Does the child menu also need to be grouped? It can become more complex than it already is. 
+
+2. FRD specifies max of 2-level nesting. What do we mean by 2-level nesting; 2 sub-sub-levels or 1 parent and 1 sub-level?
+
+3. Since it is 2-level nesting, should sub-items themselves have children->sub-sub-items?
+
+4. Are we defining scrolling for sub-menus as well? If yes, we need to think how user will specify scrolling for sub-menu and if he can give separate values to parent menu and sub-menu. i.e. `scrolling false` for parent, and `true` for sub-menu.
+
+5. What if user does not specify any child elements? Are we forcing user to specify `children` to qualify as mega menu? Should `children` be mandatory for at least one item?
+
+6. Parent menu that has children(sub-menu) cannot be selectable or disabled, or can it be? Is there a requirement that if parent is marked as selected or disabled, its child sub-menu items are all marked disabled/selected?
+
+
