@@ -261,12 +261,7 @@ export interface GroupBtnItem {
 
  ```html
 
-**button.component.ts**
-import { Component, Input, ElementRef, Output, EventEmitter, OnInit } from '@angular/core';
-
-export type ButtonType = 'standard' | 'positive' | 'medium' | 'negative' | 'toolbar' | 'main';
-export type ButtonOptions = 'light' | 'emphasized' | '';
-
+**ButtonGoupComponent.ts**
 export interface GroupBtnItem {
                     size:string;
                     state:string;
@@ -275,46 +270,6 @@ export interface GroupBtnItem {
                     type:type;
 }
 
-@Component({
-    selector: 'fdp-button',
-    templateUrl: './button.component.html',
-    styleUrls: ['./button.component.scss']
-})
-export class ButtonComponent {
-    private _elementRef: ElementRef;
-    /** instance of group button to access the values based on the object ref***/
-     @Input 
-     grpbtn:GroupBtnItem;
-
-    /** Whether to compress the button. */
-    @Input() compress: boolean;
-
-    /** The icon to include in the button */
-    @Input() glyph: string;
-
-    /** Whether the button is disabled. */
-    @Input()
-    disabled: boolean;
-
-    /** The type of the button. Types include 'standard', 'positive', 'medium', and 'negative'.
-     * Leave empty for default (Action button).'*/
-    @Input() type: ButtonType;
-
-    /** Button options.  Options include 'emphasized' and 'light'. Leave empty for default.' */
-    @Input() options: ButtonOptions | ButtonOptions[];
-
-    /** Event sent when button is clicked */
-    @Output()
-    buttonClicked = new EventEmitter();
-
-    /**
-     *  Handles button click
-     */
-    public onBtnClick($event: any) {
-        this.buttonClicked.emit();
-    }
-
-**ButtonGoupComponent.ts**
 import {GroupBtnItem} from ./GroupButtonItems;
 @Component({
     selector: 'fdp-group-button',
@@ -363,7 +318,25 @@ export class ButtonGoupeExampleComponent implements ngInit{
 ```html
 
 
-1).Button Groupe should support multiselect, add an attribute "[multi]= true" for this behaviour - > Frank and Manav.
-     @Manju and @Kenny I need FRD and spec in case of multiselect. To see how the expected behaviour at the end and UI should be.
+1).Button Groupe should support multiselect, add an attribute "[multi]= true" for this behaviour - >  By Frank and Manav.
+
+       ==>@Manju and @Kenny I need FRD and spec in case of multiselect. To see how the expected behaviour at the end and UI should be.
+
+
+2).User will not create array of instances better approach is to allow then to add <button tag in view.Remove instance creation.-> By Frank and Kevin
+                 Remove this approach
+                      `  @Input() buttonList: GroupBtnItems[]=[];`
+                       `           `
+                       `          ngOninit(){`
+                       `          this.buttonList.push(new GroupBtnItem('button1', 'btn1'...));`
+                       `          this.buttonList.push(new GroupBtnItem('button2', 'btn2',...));}`
+
+                Right approach
+                       `<fdp-group-button>`
+                       `<button fd-group-button [size]=xs.........../>`
+                       `<button fd-group-button [size]=xs.........../>`
+                       `<button fd-group-button [size]=xs.........../>`
+                       `</fdp-group-button>`
+       
       
 ```
