@@ -10,7 +10,7 @@ The button lets users trigger an action by clicking or tapping it, or by pressin
 ```html
  <fdp-button 
          [options]="options"
-         [compress]="compress"
+         [compact]="true|false"
          [glyph]="glyph"
          [disabled]="disabled" 
          (click)="onBtnClick($event)"
@@ -19,9 +19,9 @@ The button lets users trigger an action by clicking or tapping it, or by pressin
 
 ### Property Bindings
 
-#### `compress: boolean`
+#### `compact: boolean`
 
-The "compress" property allows the user to compress it. It will act as compact button.
+The "compact" property allows the user to compress it. It will act as compact button.
 compressed=> button height will be 28px.
 non compressed==> height will be 36px.
 
@@ -142,3 +142,13 @@ or I can have the same in @fundamental-ngx/platform which will be used by non Ar
    * ??? What is the relation between size (xs,s,m) and size of the button. Developer gets confused, can we maybe do some mapping and combine them together with buttons sizes? 
 
 - Need confirmation  on the same from Frank
+
+/*************from Group button review call -1st oct 2019*************/
+
+Button Component.
+
+1).fdp-button will not be used for group button, remove the code placed for grouped button.-->by Kevin
+2). Do not use size for compact as it is used in group button-->By Kevin and Frank
+3). Rename compress to compact, the core has the same, it makes the user to understand it in better way.--> By Frank and Kevin.
+4). We will be having only disabled properties do not add state, it will be used while grouping button==> by Kevin
+5). Create properties for [truncate] the text when it is long, share the approach in wikki==>By Frank and Kevin
