@@ -86,9 +86,35 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 ---
 
 ## Questions
+from @Frank
+ - You probably missunderstood on the meeting, you shoudl still hide the complexity inside and we agreed that we will go with the GroupBtnItem, but inside we will use existing directive and buttons from fundamentals
+
+```html
+<fdp-buttons-group [multi]="true|false" size="xl" [buttons]="myList">
+<fdp-buttons-group>
+```
+we coudl offer app developer to completly replace this with his/her implementation e.g.:
+
+```html
+<fdp-buttons-group [multi]="true|false" size="xl" [buttons]="myList">
+  <ng-template #item let-buttonItem>
+      <my-crazy-button>
+           {{buttonItem.label)
+      <my-crazy-button>  
+  </ng-template>
+<fdp-buttons-group>
+
+```
+- The rest is the same as we discuss on the meeting
+
+
 @Frank,@Kevin,
 
 * Can I use the existing fdp-button component to append features of the fd-button-group directive?
+ - yes
+
+
+
 
 @Manju,
 
