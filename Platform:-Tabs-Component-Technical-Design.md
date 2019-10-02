@@ -84,7 +84,32 @@ export interface TabLink {
 }
 ```
 
+# Comments
 
+@Frank
 
+* What I am missing here how are you going to addd a content for the actual tab ? What is you thinking behind it? 
 
+ - How do you connect actual content with the click tab? 
+ - In general there are several approaches to so that you want to support 
+    * click on the toptakes you to the new routing page ( in this case u would have to use `router-outlet`
+    * Provide view template for each tab
+    * Provide one template and let the tablist ot tell you which tab is clicked so you can render specific view
+
+What is you plan? 
+
+  - Let's have some uniformity as I commented this on other places for component that accepts list of something let's have binding [list] it will be easier ot work with programaticaly. 
+
+  - Once you asnwer my first main question this also asnwer these but . 
+       * Good you have interface to pass in some structure, 
+       * what is title, label? -> is this the same thing? 
+       * you dont have to have content as string right ? Tab is container and you be able to have anything, datatable, tree, forms, etc.. 
+       * I dont think we need to complextTitle it became more complex to put together the structure
+       * YOu can have simply `icon` as part of the `Tab` interface
+       * YOu should have also the counter under the `Tab`  But dont call it counter - this is usually called `badge`
+  * Are we going to support vertical tabs?      
+        * Do we need to support ID?  
+        We can have on the root level `routerLink`    instead of creating extra interface
+        * what you want to have also 
+            `command?: (event?: any) => void;`
 
