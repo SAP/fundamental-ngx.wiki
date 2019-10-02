@@ -230,10 +230,10 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 ## Comments
 
 @Frank
-  *  There already some similar component and we shoudl sync up. Like tabs. All have MenuItems and MegaMenu is really similar
+  *  There already some similar component and we shoudl sync up. Like tabs. All have could have MenuItems and MegaMenu is really similar
   * How do you pass items into it? You probably forget a binding - lets call it `[list]`="menuItems"
-  * Let;s just call `MegaMenuItems` => `MenuItem` without the `s`
-  * You need to have subitems you can use the same time Menu Item
+  * Let;s just call the `MegaMenuItems` => `MenuItem` without the `s`
+  * You dont need to have subitems type you can use the same time Menu Item
     * see following properties for the Menu Item
         * label, 
         * icon, 
@@ -249,13 +249,11 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 - Do you have some exmaples (pictures) how it looks when it scrolls?  and some usecases? 
 - I would not limit this only to pixes. 
 - If the customLabel is just a tooltip/hint, let;s just call this hint or description
-- We shoudl really try to reuse some elementary component and Menu/MegaMenu share the same
+- We shoudl try to reuse some elementary component and Menu/MegaMenu share the same
 
 - Once you start with menu not MegaMenu as MegaMenu should use menu you will then be able to also template 
   rendered item
 
-< expanded
-  
  
 ```
    <fdp-mega-menu 
