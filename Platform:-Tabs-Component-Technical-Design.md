@@ -88,7 +88,7 @@ export interface TabLink {
 
 @Frank
 
-* What I am missing here how are you going to addd a content for the actual tab ? What is you thinking behind it? 
+* What I am missing here how are you going to add a content for the actual tab ? What is you thinking behind it? 
 
  - How do you connect actual content with the click tab? 
  - In general there are several approaches to so that you want to support 
@@ -115,3 +115,42 @@ What is you plan?
 
 * let's just have `onChange` event 
 
+@Kevin
+
+* I agree with Frank that we need to figure out how manage the tab content. This will probably the most challenging part of the component. I'm kind of partial to the way [Angular Material](https://material.angular.io/components/tabs/overview) handles tabs, but you need to use some advanced Angular to make this work.
+```html
+<mat-tab-group>
+  <mat-tab>
+    <ng-template mat-tab-label>
+      The <em>best</em> pasta
+    </ng-template>
+    <h1>Best pasta restaurants</h1>
+    <p>...</p>
+  </mat-tab>
+  <mat-tab>
+    <ng-template mat-tab-label>
+      <mat-icon>thumb_down</mat-icon> The worst sushi
+    </ng-template>
+    <h1>Terrible sushi restaurants</h1>
+    <p>...</p>
+  </mat-tab>
+</mat-tab-group>
+```
+* Here's an example of a possible interface based on Angular Material
+```html
+<fdp-tab-group>
+   <fdp-tab [label]="'First Tab'" [icon]="'bell'" [counter]="5">
+     <p>This is the content for the first tab.</p>
+   </fdp-tab>
+   <fdp-tab [label]="'Second Tab'" [icon]="'star'" [active]="true">
+     <p>This is the content for the second tab.</p>
+   </fdp-tab>
+   <fdp-tab [disabled]="true">
+     <ng-template fdp-tab-label><em>Third Tab</em> <fd-icon [glyph]="'car'"></fd-icon></ng-template>
+     <p>This is the content for the third tab.</p>
+   </fdp-tab>
+</fdp-tab-group>
+```
+* The above designed should be discussed, as I'm not sure if it is compatible with our meta-ui goals.
+* Instead of `active`, I would prefer `selected`.
+ 
