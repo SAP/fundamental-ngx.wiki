@@ -318,12 +318,15 @@ export class ButtonGoupeExampleComponent implements ngInit{
 ```html
 
 
-1).Button Groupe should support multiselect, add an attribute "[multi]= true" for this behaviour - >  By Frank and Manav.
+1). Button Groupe should support multi-select, add an attribute "[multi]= true" 
+for this behavior - >  By Frank and Manav.
 
-       ==>@Manju and @Kenny I need FRD and spec in case of multiselect. To see how the expected behaviour at the end and UI should be.
+       ==>@Manju and @Kenny I need FRD and spec in case of multi-select.
+ To see how the expected behavior at the end and UI should be.
 
 
-2).User will not create array of instances better approach is to allow then to add <button tag in view.Remove instance creation.-> By Frank and Kevin
+2). User will not create an array of instances better approach
+ is to allow then to add <button tag in view. Remove instance creation.-> By Frank and Kevin
                  Remove this approach
                       `  @Input() buttonList: GroupBtnItems[]=[];`
                        `           `
@@ -338,5 +341,7 @@ export class ButtonGoupeExampleComponent implements ngInit{
                        `<button fd-group-button [size]=xs.........../>`
                        `</fdp-group-button>`
        
-      
+ 3). We don't have to use <fdp-button component  and state, size etc in it,
+ we can use the core directives directly here-->By Kevin and Frank 
+ 4). Remove other code samples from the page having the signature and properties of the button group is enough. -->By Frank.  
 ```
