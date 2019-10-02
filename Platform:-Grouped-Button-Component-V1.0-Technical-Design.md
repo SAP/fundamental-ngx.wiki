@@ -359,8 +359,8 @@ export class ButtonGoupeExampleComponent implements ngInit{
 
 ```html
 
-### Review comments from 1 oct call:
-### ***
+###** Review comments from 1 oct call:**
+
 
 
 1).Button Groupe should support multiselect, add an attribute "[multi]= true" for this behaviour - > Frank and Manav.
