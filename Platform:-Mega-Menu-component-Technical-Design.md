@@ -230,7 +230,7 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 ## Comments
 
 @Frank
-  *  There already some similar component and we shoudl sync up. Like tabs. All have could have MenuItems and MegaMenu is really similar
+  *  There already some similar component and we should sync up. Like tabs. All have could have MenuItems and MegaMenu is really similar
   * How do you pass items into it? You probably forget a binding - lets call it `[list]`="menuItems"
   * Let;s just call the `MegaMenuItems` => `MenuItem` without the `s`
   * You dont need to have subitems type you can use the same time Menu Item
@@ -267,6 +267,10 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 ```     
    * core also support custom separator for menu - this can be done with the same ng-template mechanism
 
+
+@Kevin
+  * I agree with Frank that we probably don't need the sub-menu type `MegaMenuSubItems` but we may want to incorporate the [`MenuGroup`](https://github.com/SAP/fundamental-ngx/wiki/Platform%3A-Menu-component-Technical-Design#menugroup-1) interface which was introduced in the Menu component.
+  * For the `MenuItem` interface, can we rename `customLabel` to `tooltipLabel` as it is more descriptive of what it actually is?
 
 
 
