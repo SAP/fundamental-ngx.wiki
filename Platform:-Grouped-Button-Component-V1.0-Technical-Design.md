@@ -316,7 +316,7 @@ export class ButtonGoupeExampleComponent implements ngInit{
 
 ###** Review comments from 1 oct call:**
 ```html
-
+## Button Group
 
 1). Button Groupe should support multi-select, add an attribute "[multi]= true" 
 for this behavior - >  By Frank and Manav.
@@ -345,3 +345,5 @@ for this behavior - >  By Frank and Manav.
  we can use the core directives directly here-->By Kevin and Frank 
  4). Remove other code samples from the page having the signature and properties of the button group is enough. -->By Frank.  
 ```
+
+
