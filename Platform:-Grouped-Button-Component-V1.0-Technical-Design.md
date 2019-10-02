@@ -8,74 +8,36 @@ This is a composite component consisting of two or more normal buttons logically
 
 
 ## Design
-***buttonGroupExample.component.html/signature***
+***signature***
 ```html
- <fdp-buttons-group 
-         [buttons]="buttonList" 
-         [size]='xs'
-         [type]='type'
-         [options]='option'
-         [compact]='true|false'>
+ <fdp-buttons-group [multi]="true|false" >
+    <button fd-button-grouped [id]="'1'" [size]="'xs'" [glyph]="'survey'" [state]="'selected'"></button>
+    <button fd-button-grouped [id]="'2'" [size]="'xs'" [glyph]="'pie-chart'"></button>
+    <button fd-button-grouped [id]="'3'" [size]="'xs'" [glyph]="'pool'"></button>
 <fdp-buttons-group>
 ```
 
-
-
-***buttonGroupExample.component.ts***
-```html
-export class ButtonGoupeExampleComponent implements ngInit{
-
-//*****it holds the list of buttons added by user along with the values.***/
-
- @Input() buttonList: ButtonComponent[]=[];
-          
-         ngOninit(){
-         this.buttonList.push(new ButtonComponent('button1', 'btn1'...));
-         this.buttonList.push(new ButtonComponent('button2', 'btn2',...));}
-}
-}
-
-```
-
-
-
-
 ### Property Bindings in ==> button component V1.0
 ***
-Along with the existing options in button component below options will be added in it
-```html
- `fdButtonGroupedClass: boolean = false;`
-```
+
 if it true then the button will act as a grouped button
 ```html
     @HostBinding('class.fd-button--grouped')
     fdButtonGroupedClass: boolean = false;
-
-### `state: is-selected | is-disabled | is-default`
-In state user can set the state of the button by default it will be in dafult state
-
 ```
 
-
-
-
-
-### Property Bindings in ==> button Group component V1.0
-***
+if it true then the button will act as a grouped button
 ```html
-`@viewChildren('title') buttonCmps: Querylist<ButtonComponent>'
-access the button component to set the size,type and options from group.
-`@Input() type:string;`
-`@Input() options: string;`
-`@Input() size: small | xtra-small | large`
+    multi: boolean = true|false;
+if it is true user will have options to select more than 1 button at a time.
 ```
-Button size can be set based on the form where it is placed as small, xtra small and large.
-
-Implemented from GroupButton interface used for all the button components.
 
 ### Event Bindings==> button Group component V1.0
 ***
 ```html 
+setMutliselect()
+// this will help to set mutiple buttons selected.
+onChangeValues(data: any) {
  /**@Hiden**/
 onChangeValues(data: any) {
     this.data = data;
@@ -95,72 +57,6 @@ This will fix the grouped button bugs found in fundamental-ngx/core.
 1. On select of another button previous button remains selected.
 2. On click, on the screen anywhere the selected button will become unselected.
 
-### button-group-component.ts
-
-```html
-**ButtonGoupComponent.ts**
-import {GroupBtnItem} from ./GroupButtonItems;
-@Component({
-    selector: 'fdp-group-buttons',
-    templateUrl: './buttonGroup.component.html',
-    styleUrls: ['./buttonGroup.component.scss']
-})
-export class ButtonGoupComponent implements ngInit,GroupBtnItem{
-//instance of the groupBtn it holds common values to all the buttons.
- @viewChildren('title') buttonCmps: Querylist<ButtonComponent>;
-
-//holds number of buttons added by user
- @Input() buttons: ButtonComponent[]=[];
-
-
- @Input() size: string;
- @Input() type:string;
-
-constructor()
-{
-this.buttonCmps.foreach(e==> e.size ='this.size')}
-this.buttonCmps.foreach(e==>e.options='this.option')}
-this.buttonCmps.foreach(e==>e.type='this.type')}
-}
- /**@Hiden**/
-onChangeValues(data: any) {
-    this.data = data;
-    const clickedElement = data.target || data.srcElement;
-    const isCertainButtonAlreadyActive = clickedElement.parentElement.querySelector(
-      '.is-selected'
-    );
-    if (isCertainButtonAlreadyActive) {
-      isCertainButtonAlreadyActive.classList.remove('is-selected');
-      isCertainButtonAlreadyActive.classList.add('is-default');
-      clickedElement.classList.remove('is-default');
-      clickedElement.classList.add('is-selected');
-    }
-  }
-
-         ngOninit(){}
-}
-}
-
-```
-### button-group.component.html
-```html
-<div class="fd-button--grouped" *ngFor="let grpButton of buttons">
-          <fdp-button [fdButtonGroupedClass]='true' [id]='grpButton.id' [size]='size' [type]='type'.......>
-         {{grpButton.label}}
-</fdp-button>   
-</div>
-```
-
-
-### button-GroupBtnItem.ts
-```html
-export interface GroupBtnItem {
-                   size?:string;
-                   options?:string;
-                   compress?:boolean;
-                   type?:type;
-}
-```
 ---
 
 ### Two-Way Bindings
