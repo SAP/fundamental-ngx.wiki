@@ -9,6 +9,10 @@ Last minor version of fundamental-ngx that will be supported by angular 7 is `0.
 
 Version `0.12.*` is compiled with Angular 8 and with IVY opted in. It can be used only by applications running on Angular 8 or newer.
 
+## Package name changes
+Starting version `0.10.1` `fundamental-ngx` is supporting 2 npm packages - `core` and `platform`.
+- core (npm package name: `@fundamental-ngx/core`) is the new name of the previous package `fundamental-ngx`
+- platform (npm package name: `@fundamental-ngx/platform`) is a new package that will support bulding a highly declarative and customizable UI without using templates. It is based on [metaUI](https://www.metaui.io/)
 
 ## Installation Guides
 * [Full Installation Guide](https://github.com/SAP/fundamental-ngx/wiki/Full-Installation-Guide)
