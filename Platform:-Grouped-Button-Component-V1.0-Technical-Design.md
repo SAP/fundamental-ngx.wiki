@@ -344,9 +344,12 @@ for this behavior - >  By Frank and Manav.
                        `<button fd-group-button [size]=xs.........../>`
                        `</fdp-group-button>`
        
- 3). We don't have to use <fdp-button component  and state, size etc in it,
+ 3). We don't have to use <fdp-button component and state, size etc in it,
  we can use the core directives directly here-->By Kevin and Frank 
- 4). Remove other code samples from the page having the signature and properties of the button group is enough. -->By Frank.  
+ 4). Remove other code samples from the page having the signature and properties of the button
+ group is enough. -->By Frank.  
+  5). We should not restrict the user to have the same size and type for all the buttons in the group. There could be seniors where user wants to place more content/image where they want to accommodate in the group. This restriction will break the intention of using group-->By Manav.
+       *   Need confirmation on the from Manju and Frank.
 ```
 
 
