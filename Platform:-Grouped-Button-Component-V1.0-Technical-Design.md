@@ -353,3 +353,17 @@ export class ButtonGoupeExampleComponent implements ngInit{
 }
          
 ```
+
+
+
+
+```html
+
+### Review comments from 1 oct call:
+### ***
+
+
+1).Button Groupe should support multiselect, add an attribute "[multi]= true" for this behaviour - > Frank and Manav.
+     @Manju and @Kenny I need FRD and spec in case of multiselect. To see how the expected behaviour at the end and UI should be.
+      
+```
