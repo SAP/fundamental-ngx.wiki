@@ -96,7 +96,7 @@ from @Frank
 we coudl offer app developer to completly replace this with his/her implementation e.g.:
 
 ```html
-<fdp-buttons-group [multi]="true|false" size="xl" [buttons]="myList">
+<fdp-buttons-group [multi]="true|false" size="xl" [list]="myList">
   <ng-template #item let-buttonItem>
       <my-crazy-button>
            {{buttonItem.label)
@@ -106,6 +106,7 @@ we coudl offer app developer to completly replace this with his/her implementati
 
 ```
 - The rest is the same as we discuss on the meeting
+- Also as I commented on other places when we accept list of something lets use binding `[list]` it will be easier to manage from code
 
 
 @Frank,@Kevin,
