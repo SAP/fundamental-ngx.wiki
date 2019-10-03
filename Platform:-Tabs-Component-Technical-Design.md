@@ -161,7 +161,9 @@ Q1.
 
 Ans. In Tab interface i have an attribute called 'content', when the particular tab clicked I am thinking of loading the content to <ng-template></ng-template>.
 
-I thought of loading the content of tab something like this <ng-template>{{content}}</ng-template>
+I thought of loading the content of tab something like this.
+```html
+ <ng-template>{{content}}</ng-template>
 
 In Fundamental-ngx for Tab is already a component and their component structure looks like below.
 ```html
