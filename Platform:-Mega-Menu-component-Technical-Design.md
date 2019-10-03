@@ -12,24 +12,24 @@ The items in the parent menu can be grouped(still part of parent-menu), have chi
 
 ```html
 <fdp-mega-menu 
-        #megaMenuData 
-        [separator]='true|false'
-        [scrolling]='true|false' 
+        [menuItems] = 'megaMenuData' 
+        [showSeparator]='true|false'
+        [isScrolling]='true|false' 
         [scrollLimit]='any number' 
         [width]="'width-in-px'" >
 </fdp-mega-menu>
 ```
 
-### Template Local Variable
+### Property Bindings
 
-#### `#megaMenuData : MegaMenuItems[] or MegaMenuSubItems[]` 
-is a local reference variable which consists of items of type MegaMenuItems or MegaMenuSubItems. 
+#### `megaMenuData : MegaMenuItems[] or MegaMenuSubItems[]` 
+is an array of items of type MegaMenuItems or MegaMenuSubItems. 
 
 ##### MegaMenuItems 
     MegaMenuItems consists of: 
     * `label`- the name of the parent item or group header. (Required)
     * `icon`- icon to display for all items part of this group. (Optional)
-    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
     * `groupItems`- all the **MegaMenuItems** that are part of this group. (Optional)
     * `children`- all the **MegaMenuSubItems** that will form the sub-menu. (Optional)
     * `callback`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
@@ -48,13 +48,15 @@ Note:
     * `icon`- icon to display in front of the menu label. (Optional)
     * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
     * `disabled`- if this item is to appear in disabled state. (Optional)
-    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
     * `callback()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
     * `children`- sub-sub-items for this child menu. (Optional)
 
-An example of how `menuData` would look like is:
+An example of how `megaMenuData` would look like is:
 ```
-const data = [{
+megaMenuData: (MegaMenuItem | MegaMenuSubItems)[] = [];
+
+this.megaMenuData = [{
         label: 'First Parent Item',
         icon: 'sap-icon--vehicle-repair',
         children: [{                        //Represents sub-menu items
@@ -68,7 +70,7 @@ const data = [{
             {
               label: 'First Parent Sub Item 2',
               disabled: true,
-              customLabel: 'Second level item',
+              tooltipLabel: 'Second level item',
               callback: () => {
                 alert("First Parent Sub Item 2 called");
               }
@@ -86,7 +88,7 @@ const data = [{
            },
            {
               label: 'Item 2 in Group 1',
-              customLabel: 'Another item',
+              tooltipLabel: 'Another item',
               callback: () => {
                 alert('Item 2 in Group 1');
               }
@@ -102,15 +104,13 @@ const data = [{
       }]
 ```
 
-### Property Bindings
-
-#### `separator: boolean`
+#### `showSeparator: boolean`
 
 `separator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
 
-#### `scrolling: boolean`
+#### `isScrolling: boolean`
 
-`scrolling` specifies if the menu should scroll. This will apply scrolling to Mega Menu globally; to parent and its sub-menus. This field is optional. Default is set to false.
+`isScrolling` specifies if the menu should scroll. This will apply scrolling to Mega Menu globally; to parent and its sub-menus. This field is optional. Default is set to false.
 
 #### `scrollLimit: number`
 `scrollLimit` specifies the number of items to be displayed after which scrolling begins. This will apply scrolling to Mega Menu globally; to parent and its sub-menus. This field is optional. Default is set to the total number of items in order to display all items.
@@ -147,7 +147,7 @@ export interface MegaMenuItems {
 
     icon?: string;
 
-    customLabel?: string;
+    tooltipLabel?: string;
 
     children: MegaMenuSubItems[];
 
@@ -174,7 +174,7 @@ export interface MegaMenuSubItems {
 
     disabled?: boolean;
 
-    customLabel?: string;
+    tooltipLabel?: string;
 
     callback(): void;
 
@@ -231,26 +231,43 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 
 @Frank
   *  There already some similar component and we should sync up. Like tabs. All have could have MenuItems and MegaMenu is really similar
+
+---_We should probably discuss more on this in the call_
   * How do you pass items into it? You probably forget a binding - lets call it `[list]`="menuItems"
+
+---_Currently I was passing it as local template reference through `#menuItems`. I will modify it to `[menuItems]="menuItems"`_
   * Let;s just call the `MegaMenuItems` => `MenuItem` without the `s`
+
+---_Do you mean `MegaMenuItems` should be renamed to `MenuItem` or is this the same as Kevin's comment where he asks to get rid of `MegaMenuSubItems`? Does `MenuItem` represent the items in the sub-menu?_
+
   * You dont need to have subitems type you can use the same time Menu Item
     * see following properties for the Menu Item
         * label, 
         * icon, 
-        * id
-        * routerList?, I can click and navigate to some route
-        * itemns - the same type as root type
+        * id, - ---_why is this needed? Also, what will this be? An auto incrementing number?_
+        * routerList?, I can click and navigate to some route - ---_how is this different from `callback`/`command`, where user can write code for navigation._
+        * itemns - the same type as root type - ---_does this mean that there is no limit to number of sub-menus user can have? Currently, FRD specifies limit of 2 levels of sub-menus._
         * definitelly your callback, but I would call it command or action, plus some others you have
-        * expanded - when this one has subm menu items you want to also keep some state about expansion . 
-           
+        * expanded - when this one has subm menu items you want to also keep some state about expansion . - ---_`open` is already present in ngx `mega-menu-item` directive. Also, are we going to reuse ngx's mega menu directives? Seems like [mega menu item component](https://sap.github.io/fundamental-ngx/mega-menu/api) might help us._ 
+          
+---_So we should have two interfaces internally : `MegaMenuItems` which could be the parent menu, and `MenuItem` which is what any menu item should have including the above mentioned properties like label, icon, id etc. ?_
 - Binding `separator` should be more descriptive - `showXXX`, `hasXXXX`
    - Since the default  behavior is False, it should be called `showSeparator` to turn it on
+
+  --- _okay, have changed the name to `showSeparator`_
 - Binding `separator` should be more descriptive - `showXXX`, `hasXXXX`
 - Do you have some exmaples (pictures) how it looks when it scrolls?  and some usecases? 
+
+---_Have asked Manju to help out with this. The Menu FRD consists an image of Menu with scrolling._
 - I would not limit this only to pixes. 
+
+---_do you mean the `width` attribute? I am using this `width` to calculate item width when secondary icon is used so that truncation works correctly and the secondary icon is aligned correctly. The unit must be agreed upon, it need not be `px`, it could be `em` or anything else too._
 - If the customLabel is just a tooltip/hint, let;s just call this hint or description
+
+---_okay, will change to `tooltipLabel`._
 - We shoudl try to reuse some elementary component and Menu/MegaMenu share the same
 
+---_How about we try to reuse `MenuItem/MenuGroup` that is already present in shellbar menu? We could also reuse MegaMenuItem component that is already available in NGX?_
 - Once you start with menu not MegaMenu as MegaMenu should use menu you will then be able to also template 
   rendered item
 
@@ -270,7 +287,11 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 
 @Kevin
   * I agree with Frank that we probably don't need the sub-menu type `MegaMenuSubItems` but we may want to incorporate the [`MenuGroup`](https://github.com/SAP/fundamental-ngx/wiki/Platform%3A-Menu-component-Technical-Design#menugroup-1) interface which was introduced in the Menu component.
+
+---_How do we incorporate MenuGroup into MegaMenu? Can we have another interface that extends MenuGroup so that we can customize adding MegaMenu specific requirements like sub-items into it?_
   * For the `MenuItem` interface, can we rename `customLabel` to `tooltipLabel` as it is more descriptive of what it actually is?
+
+---_Will modify it to `tooltipLabel`._
 
 
 
