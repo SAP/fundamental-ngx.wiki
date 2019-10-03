@@ -81,9 +81,12 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 * I woudl support event emmiting not only on selection but also on opening/closing
 * Also support programatic approach like `core` make sure we have the methods close/open - simple toggle
 * Why do we need to set `maxHeight` heigh must stay 
+   * we should have a `scrollHeight` that tells how the overlay is high when you should scrolling
+
 * You should not call `isOpenChangeHandle` - the `handle`  is usually the one who is handling this event
    * For this you want more `openedChange: EventEmitter<boolean>`
 * just like with the other controls we dont need to say ` [compact]='true|false` as this does not scale for hte future as we have only 2 sizes, let's have binding `size` with two sizes
+
 
 
 
