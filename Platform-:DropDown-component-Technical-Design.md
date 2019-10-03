@@ -86,6 +86,8 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 * You should not call `isOpenChangeHandle` - the `handle`  is usually the one who is handling this event
    * For this you want more `openedChange: EventEmitter<boolean>`
 * just like with the other controls we dont need to say ` [compact]='true|false` as this does not scale for hte future as we have only 2 sizes, let's have binding `size` with two sizes
+* Let's think about `zIndex` sometimes we show inputs fields inside some context where has already hight zIndex and shown overlay might be hidden 
+
 
 
 
