@@ -8,8 +8,8 @@
         [compact]='true|false'
         [(value)]="selectedvalue"
         [disabled]='true|false'
-        [maxHeight]="'250px'">
-<fdp-option value="xyz">xyzzy</fdp-option>
+        [maxHeight]="'250px'"
+        [dropDownValues]="options">
 </fdp-select>
 ```
 
