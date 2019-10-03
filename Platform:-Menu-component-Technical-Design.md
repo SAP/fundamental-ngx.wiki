@@ -13,8 +13,8 @@ An array of options is also provided in the way the user sends information on th
 ```html
 <fdp-menu 
         #menuData 
-        [separator]='true|false'
-        [scrolling]='true|false' 
+        [showSeparator]='true|false'
+        [isScrolling]='true|false' 
         [scrollLimit]='any number'
         [width]="'width-in-px'" >
 </fdp-menu>
@@ -33,15 +33,15 @@ is a local reference variable which consists of items of type MenuItems or MenuG
     * `icon`- icon to display in front of the menu label. (Optional)
     * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
     * `disabled`- if this item is to appear in disabled state. (Optional)
-    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
-    * `callback()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
+    * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `command()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
 
 ##### MenuGroup 
     MenuGroup consists of: 
     * `label`- the name of the group header. (Optional)
     * `icon`- icon to display for all items part of this group. (Optional)
-    * `customLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
-    * `children`- all the MenuItems that are part of this group. (Required)
+    * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `groupItems`- all the MenuItems that are part of this group. (Required)
 
 An example of how `menuData` would look like is:
 ```
@@ -49,23 +49,23 @@ const data = [{
         label: 'First Item',
         icon: 'sap-icon--vehicle-repair',
         secondaryIcon: 'sap-icon--grid',
-        callback: () => {
+        command: () => {
           alert("First");
         }
       }, {
         label: 'Group 1',
-        children: [
+        groupItems: [
            {
               label: 'Item 1 in Group 1',
               disabled: true,
-              callback: () => {
+              command: () => {
                 alert("Item 1 in Group 1 called");
               }
            },
            {
               label: 'Item 2 in Group 1',
-              customLabel: 'Another item',
-              callback: () => {
+              tooltipLabel: 'Another item',
+              command: () => {
                 alert('Item 2 in Group 1');
               }
            }
@@ -74,7 +74,7 @@ const data = [{
         label: 'Third Item',
         selectable: true,
         selected: true,
-        callback: () => {
+        command: () => {
           alert("Third");
         }
       }];
@@ -82,13 +82,13 @@ const data = [{
 
 ### Property Bindings
 
-#### `separator: boolean`
+#### `showSeparator: boolean`
 
-`separator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
+`showSeparator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
 
-#### `scrolling: boolean`
+#### `isScrolling: boolean`
 
-`scrolling` specifies if the menu should scroll. This field is optional. Default is set to false.
+`isScrolling` specifies if the menu should scroll. This field is optional. Default is set to false.
 
 #### `scrollLimit: number`
 `scrollLimit` specifies the number of items to be displayed after which scrolling begins. This field is optional. Default is set to the total number of items in order to display all items.
@@ -133,9 +133,9 @@ export interface MenuItem {
 
     disabled?: boolean;
 
-    customLabel?: string;
+    tooltipLabel?: string;
 
-    callback(): void;
+    command(): void;
 }
 ```
 
@@ -147,9 +147,9 @@ export interface MenuGroup {
 
     icon?: string;
 
-    customLabel?: string;
+    tooltipLabel?: string;
 
-    children: MenuItem[];
+    groupItems: MenuItem[];
 }
 ```
 
