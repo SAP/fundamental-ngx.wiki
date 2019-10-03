@@ -13,7 +13,7 @@ Tabs will be used to group related content on the same page. so that user can ea
 ## Design
 
 ```html
-<fdp-tab-list [tabList]=“tabList” [(selectedIndex)]=“selectedtab()”>
+<fdp-tab-list [list]=“tabList” [(selectedIndex)]=“selectedtab()”>
 
 ```
 
@@ -153,4 +153,63 @@ What is you plan?
 ```
 * The above designed should be discussed, as I'm not sure if it is compatible with our meta-ui goals.
 * Instead of `active`, I would prefer `selected`.
- 
+
+@Manu
+
+Q1.
+* What I am missing here how are you going to add a content for the actual tab ? What is you thinking behind it?
+ Ans. In Tab interface i have an attribute called 'content', when the particular tab clicked I am thinking of loading the content to <ng-template></ng-template>.
+
+I thought of loading the content of tab something like this <ng-template>{{content}}</ng-template>
+
+In Fundamental-ngx for Tab is already a component and their component structure looks like below.
+```html
+
+<fd-tab-list>
+    <fd-tab [title]="'Link'">
+        Content Link
+    </fd-tab>
+    <fd-tab [title]="'Selected'" [disabled]="false">
+        Content Selected
+    </fd-tab>
+    <fd-tab [title]="'Link'" [disabled]="false">
+        Content Link Two
+    </fd-tab>
+    <fd-tab [title]="'Disabled'" [disabled]="true">
+        Disabled
+    </fd-tab>
+</fd-tab-list>
+
+
+
+```html
+<fd-tab-list>
+    <fd-tab>
+        <ng-template fd-tab-title>
+            <fd-icon [glyph]="'delete'"></fd-icon>
+            <span style="margin-left: 12px;">Delete</span>
+        </ng-template>
+        Content for tab 1
+    </fd-tab>
+    <fd-tab>
+        <ng-template fd-tab-title>
+            <fd-icon [glyph]="'edit'"></fd-icon>
+            <span style="margin-left: 12px;">Edit</span>
+        </ng-template>
+        Content for tab 2
+    </fd-tab>
+    <fd-tab [title]="'Tab 3'">
+        <ng-template fd-tab-title>
+            <fd-icon [glyph]="'search'"></fd-icon>
+            <span style="margin-left: 12px;">Search</span>
+        </ng-template>
+        Content for tab 3
+    </fd-tab>
+</fd-tab-list>
+
+I wanted to wrap this structure and make it to single line component like 
+
+<fdp-tab-list [list]=“tabList” [(selectedIndex)]=“selectedtab()”>
+
+
+
