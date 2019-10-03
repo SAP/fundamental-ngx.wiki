@@ -159,7 +159,7 @@ What is you plan?
 Q1.
 * What I am missing here how are you going to add a content for the actual tab ? What is you thinking behind it?
 
-Ans. In Tab interface i have an attribute called 'content', when the particular tab clicked I am thinking of loading the content to <ng-template></ng-template>.
+Ans. In Tab interface i have an attribute called 'content', when the particular tab clicked I am thinking of loading the content to ```html <ng-template></ng-template>.
 
 I thought of loading the content of tab something like this.
 ```html
