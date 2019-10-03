@@ -1,5 +1,7 @@
 # Alert Component
 
+**No development needed for platform library. The core library [AlertComponent](https://sap.github.io/fundamental-ngx/alert) fulfills all requirements.**
+
 ## Summary
 
 The Alert Component is used to inform the user about select application statuses or events. The application developer will be able to craft their customized message in the alert component and display it as one of five alert types: 'information', 'warning', 'error', 'success', and 'default'. The Alert Component can be configured to be dismissed by user action or after a set duration.
