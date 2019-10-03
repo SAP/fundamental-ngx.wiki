@@ -22,48 +22,57 @@ The items in the parent menu can be grouped(still part of parent-menu), have chi
 
 ### Property Bindings
 
-#### `megaMenuData : MegaMenuItems[] or MegaMenuSubItems[]` 
-is an array of items of type MegaMenuItems or MegaMenuSubItems. 
+#### `megaMenuData : MegaMenuItem[] or MenuGroup[]` 
+is an array of items of type MegaMenuItem or MenuGroup. 
 
-##### MegaMenuItems 
-    MegaMenuItems consists of: 
+##### MegaMenuItem 
+    MegaMenuItem consists of: 
     * `label`- the name of the parent item or group header. (Required)
     * `icon`- icon to display for all items part of this group. (Optional)
-    * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
-    * `groupItems`- all the **MegaMenuItems** that are part of this group. (Optional)
-    * `children`- all the **MegaMenuSubItems** that will form the sub-menu. (Optional)
-    * `callback`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
-Note: 
-
--`callback` should not be allowed if item has `children`, since clicking on parent item only opens sub-menu and does nothing else. Similarly, `callback` should not be allowed if item has `groupItems`, since clicking on group header does nothing else.
-
--`MegaMenuItems` with `children` cannot be selectable or disabled.
-
-
-##### MegaMenuSubItems
-    MegaMenuSubItems consists of: 
-    * `label`- the name of the item. (Required)
+    * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
     * `selectable`- menu item selectable. If item is selectable, then it will display selected/non-selected state when toggled. (Optional)
     * `selected`- if this item is selected. (Optional)
-    * `icon`- icon to display in front of the menu label. (Optional)
-    * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
     * `disabled`- if this item is to appear in disabled state. (Optional)
     * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
-    * `callback()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
-    * `children`- sub-sub-items for this child menu. (Optional)
+    * `childItems`- all the **MegaMenuItem**s that will form the sub-menu. (Optional)
+    * `callback`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
+    * `expanded`- whether the sub-menu should be opened or not. Default is set to false. (Optional)
+Note: 
+
+-`command` should not be allowed in the following cases:
+
+1.  if item has `childItems`, since clicking on parent item only opens sub-menu and does nothing else. 
+
+2. if item has `groupItems`, since clicking on group header does nothing else.
+
+Do note that the `childItems` and `groupItems` can themselves have `command()`, only their parent item cannot.
+
+-`MegaMenuItem` with `childItems` cannot be selectable or disabled.
+
+
+##### MenuGroup
+    MenuGroup consists of: 
+    * `label`- the name of the item. (Required)
+    * `icon`- icon to display in front of the menu label. (Optional)
+    * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `groupItems`- all the **MegaMenuItem**s that are part of this group. (Optional)
+    * `command()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
 
 An example of how `megaMenuData` would look like is:
 ```
 megaMenuData: (MegaMenuItem | MegaMenuSubItems)[] = [];
 
+//we have two `MenuGroup`s here, one with childItems(represents a sub-menu) 
+//and one with groupItems(represents a menu group).
+
 this.megaMenuData = [{
         label: 'First Parent Item',
         icon: 'sap-icon--vehicle-repair',
-        children: [{                        //Represents sub-menu items
+        childItems: [{                        //Represents sub-menu items
               label: 'First Parent Sub Item 1',
               selectable: true,
               selected: true,
-              callback: () => {
+              command: () => {
                 alert("First Parent Sub Item 1 called");
               }
             },
@@ -71,7 +80,7 @@ this.megaMenuData = [{
               label: 'First Parent Sub Item 2',
               disabled: true,
               tooltipLabel: 'Second level item',
-              callback: () => {
+              command: () => {
                 alert("First Parent Sub Item 2 called");
               }
             }]
@@ -82,14 +91,14 @@ this.megaMenuData = [{
            {
               label: 'Item 1 in Group 1',
               disabled: true,
-              callback: () => {
+              command: () => {
                 alert("Item 1 in Group 1 called");
               }
            },
            {
               label: 'Item 2 in Group 1',
               tooltipLabel: 'Another item',
-              callback: () => {
+              command: () => {
                 alert('Item 2 in Group 1');
               }
            }
@@ -98,7 +107,7 @@ this.megaMenuData = [{
       {
         label: 'Third Parent Item',
         icon: 'sap-icon--grid',
-        callback: () => {
+        command: () => {
           alert('Third parent item called');
         }
       }]
@@ -106,7 +115,7 @@ this.megaMenuData = [{
 
 #### `showSeparator: boolean`
 
-`separator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
+`showSeparator` specifies if a separating line should be added between menu items. This field is optional. Default is set to false.
 
 #### `isScrolling: boolean`
 
@@ -139,46 +148,48 @@ N/A
 ---
 ### Interfaces
 
-#### `MegaMenuItems`
+#### `MegaMenuItem`
+
+extends from: [MenuItem](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design#menuitems). Showcasing below all the fields that will be used(including ones from `MenuItem`)
 
 ```ts
-export interface MegaMenuItems {
+export interface MegaMenuItem extends MenuItem {
     label: string;
-
-    icon?: string;
-
-    tooltipLabel?: string;
-
-    children: MegaMenuSubItems[];
-
-    groupItems?: MegaMenuItems[];
-
-    callback()?: void;
-}
-```
-
-
-#### `MegaMenuSubItems`
-
-```ts
-export interface MegaMenuSubItems {
-    label: string;
-
-    selectable?: boolean;
-
-    selected?: boolean;
 
     icon?: string;
 
     secondaryIcon?: string;
 
-    disabled?: boolean;
+    selectable?: boolean;
+
+    selected?: boolean;
 
     tooltipLabel?: string;
 
-    callback(): void;
+    disabled?: boolean;
 
-    children: MegaMenuSubItems[];
+    childItems: MegaMenuItem[];
+
+    expanded?: boolean;
+
+    command()?: void;
+}
+```
+
+
+#### `MenuGroup`
+
+can reuse existing one [MenuGroup](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design#menugroup)
+
+```ts
+export interface MenuGroup {
+    label?: string;
+
+    icon?: string;
+
+    tooltipLabel?: string;
+
+    groupItems: MegaMenuItem[];
 }
 ```
 
@@ -240,6 +251,8 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 
 ---_Do you mean `MegaMenuItems` should be renamed to `MenuItem` or is this the same as Kevin's comment where he asks to get rid of `MegaMenuSubItems`? Does `MenuItem` represent the items in the sub-menu?_
 
+_Update: Have modified the Wiki with using `MegaMenuItem`(which extends `MenuItem`) and `MenuGroup` alone. No more `MegaMenuSubItem`_
+
   * You dont need to have subitems type you can use the same time Menu Item
     * see following properties for the Menu Item
         * label, 
@@ -290,6 +303,8 @@ _Parent cannot be marked as `selectable`, but its `children` can be._
 
 ---_How do we incorporate MenuGroup into MegaMenu? Can we have another interface that extends MenuGroup so that we can customize adding MegaMenu specific requirements like sub-items into it?_
   * For the `MenuItem` interface, can we rename `customLabel` to `tooltipLabel` as it is more descriptive of what it actually is?
+
+Update: Have modified the Wiki with using MegaMenuItem(which extends MenuItem) and MenuGroup alone. No more MegaMenuSubItem
 
 ---_Will modify it to `tooltipLabel`._
 
