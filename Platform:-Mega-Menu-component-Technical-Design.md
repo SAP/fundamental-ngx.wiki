@@ -308,6 +308,25 @@ Update: Have modified the Wiki with using MegaMenuItem(which extends MenuItem) a
 
 ---_Will modify it to `tooltipLabel`._
 
+### Updates after Oct 3rd discussion:
+
+Changes to Wiki needed:
+* No need for a separate `MegaMenuItem` that extends `MenuItem`. Keep `childItems` as optional field in `MenuItem` itself; if needed the same `MenuItem` can hold a sub-menu as well.
+
+* `id` field is needed in case `MenuItem` is used as a MenuBar or for Tab component where we need to know which tab index to move to. It could be anything unique. Having `id` also helps with testing.
+
+* `routerLink` allows to navigate to other pages in the app. However, since `command` can also do this, we do not need a separate `routerLink` field.
+
+* See if we can reuse `MegaMenuItemComponent` available in core.
+
+* Handling different values of `isScrolling` and `scrollLimit` for sub-menus will only add to the complexity, therefore let it be be one value that affects all sub-menus.
+
+* `width` field is needed in our case because we are using `overflow:ellipsis` alongwith `display:inline-flex` which conflict with each other and the only workaround is to explicitly provide a `width` field. We should be able to handle px, em, rem though.
+
+Open-ended:
+* If we pass data(especially label) in the current way, how do we handle i18n? 
+
+* For scrolling, should we be using the Scrollbar component? The Scrollbar component consists of a compact look and default look, so managing this will be difficult. What are the usecases of this and is it really needed? 
 
 
 
