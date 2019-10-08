@@ -23,7 +23,7 @@ Each commit message consists of a **header**, a **body** and a **footer**.  The 
 format that includes a **type**, a **scope** and a **subject**:
 
 ```
-<type>(<LIBRARY>:<scope>): <subject>
+<type>(<scope>): <subject>
 <BLANK LINE>
 <body>
 <BLANK LINE>
@@ -40,12 +40,18 @@ The footer should contain a [closing reference to an issue](https://help.github.
 Samples: 
 
 ```
-docs(core:changelog): update changelog to beta.5
+docs(core): update changelog to beta.5
 ```
 ```
-fix(platform:release): need to depend on latest rxjs and zone.js
+fix(platform): need to depend on latest rxjs and zone.js
 
 The version in our package.json gets copied to the one we publish, and users need the latest of these.
+```
+
+
+```
+fix(platform): Actionbar as component
+
 ```
 
 
