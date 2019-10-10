@@ -10,6 +10,7 @@ Tabs consists of list of tab items where user can select the item which they wan
 Tabs will be used to group related content on the same page. so that user can easily access the information without loading the different web page. 
 
 
+
 ## Design
 
 ```html
@@ -275,10 +276,25 @@ export interface TabNavItem {
 }
 
  
-# Comments
+# Comments II
 
 @Kevin
 
 * After looking at the @fundamental-ngx core documents, I think the "core" design is fine the way it is. I think we should consider just enhancing the existing `TabListComponent`; adding the feature to limit the number of tabs displayed.
+
+
+# Comments II.
+
+@Frank
+ Definitely this is good way to go. I would definitelly like to see two approaches
+
+* TabView
+  - Where you woudl work directly with the view just like angular material 
+  - Somethign like `core` is handling it we just extend it for more features
+  - The `if more than 5.. ` -> thsi should be configurable
+
+* TabNab
+  - Where it woudl be more programatic way, you would pass list just like you have it and render the views
+  - I was also thinking to put the router inside completly but its probably not go way. on application level I might put some additional content before or after `router-outlet`
 
 
