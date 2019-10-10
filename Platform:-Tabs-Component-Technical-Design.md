@@ -208,8 +208,7 @@ I wanted to wrap this structure and make it to single line component like
 
  ### Gaps Identified in Fundamental-ngx Tab components based on the new FRD and design.
     
-* Overflow option for tab items, if more than 5 tab items Over flow icon or 'More' option should display. refer below image. This feature implementation should be discussed with Deno and team. Because we have to do changes in existing Fundamental-ngx Tab component. 
-
+* If more than 5 tab items are present, overflow icon or 'More' option should display. This feature implementation should be discussed with Deno and team. Because we have to do changes in existing Fundamental-ngx Tab component. 
 
 
 * Implement Tab Navigation feature as a component, at present its in directive structure.
