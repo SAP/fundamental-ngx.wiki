@@ -38,12 +38,12 @@ The "tabNavList" property accepts an array of TabavItem, and uses these values t
 
 #### `onChange: EventEmitter<number>`
 
-The "selectedIndexChange" event binding emits an event with a selected index of the tab, whenever the user clicks or press enter key or space on the particular tab item.
+The "onChange" event binding emits an event with a selected index of the tab, whenever the user clicks or press enter key or space on the particular tab item.
 
 
 ### Two-Way Bindings
 
-'selectedIndex' is a two way binding for the tab selection.
+N/A
 
 ---
 
@@ -59,11 +59,11 @@ N/A
 
 ```ts
 
-export interface TabNav {
+export interface TabNavItem {
         index:number; // Option for User to specify the tab index
         label:string;  // specifies label for each tab item
         disabled: boolean; // option for disabling the tab
-        isSelected: boolean; // user can able specify the current active tab 
+        selected: boolean; // user can able specify the current active tab 
         icon:string;// To specify tab icon
         badge:string:// To Specify badge or counter
         routerLink: string; //  option to provide the routerLink
@@ -202,14 +202,17 @@ In Fundamental-ngx for Tab is already a component and their component structure 
 I wanted to wrap this structure and make it to single line component like 
 ```html
 <fdp-tab-list [list]=“tabList” [(selectedIndex)]=“selectedtab()”>
+
 ```
 # Discussion from previous design meeting.
 
  ### Gaps Identified in Fundamental-ngx Tab components based on the new FRD and design.
     
-     * Overflow option for tab items is not present in the current fundamental ngx Tab component.
+* Overflow option for tab items, if more than 5 tab items Over flow icon or 'More' option should display. refer below image. This feature implementation should be discussed with Deno and team. Because we have to do changes in existing Fundamental-ngx Tab component. 
 
-     * Implement Tab Navigation feature as a component, at present its in directive structure.
+
+
+* Implement Tab Navigation feature as a component, at present its in directive structure.
 
 ### Below is the Design for the new TabNavigation Component.
 
@@ -229,9 +232,9 @@ I wanted to wrap this structure and make it to single line component like
 
 ### Property Bindings
 
-#### `tabList: TabNavItem[]`
+#### `tabNavList: TabNavItem[]`
 
-The "tabList" property accepts an array of TabItem, and uses these values to create the tab list.
+The "tabNavList" property accepts an array of TabItem, and uses these values to create the tab list.
 
 
 
@@ -242,6 +245,7 @@ The "tabList" property accepts an array of TabItem, and uses these values to cre
 #### `onChange: EventEmitter<number>`
 
 The "onChange" event binding emits an event with a selected index of the tab, whenever the user clicks or press enter key or space on the particular tab item.
+
 
 
 ---
@@ -258,11 +262,12 @@ N/A
 
 ```ts
 
-export interface TabNav {
+export interface TabNavItem {
+
         index:number; // Option for User to specify the tab index
         label:string;  // specifies label for each tab item
         disabled: boolean; // option for disabling the tab
-        isSelected: boolean; // user can able specify the current active tab 
+        selected: boolean; // user can able specify the current active tab 
         icon:string;// To specify tab icon
         badge:string:// To Specify badge or counter
         routerLink: string; //  option to provide the routerLink
