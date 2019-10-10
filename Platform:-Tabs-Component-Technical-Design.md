@@ -26,9 +26,9 @@ Tabs will be used to group related content on the same page. so that user can ea
 
 ### Property Bindings
 
-#### `tabList: TabNavItem[]`
+#### `tabNavList: TabNavItem[]`
 
-The "tabList" property accepts an array of TabItem, and uses these values to create the tab list.
+The "tabNavList" property accepts an array of TabavItem, and uses these values to create the tab list.
 
 
 
@@ -70,6 +70,7 @@ export interface TabNav {
        
 
 }
+```
 
 # Comments
 
@@ -149,12 +150,13 @@ Q1.
 Ans. In Tab interface i have an attribute called 'content', when the particular tab clicked I am thinking of loading the content to 
 ```html
  <ng-template></ng-template>. 
-
+```
 I thought of loading the content of tab something like this.
 ```html
  <ng-template>{{content}}</ng-template>
-
+```
 In Fundamental-ngx for Tab is already a component and their component structure looks like below.
+
 ```html
 
 <fd-tab-list>
@@ -173,8 +175,6 @@ In Fundamental-ngx for Tab is already a component and their component structure 
 </fd-tab-list>
 
 
-
-```html
 <fd-tab-list>
     <fd-tab>
         <ng-template fd-tab-title>
@@ -198,20 +198,20 @@ In Fundamental-ngx for Tab is already a component and their component structure 
         Content for tab 3
     </fd-tab>
 </fd-tab-list>
-
+```
 I wanted to wrap this structure and make it to single line component like 
-
+```html
 <fdp-tab-list [list]=“tabList” [(selectedIndex)]=“selectedtab()”>
-
+```
 # Discussion from previous design meeting.
 
  ### Gaps Identified in Fundamental-ngx Tab components based on the new FRD and design.
     
-     #### 1) Overflow option for tab items is not present in the current fundamental ngx Tab component.
+     * Overflow option for tab items is not present in the current fundamental ngx Tab component.
 
-     #### 2) Implement Tab Navigation feature as a component, at present its in directive structure.
+     * Implement Tab Navigation feature as a component, at present its in directive structure.
 
-## Below is the Design for the new TabNavigation Component.
+### Below is the Design for the new TabNavigation Component.
 
 ## Design
 
@@ -241,7 +241,7 @@ The "tabList" property accepts an array of TabItem, and uses these values to cre
 
 #### `onChange: EventEmitter<number>`
 
-The "selectedIndexChange" event binding emits an event with a selected index of the tab, whenever the user clicks or press enter key or space on the particular tab item.
+The "onChange" event binding emits an event with a selected index of the tab, whenever the user clicks or press enter key or space on the particular tab item.
 
 
 ---
