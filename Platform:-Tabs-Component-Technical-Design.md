@@ -13,29 +13,13 @@ Tabs will be used to group related content on the same page. so that user can ea
 ## Design
 
 ```html
-<fdp-tab-list [list]=“tabList” [(selectedIndex)]=“selectedtab()”>
 
-<fdp-tab-nav [list]=“tabNavList” >
-    <fdp-tab-item label="Arrivals" icon="flight_land"
-        routerLink="arrivals"
-        routerLinkActive #rla1="routerLinkActive"
-        [isSelected]="rla1.isActive">
-    </igx-tab-item>
+<fdp-tab-nav [list]=“tabNavList” (onChange)="onChangeTab()">
     
-    <igx-tab-item label="Departures" icon="flight_takeoff"
-        routerLink="departures"
-        routerLinkActive #rla2="routerLinkActive"
-        [isSelected]="rla2.isActive">
-    </igx-tab-item>
-
-    <igx-tab-item label="Canceled" icon="cancel"
-        routerLink="canceled"
-        routerLinkActive #rla3="routerLinkActive"
-        [isSelected]="rla3.isActive">
-    </igx-tab-item>
-</igx-tabs>
+</fdp-tab-nav>
 
 <router-outlet></router-outlet>
+
 
 
 ```
@@ -52,7 +36,7 @@ The "tabList" property accepts an array of TabItem, and uses these values to cre
 
 ### Event Bindings
 
-#### `selectedIndexChange: EventEmitter<number>`
+#### `onChange: EventEmitter<number>`
 
 The "selectedIndexChange" event binding emits an event with a selected index of the tab, whenever the user clicks or press enter key or space on the particular tab item.
 
@@ -71,11 +55,12 @@ N/A
 
 ### Interfaces and Types
 
-#### `Tab`
+#### `TabNav`
 
 ```ts
 
-export interface Tab {
+export interface TabNav {
+        index:number; // Option for User to specify the tab index
         label:string;  // specifies label for each tab item
         disabled: boolean; // option for disabling the tab
         isSelected: boolean; // user can able specify the current active tab 
@@ -85,26 +70,6 @@ export interface Tab {
        
 
 }
-
-```
-
-#### `ComplexTitle`
-
-```ts
-export interface ComplexTitle {
-    icon: string; // to specify the icon name(optional)
-    counter:number; // to specify the counter option for each tab(optional)
-}
-```
-
-#### `TabLink`
-
-```ts
-export interface TabLink {
-    link: string;   // link for the tab for navigation using [routerLink]
-    active: boolean;   // specifies routerLinkActive
-}
-```
 
 # Comments
 
@@ -237,6 +202,75 @@ In Fundamental-ngx for Tab is already a component and their component structure 
 I wanted to wrap this structure and make it to single line component like 
 
 <fdp-tab-list [list]=“tabList” [(selectedIndex)]=“selectedtab()”>
+
+# Discussion from previous design meeting.
+
+ ### Gaps Identified in Fundamental-ngx Tab components based on the new FRD and design.
+    
+     #### 1) Overflow option for tab items is not present in the current fundamental ngx Tab component.
+
+     #### 2) Implement Tab Navigation feature as a component, at present its in directive structure.
+
+## Below is the Design for the new TabNavigation Component.
+
+## Design
+
+```html
+
+<fdp-tab-nav [list]=“tabNavList” (onChange)="onChangeTab()">
+    
+</fdp-tab-nav>
+
+<router-outlet></router-outlet>
+
+
+
+```
+
+### Property Bindings
+
+#### `tabList: TabNavItem[]`
+
+The "tabList" property accepts an array of TabItem, and uses these values to create the tab list.
+
+
+
+---
+
+### Event Bindings
+
+#### `onChange: EventEmitter<number>`
+
+The "selectedIndexChange" event binding emits an event with a selected index of the tab, whenever the user clicks or press enter key or space on the particular tab item.
+
+
+---
+
+### Content Projection
+
+N/A
+
+---
+
+### Interfaces and Types
+
+#### `TabNav`
+
+```ts
+
+export interface TabNav {
+        index:number; // Option for User to specify the tab index
+        label:string;  // specifies label for each tab item
+        disabled: boolean; // option for disabling the tab
+        isSelected: boolean; // user can able specify the current active tab 
+        icon:string;// To specify tab icon
+        badge:string:// To Specify badge or counter
+        routerLink: string; //  option to provide the routerLink
+       
+
+}
+
+ 
 
 
 
