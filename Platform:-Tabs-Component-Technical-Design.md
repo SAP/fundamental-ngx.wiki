@@ -275,6 +275,10 @@ export interface TabNavItem {
 }
 
  
+# Comments
 
+@Kevin
+
+* After looking at the @fundamental-ngx core documents, I think the "core" design is fine the way it is. I think we should consider just enhancing the existing `TabListComponent`; adding the feature to limit the number of tabs displayed.
 
 
