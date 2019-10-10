@@ -15,11 +15,34 @@ Tabs will be used to group related content on the same page. so that user can ea
 ```html
 <fdp-tab-list [list]=“tabList” [(selectedIndex)]=“selectedtab()”>
 
+<fdp-tab-nav [list]=“tabNavList” >
+    <fdp-tab-item label="Arrivals" icon="flight_land"
+        routerLink="arrivals"
+        routerLinkActive #rla1="routerLinkActive"
+        [isSelected]="rla1.isActive">
+    </igx-tab-item>
+    
+    <igx-tab-item label="Departures" icon="flight_takeoff"
+        routerLink="departures"
+        routerLinkActive #rla2="routerLinkActive"
+        [isSelected]="rla2.isActive">
+    </igx-tab-item>
+
+    <igx-tab-item label="Canceled" icon="cancel"
+        routerLink="canceled"
+        routerLinkActive #rla3="routerLinkActive"
+        [isSelected]="rla3.isActive">
+    </igx-tab-item>
+</igx-tabs>
+
+<router-outlet></router-outlet>
+
+
 ```
 
 ### Property Bindings
 
-#### `tabList: TabItem[]`
+#### `tabList: TabNavItem[]`
 
 The "tabList" property accepts an array of TabItem, and uses these values to create the tab list.
 
@@ -53,14 +76,13 @@ N/A
 ```ts
 
 export interface Tab {
-        title: string;  // specifies the tab title
         label:string;  // specifies label for each tab item
         disabled: boolean; // option for disabling the tab
-        active: boolean; // user can able specify the current active tab 
-        index: number; // specifies the tab index nnumber
-        titleTemplate: ComplexTitle; // title would be a combination image(icon),name,counter.
-        tablink: TabLink; //  option to provide the routerLink
-        content:string; //  content of the tab.
+        isSelected: boolean; // user can able specify the current active tab 
+        icon:string;// To specify tab icon
+        badge:string:// To Specify badge or counter
+        routerLink: string; //  option to provide the routerLink
+       
 
 }
 
