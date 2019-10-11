@@ -12,7 +12,7 @@ An array of options is also provided in the way the user sends information on th
 
 ```html
 <fdp-menu 
-        #menuData 
+        [menuItems]= "menuData"
         [showSeparator]='true|false'
         [isScrolling]='true|false' 
         [scrollLimit]='any number'
@@ -20,13 +20,13 @@ An array of options is also provided in the way the user sends information on th
 </fdp-menu>
 ```
 
-### Template Local Variable
+### Property Bindings
 
-#### `#menuData : MenuItems[] or MenuGroup[]` 
-is a local reference variable which consists of items of type MenuItems or MenuGroup. 
+#### `[menuItems] : MenuItem[] or MenuGroup[]` 
+is an array of items of type `MenuItem`s or `MenuGroup`. 
 
-##### MenuItems
-    MenuItems consists of: 
+##### MenuItem
+    MenuItem consists of: 
     * `label`- the name of the item. (Required)
     * `selectable`- menu item selectable. If item is selectable, then it will display selected/non-selected state when toggled. (Optional)
     * `selected`- if this item is selected. (Optional)
@@ -34,6 +34,7 @@ is a local reference variable which consists of items of type MenuItems or MenuG
     * `secondaryIcon`- another icon to display at the other end of the item. (Optional)
     * `disabled`- if this item is to appear in disabled state. (Optional)
     * `tooltipLabel`- a customized label to show up on tooltip that is different from `label`. (Optional)
+    * `id`- unique identifier for each menu item. (Optional by user but handled programmatically)
     * `command()`- the function to be called when this item is clicked. Could navigate to another page or do any other action. (Required)
 
 ##### MenuGroup 
@@ -45,7 +46,9 @@ is a local reference variable which consists of items of type MenuItems or MenuG
 
 An example of how `menuData` would look like is:
 ```
-const data = [{
+menuData: (MenuItem | MenuGroup)[] = [];
+
+this.menuData = [{
         label: 'First Item',
         icon: 'sap-icon--vehicle-repair',
         secondaryIcon: 'sap-icon--grid',
@@ -79,8 +82,6 @@ const data = [{
         }
       }];
 ```
-
-### Property Bindings
 
 #### `showSeparator: boolean`
 
