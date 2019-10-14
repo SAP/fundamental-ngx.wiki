@@ -3,7 +3,7 @@ To include every single change into master, you need to create Pull Request from
 
 When branch is accepted, all of the commits are squashed this branch is merged to master.
 
-After merging to master, the [travis](https://travis-ci.org/SAP/fundamental-ngx) is triggered and runs `./ci-scripts/publish.sh` script, which triggers in order:
+After merging to master, the [travis](https://travis-ci.org/SAP/fundamental-ngx) is triggered and runs `./ci-scripts/publish.sh` script, which triggers in order(Everything is automatically):
 1. `npm run std-version -- --prerelease rc --no-verify` (This command increments the version of libraries)
 2. `git push --follow-tags "https://$GH_TOKEN@github.com/$TRAVIS_REPO_SLUG" $CURRENT_BRANCH > /dev/null 2>&1;` (This command pushes new tags with incremented version to github)
 3. The libraries are built
@@ -13,7 +13,7 @@ Then the changes are presented in [fundamental-ngx](npmjs.com/package/@fundament
 
 
 ## Deploy
-When it's time to deploy it's only about running `npm run release`, then:
+When it's time to deploy it's only about running `npm run release`, then (Everything is automatically):
 1. After some checks the temporary branch is created.
 2. Creating of temporary branch, thanks to travis triggers `./ci-scripts/publish.sh` script.
 3. (In publish.sh) Temporary Branch is removed
