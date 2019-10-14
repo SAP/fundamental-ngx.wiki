@@ -7,7 +7,7 @@ Also we introduced Angular 8 support and IVY enable support.
 Below is the list of all breaking changes paired to the 0.12.0 release. They are listed in no particular order and accompanied by a short explanation on why the change was necessary. Before and after examples are also provided for most of the changes.
 
 ## Library Usage
-* Right now if you don't use Angular CLI's command to add `core` library `ng add @fundamental-ngx/core`, you should run `npm install fundamental-styles` and add to `angular.json` styles array:
+* Right now if you don't use Angular CLI's command to add `core` library `ng add @fundamental-ngx/core`, you should run `npm install fundamental-styles && npm install @fundamental-ngx/core` and add to `angular.json` styles array:
 ```
 "node_modules/fundamental-styles/dist/fonts.css",
 "node_modules/fundamental-styles/dist/icon.css"
