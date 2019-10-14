@@ -21,3 +21,4 @@ When it's time to deploy it's only about running `npm run release`, then:
 5. The branch with tags is pushed to github
 6. The libraries are built
 7. All of packages (`core` / `platform`) are published to npm with `public` tag
+8. Documentation pages are deployed. 
