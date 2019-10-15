@@ -85,7 +85,11 @@ After:
 
 ## Search Input
 * Search input is removed on shellbar and no longer exist in the code. Please use combobox instead.
+* It is propagated to shellbar
 
+
+## Shellbar
+* Search Input component is changed to Combobox inside shellbar. 
 
 
 ## Table
