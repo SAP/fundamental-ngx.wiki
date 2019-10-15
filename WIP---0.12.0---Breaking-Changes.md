@@ -30,7 +30,7 @@ Every single component right contains css for itself, so only fonts and icons sh
 
 ## Input group
 * Introduction of new directives (`InputGroupAddOnDirective`, `InputGroupInputDirective`, `InputGroupTextareaDirective`)
-* Thanks to these directives there is way to define own separated `addon` or `input` inside `input-group` component. (TODO: ADD EXAMPLES)
+* Thanks to these directives there is way to define own separated `addon` or `input` inside `input-group` component. Examples are added as a `complex input-group` 
 
 ## Layout Grid
 * Now replaces panel grid example:
