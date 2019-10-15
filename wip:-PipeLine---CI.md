@@ -5,7 +5,7 @@ When branch is accepted, all of the commits are squashed this branch is merged t
 
 After merging to master, the [travis](https://travis-ci.org/SAP/fundamental-ngx) is triggered and runs `./ci-scripts/publish.sh` script, which triggers in order(The rest is automatically):
 1. `npm run std-version -- --prerelease rc --no-verify` (This command increments the version of libraries)
-2. `git push --follow-tags "https://$GH_TOKEN@github.com/$TRAVIS_REPO_SLUG" $CURRENT_BRANCH > /dev/null 2>&1;` (This command pushes new tags with incremented version to github)
+2. `git push --follow-tags ** (This command pushes new tags with incremented version to github)
 3. The libraries are built
 4. All of the packages (so far `core` and `platform`) are published to npm with `prerelease` tag  
 
