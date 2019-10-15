@@ -1,5 +1,5 @@
 ## Merging To Master
-To include every single change into master, you need to create Pull Request from Your branch to master. 
+To include every single change into master, you need to create Pull Request from Your branch to master. After whole pipe, the *-rc. version is incremented.
 
 When branch is accepted, all of the commits are squashed this branch is merged to master.
 
