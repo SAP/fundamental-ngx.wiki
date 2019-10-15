@@ -22,3 +22,5 @@ When it's time to deploy it's only about running `npm run release`, then (The re
 6. The libraries are built
 7. All of packages (`core` / `platform`) are published to npm with `public` tag
 8. Documentation pages are deployed. 
+
+Then new version is available on npm. On running `npm i @fundamental-ngx/core`, the version of package is the new one.
