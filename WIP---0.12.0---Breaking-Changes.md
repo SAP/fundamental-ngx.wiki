@@ -83,6 +83,21 @@ After:
 </li>
 ```
 
+## Product Switch
+* New Component `Product Switch` with default drag and drop.
+* Whether component detects, that the window is too small, to fit products, it changes to `listMode`
+* example of usage
+
+```
+<fd-product-switch>
+    <fd-product-switch-body
+        [dragAndDropEnabled]="false"
+        [products]="productSwitcher"
+        (productsChange)="handleProductsChange($event)">
+    </fd-product-switch-body>
+</fd-product-switch>
+```
+
 ## Search Input
 * Search input is removed on shellbar and no longer exist in the code. Please use combobox instead.
 * It is propagated to shellbar
@@ -90,6 +105,23 @@ After:
 
 ## Shellbar
 * Search Input component is changed to Combobox inside shellbar. 
+* Product Switch is now separated component. Product Switch also deal with responsiveness by itself.
+Before
+```
+<fd-shellbar-product-switcher
+       [productSwitcher]="productSwitcher">
+</fd-shellbar-product-switcher>
+```
+After
+```
+<fd-product-switch>
+    <fd-product-switch-body
+        [products]="productSwitcher">
+    </fd-product-switch-body>
+</fd-product-switch>
+```
+
+* Types added to the data passed to `shellbar`. 
 
 
 ## Table
