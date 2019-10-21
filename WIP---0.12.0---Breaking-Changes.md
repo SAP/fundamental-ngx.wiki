@@ -86,7 +86,7 @@ After:
 ## Product Switch
 * New Component `Product Switch` with default drag and drop.
 * Whether component detects, that the window is too small, to fit products, it changes to `listMode`
-* example of usage
+* Example of usage:
 
 ```
 <fd-product-switch>
