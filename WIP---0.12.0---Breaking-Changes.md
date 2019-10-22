@@ -21,12 +21,14 @@ Every single component right contains css for itself, so only fonts and icons sh
 ## All Components
 * Some of components became component, but can be used as a `directive` for example button.
 
-
 ## Button
 * Remove `main` and `toolbar` types.
 
 ## Forms
 * To add any styling to native form elements (input, select, textarea), you should add `fd-form-control` directive
+
+## Inline Help
+* Add `inlineHelpIconStyle` and `inlineHelpContentStyle` input to be able, to style the elements inside components by passing some objects to Inline Help.
 
 ## Input group
 * Introduction of new directives (`InputGroupAddOnDirective`, `InputGroupInputDirective`, `InputGroupTextareaDirective`)
