@@ -2,25 +2,41 @@
 
 For an existing Angular application,
 
-1. **Install Fundamental-ngx.**
+1. **Installing with angular-cli**
+
+    ```
+    ng add @fundamental-ngx/core
+    //For versions prior to 0.10 use fundamental-ngx (ng add fundamental-ngx)
+    ```
+
+
+2. **Installing without angular-cli.**
 
     ```
     npm install --save @fundamental-ngx/core
-    //For versions prior to 0.10 use fundamental-ngx
-
+    //For versions prior to 0.10 use fundamental-ngx (npm install --save fundamental-ngx)
     ```
 
-2. **Include Fundamental Styles CSS in the `styles` array of the `angular.json` file.**
+    **Include Fundamental Styles CSS in the `styles` array of the `angular.json` file.**
+
+    
+    **For ngx with version 0.12.\* or higher**
+
+    ```
+    "node_modules/fundamental-styles/dist/fonts.css",
+    "node_modules/fundamental-styles/dist/icon.css",
+    ```
+
+    **For ngx with version lower than 0.12.0**
 
     ```
     "node_modules/fundamental-styles/dist/fundamental-styles.min.css"
     ```
 
-    _Note the path may be different if your CLI configuration is not in the root of your project directory._
-
-3. **Configure your animations.**
+    **Configure your animations.**
 
     Install angular animations by running the following.
+
     ```
     npm install @angular/animations
     ```
