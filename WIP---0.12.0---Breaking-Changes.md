@@ -24,6 +24,12 @@ Every single component right contains css for itself, so only fonts and icons sh
 ## Button
 * Remove `main` and `toolbar` types.
 
+## Combobox
+* Add `[open]` Input, to change the `open` state
+* Add `(openChange)` Output, to make possible subscribing to `open` state change 
+* Add `[closeOnOutsideClick]` Input, which works same as on `PopoverComponent`
+* Add `[openOnKeyboardEvent]` Input, to add better control on `open` state in `combobox`
+
 ## Forms
 * To add any styling to native form elements (input, select, textarea), you should add `fd-form-control` directive
 
