@@ -6,7 +6,7 @@ It is applicable for an existing Angular application. In case you want to create
 
     ```
     ng add @fundamental-ngx/core
-    //For versions prior to 0.10 use fundamental-ngx (ng add fundamental-ngx)
+    //For versions prior to `0.10` use fundamental-ngx (ng add fundamental-ngx)
     ```
 
 
