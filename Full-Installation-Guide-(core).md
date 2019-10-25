@@ -42,7 +42,7 @@ It is applicable for an existing Angular application. In case you want to create
     Once the above package is installed, import `BrowserAnimationsModule` to enable the animations:
     
     ```typescript
-    import {BrowserAnimationsModule} from '@angular/platform-browser/animations';
+    import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
     
     @NgModule({
       ...
@@ -59,13 +59,16 @@ It is applicable for an existing Angular application. In case you want to create
     To add the entire library, add the following import to your main application module.
 
     ```javascript
-    import { FundamentalNgxModule } from '@fundamental-ngx/core';
-    //For versions prior to 0.10 use fundamental-ngx
+    import { FundamentalNgxCoreModule } from '@fundamental-ngx/core';
+    // For versions prior to 0.10 use:
+    // import { FundamentalNgxModule } from 'fundamental-ngx';
 
     
     @NgModule({
         ...
-        imports: [FundamentalNgxModule],
+        imports: [FundamentalNgxCoreModule],
+        // for versions prior to 0.10 use instead:
+        // imports: [FundamentalNgxModule],
     })
     export class DemoModule { }
     ```
@@ -77,7 +80,7 @@ It is applicable for an existing Angular application. In case you want to create
     ```javascript
     import { ToggleModule } from '@fundamental-ngx/core';
 
-    //For versions prior to 0.10 use fundamental-ngx
+    //For versions prior to 0.10 use fundamental-ngx package
 
     
     @NgModule({
