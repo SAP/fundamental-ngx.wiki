@@ -1,6 +1,6 @@
 The motivation behind this wiki is to advice what steps need to be done in order to start using `Fundamental Library for Angular`.
 
-It is applicable for an existing Angular application. In case you want to create a new application from scratch using [@angular/cli](https://cli.angular.io/) then you can use the [schematics](https://github.com/SAP/fundamental-ngx/tree/master/libs/core#4-getting-started).
+It is applicable for an existing Angular application. In case you want to create a new application from scratch you can use [@angular/cli](https://cli.angular.io/).
 
 1. **Installing with angular-cli**
 
