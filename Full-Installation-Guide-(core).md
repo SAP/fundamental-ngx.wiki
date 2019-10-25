@@ -6,9 +6,8 @@ It is applicable for an existing Angular application. In case you want to create
 
     ```
     ng add @fundamental-ngx/core
-    //For versions prior to `0.10` use fundamental-ngx (ng add fundamental-ngx)
+    //For versions prior to 0.10 use fundamental-ngx (ng add fundamental-ngx)
     ```
-
 
 2. **Installing without angular-cli.**
 
@@ -17,10 +16,9 @@ It is applicable for an existing Angular application. In case you want to create
     //For versions prior to 0.10 use fundamental-ngx (npm install --save fundamental-ngx)
     ```
 
-    **Include Fundamental Styles CSS in the `styles` array of the `angular.json` file.**
+    **Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
 
-    
-    **For ngx with version 0.12.\* or higher**
+    **For fundamental-ngx with version 0.12.\* or higher**
 
     ```
     "node_modules/fundamental-styles/dist/fonts.css",
@@ -41,7 +39,7 @@ It is applicable for an existing Angular application. In case you want to create
     npm install @angular/animations
     ```
     
-    Once the above package is installed, import `BrowserAnimationsModule` to enable the animations.
+    Once the above package is installed, import `BrowserAnimationsModule` to enable the animations:
     
     ```typescript
     import {BrowserAnimationsModule} from '@angular/platform-browser/animations';
