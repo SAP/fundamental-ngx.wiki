@@ -1,7 +1,13 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
-### [0.10.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.11.0-Breaking-Changes-(core))
+### [0.12.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes)
+
+### [0.11.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.11.0-Breaking-Changes-(core))
 * The most and the only one important breaking change on `0.11.0` is that, we introduced new library, to `fundamental-ngx`, which is `platform`.
+
+### [0.10.1 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.10.1---Breaking-Changes)
+* npm package name has changed
+* There are other breaking changes. There were few features being added
 
 ### [0.9.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.9.0-Breaking-Changes)
 * Calendar, DatePicker and DateTimePicker use custom models **__FdDate__** and **FdDateRange** instead of native JS date object.
