@@ -3,6 +3,7 @@
 2. If there is a css associated to the example, it is in a scss file and not inline.
 3. Make sure all filenames end with -example
 4. If and only if all components contain just the templateUrl and selector are they allowed to be in the same .ts file. Otherwise place them in their own typescript files.
+5. Make sure the selector corresponds to the filename
 
 # Steps
 1. Add the example to the component’s docs.html and be sure to give the Example File a name
