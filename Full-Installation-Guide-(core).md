@@ -13,7 +13,8 @@ It is applicable for an existing Angular application. In case you want to create
 
     ```
     npm install --save @fundamental-ngx/core
-    //For versions prior to 0.10 use fundamental-ngx (npm install --save fundamental-ngx)
+    // For versions prior to 0.10 use fundamental-ngx:
+    // (npm install --save fundamental-ngx)
     ```
 
     **Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
