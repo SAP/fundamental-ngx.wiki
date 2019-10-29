@@ -3,7 +3,7 @@ The goal of this page is to document all the breaking changes that take place in
 ### [0.12.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes)
 
 ### [0.11.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.11.0-Breaking-Changes-(core))
-* Introduced the new `platform` library to `fundamental-ngx`.
+* Introduced `platform` library to `fundamental-ngx`.
 
 ### [0.10.1 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.10.1---Breaking-Changes)
 * npm package name has changed from `fundamental-ngx` to `fundamental-ngx/core` and `fundamental-ngx/platform`.
