@@ -1,4 +1,4 @@
-This autocomplete-like component that provides Typeahead fundanality needs to support varienty of input types such as Array, Observable or DataSource. 
+Autocomplete-like component that provides Typeahead fundanality needs to support varienty of input types such as Array, Observable or DataSource. 
 
 
 **Arrays**
