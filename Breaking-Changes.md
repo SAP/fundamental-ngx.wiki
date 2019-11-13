@@ -6,7 +6,7 @@ The goal of this page is to document all the breaking changes that take place in
 * Introduced new options to `inline-help`
 * There is new way to use `input-group`, with complex `addon` or `input` elements
 * `layout-grid` now replaces `panel-grid` 
-* `ListCheckbox` directive is copmletely removed. [Check how to replace it](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes#list-component)
+* `ListCheckbox` directive is completely removed. [Check how to replace it](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes#list-component)
 * New component `Notification`
 * New component `ProductSwitch` with drag and drop functionality
 * `ScrollSpy` has new `targetOffset` input
