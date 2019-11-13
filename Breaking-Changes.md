@@ -1,6 +1,18 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
 ### [0.12.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes)
+* Introduced new properties to `combobox`
+* To add native elements stylings it's needed to add `fd-form-control` directive
+* Introduced new options to `inline-help`
+* There is new way to use `input-group`, with complex `addon` or `input` elements
+* `layout-grid` now replaces `panel-grid` 
+* `ListCheckbox` directive is copmletely removed. [Check how to replace it](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes#list-component)
+* New component `Notification`
+* New component `ProductSwitch` with drag and drop functionality
+* `ScrollSpy` has new `targetOffset` input
+* `SearchInput` is completely removed, use `combobox` to replace it
+* `ProductSwitch` in [`Shellbar`](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes#shellbar) is separated component. Also `SearchInput` should be replaced by `Combobox`
+* Now every element should have specified directive in [`Table`](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes#table) to follow styling. 
 
 ### [0.11.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.11.0-Breaking-Changes-(core))
 * Introduced `platform` library to `fundamental-ngx`.
