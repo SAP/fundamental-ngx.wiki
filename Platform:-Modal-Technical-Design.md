@@ -141,4 +141,8 @@ let mydialog  = modelService.open(FeedbackFormComponent, {...options})
 myDialog.onClose().subscription (result -> {save inputs})
 ```
 
-With this I can achive more with less code for the application developer. It does not mean it cannot read your Modal defined in the template if you try to do something local
+With this I can achive more with less code for the application developer. It does not mean it cannot read your Modal defined in the template if you try to do something local.
+
+Check these example to have some inspiration: 
+https://www.primefaces.org/primeng/#/dynamicdialog
+https://material.angular.io/components/dialog/overview
