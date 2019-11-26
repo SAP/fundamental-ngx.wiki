@@ -118,7 +118,7 @@ export interface ActionItem {
 * What is the added value compared core modal? 
 * How would you use it in the application using Service? 
 * In core, their `Service` as far I can see accepts TemplateRef and you need to provide the configuration in the TS file which in most of the cases like i18n is not good. I18n works only in the template. Our solution is better.  
-* But instead of defining model in the component template Let;s think about how to create dialog using component that you can pass around. If I want to define Modal that I want to use across whole application how I am going to do this ?
+* But instead of defining `Modal` in the component template Let;s think about how to create dialog using component that you can pass around. If I want to define Modal that I want to use across whole application how I am going to do this ?
 * Defining component fdp-modal in the template of the component does not scale well. 
 
 * You still want to use a Service this is convinient way for the application jsut Inject something and call show, but you want to be able to pass Directly the Component.
