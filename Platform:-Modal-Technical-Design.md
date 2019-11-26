@@ -118,11 +118,11 @@ export interface ActionItem {
 * What is the added value compared core modal? 
 * How would you use it in the application using Service? 
 * In core, their `Service` as far I can see accepts TemplateRef and you need to provide the configuration in the TS file which in most of the cases like i18n is not good. I18n works only in the template. Our solution is better.  
-* But instead of defining `Modal` in the component template Let;s think about how to create dialog using component that you can pass around. If I want to define Modal that I want to use across whole application how I am going to do this ?
+* But instead of defining `Modal` in the component template Let;s think about how to create `Modal` using component that you can pass around. If I want to define Modal that I want to use across whole application how I am going to do this ?
 * Defining component fdp-modal in the template of the component does not scale well. 
 
-* You still want to use a Service this is convinient way for the application jsut Inject something and call show, but you want to be able to pass Directly the Component.
-* When modal will have some inputs how are you going to subcribe/listen for results ? 
+* You still want to use a Service this is convinient way for the application. You just Inject a Service and call show, but you want to be able to pass Directly the Component here. not like core template.
+* e.g. When the Modal will have some inputs how are you going to subcribe/listen for results ? 
 
 ```
 modalService: ModalService
@@ -131,7 +131,7 @@ modelService.open(FeedbackFormComponent, {...options})
 
 Maybe you want some service that on open returns Observable you can subscribe to and once its closed you can read result. 
 
-Try to see yourself as application developer. Define dialog inside your existing template forcing you to add extra View query to get hold of dialog, Create two extra methods to be able to open it and close ? Its too much code. 
+Try to see it yourself as application developer. Define dialog inside your existing template forcing you to add extra View query to get hold of dialog, Create two extra methods to be able to open it and close ? Its too much code. 
 
 I woudl like to see something like this:
 ```
@@ -141,5 +141,4 @@ let mydialog  = modelService.open(FeedbackFormComponent, {...options})
 myDialog.onClose().subscription (result -> {save inputs})
 ```
 
-
-With this I can achive more with less code for the application developer
+With this I can achive more with less code for the application developer. It does not mean it cannot read your Modal defined in the template if you try to do something local
