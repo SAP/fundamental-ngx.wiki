@@ -74,4 +74,42 @@ export interface ActionItem {
 ```
 
 
+## Comments
+
+***Kevin:***
+
+* My preference is to use "content projection" to add button actions to the footer. It's more flexible and it's easier to apply localization:
+```html
+<fdp-modal>
+ <fdp-modal-header [title]="Modal title" [icon]="cart" (modalClosed)="onModalClose()" [closeable]="true"></fdp-modal-header>
+   <fdp-modal-body>
+      <ng-template>
+        <span>Modal Content Goes here.......</span>
+      </ng-template>
+   </fdp-modal-body>
+   <fdp-modal-footer [showseparator]="true">
+      <button (click)="onCancel()" i18n="Cancel button text">Cancel</button>
+      <button (click)="onSubmit()" i18n="Submit button text">Submit</button>
+   </fdp-modal-footer>
+</fdp-modal>
+```
+* Consider adding external `open` and `close` methods to the modal component, so that application controller can open the model from some other application event.
+```ts
+   @ViewChild('myModal') myModal: ModalComponent; // application creates reference to modal component
+   ...
+   ...
+   // somewhere in application controller code ...
+   startUpdateOfUserData() {
+      this.myModal.open();
+   }
+
+   endUpdateOfUserData(data: any) {
+      this.updateUserService.update(data).subscribe(res => {
+         // do some stuff
+         ...
+         // then close the modal
+         this.myModal.close();
+      });
+   }
+```
 
