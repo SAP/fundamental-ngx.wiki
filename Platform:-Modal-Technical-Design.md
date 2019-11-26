@@ -78,7 +78,7 @@ export interface ActionItem {
 
 ***Kevin:***
 
-* My preference is to use "content projection" to add button actions to the footer. It's more flexible and it's easier to apply localization:
+* I would not use `actions`. My preference is to use "content projection" to add button actions to the footer. It's more flexible and it's easier to apply localization:
 ```html
 <fdp-modal>
  <fdp-modal-header [title]="Modal title" [icon]="cart" (modalClosed)="onModalClose()" [closeable]="true"></fdp-modal-header>
