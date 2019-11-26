@@ -51,7 +51,7 @@ On clicking of any action button on the modal footer.
 
 ### Interfaces
 
-#### `SuggestionItem`
+#### `ActionItem`
 
 ```ts
 export interface ActionItem {
