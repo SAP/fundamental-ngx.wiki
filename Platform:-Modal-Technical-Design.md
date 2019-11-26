@@ -116,7 +116,7 @@ export interface ActionItem {
 **Frank:**
 
 * What is the added value compared core modal? 
-* How would you use it in the application, other than with Service? 
+* How would you use it in the application using Service? 
 * In core, their `Service` as far I can see accepts TemplateRef and you need to provide the configuration in the TS file which in most of the cases like i18n is not good. I18n works only in the template. Our solution is better.  
 * But instead of defining model in the component template Let;s think about how to create dialog using component that you can pass around. If I want to define Modal that I want to use across whole application how I am going to do this ?
 
