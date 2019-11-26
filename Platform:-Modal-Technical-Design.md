@@ -113,3 +113,7 @@ export interface ActionItem {
    }
 ```
 
+**Frank:**
+
+ What is the added value compared core modal? How would you use it in the application, other than with Service ?
+
