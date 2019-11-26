@@ -8,7 +8,7 @@ The modal interrupts a current app process to prompt the user for information or
 ## Design
 
 ```html
-<fdp-modal>
+<fdp-modal [resizeable]="true" [backdrop]="true" [closeOnescape]="true">
  <fdp-modal-header [title]="Modal title" [icon]="cart" (modalClosed)="onModalClose()" [closeable]="true"></fdp-modal-header>
    <fdp-modal-body>
       <ng-template>
@@ -19,6 +19,17 @@ The modal interrupts a current app process to prompt the user for information or
 </fdp-modal>
 ```
 ### Property Bindings
+
+#### `resizeable: boolean`
+The 'resizeable' property allows to set the resize modal.
+
+#### `backdrop: boolean`
+The 'backdrop' property allows to set the backdrop option for the modal.
+
+#### 'closeOnescape:boolean'
+The 'closeOnescape' used to option to close the modal on pressing of escape key.
+
+
 
 #### `title: string`
 The 'title' property allows the user to set the Modal title.
