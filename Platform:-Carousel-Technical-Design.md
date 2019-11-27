@@ -11,13 +11,14 @@ It’s best used for browsing through a set of images. Viewing images one by one
 ## Design
 
 ```html
- <fdp-carousel [config]="slideConfig" 
+       <fdp-carousel
+                        [slides]="slides"
+                        [config]="slideConfig" 
                         (init)="slickInit($event)"
                         (breakpoint)="breakpoint($event)"
                         (afterChange)="afterChange($event)"
                         (beforeChange)="beforeChange($event)">
-        <fdp-carousel-Item [slides]="slides"></fdp-carousel-Item>
- </fdp-carousel>
+      </fdp-carousel>
 ```
 
 ### Property Bindings
