@@ -76,6 +76,21 @@ N/A
 
 ## Questions
 
-* Can I place this component in core library?
+* Can I place this component in core library? 
+  - Platform is better, core has mostly things that exists in the styles
 * Is it allowed to use 3rd party library- "slick-carousel"? for avoiding from scratch development.
+   - yes. We already discussed this
 * Styles can I place in fundamental-styles or do I need to add them in fundamental-ngx/platform styles itself, css has to be developed from scratch to maintain fiori 3 standards for this component.
+   - Since Styles does not have anything related to carousel, you need to have styling in the componnet
+    - You could also discuss this with designer to take common pieces from Firoi 3, panels, pages, actions, etc. 
+
+
+
+**Frank:**
+    - You should support routing a sits always easier to use routes instead of adding all into one template, your config has not information so you could capture some of the fields to get better idea how are you gonig to configure this. 
+    - When it contains internal action to move forward, and backwards, are they going to have a label ? What about i18n?
+   - If its emitter then we should see it from the binding, maybe add `On`. Also you say it handles initialization of the component how? 
+     - You are passing `$event` What is going to be inside this event object. 
+
+    - I have already put something in your question section, since we want to be fiori compatible and themeble thing how to use as much as styles/variables from  styles, at the end this all all containers and they should share the same characteristics.. 
+     
