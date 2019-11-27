@@ -78,4 +78,4 @@ N/A
 
 * Can I place this component in core library?
 * Is it allowed to use 3rd party library- "slick-carousel"? for avoiding from scratch development.
-* Styles can I place in fundamental-styles or do I need to add them in fundamental-ngx/platform styles itself
+* Styles can I place in fundamental-styles or do I need to add them in fundamental-ngx/platform styles itself, css has to be developed from scratch to maintain fiori 3 standards for this component.
