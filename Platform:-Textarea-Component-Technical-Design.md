@@ -136,21 +136,3 @@ From Kavya-
      - When you will have validation rule for the NgControll (NgModel / FormControllDirective), to alert when its larger than XXX chars, what is the point of shownig exeededText ?
 
 
-```html
-<fdp-textarea
-[type]="cozy|compact"
-[label]="Label for textarea:"
-[labelIcon]="icon-name"
-[isMandatory]="false"
-[placeholderText]="Start writing something"
-[state]="disabled|warning|valid|invalid|readonly"
-[helpMessage]="This is a sample message"
-[growing]="true"
-[maxLength]="350"
-[rows]="7"
-[height]="200px|16rem"
-[cols]="25"
-[showExceededText]="true"
->
-</fdp-textarea>
-```
