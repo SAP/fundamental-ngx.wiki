@@ -119,7 +119,7 @@ From Kavya-
        4.5. my comments later 
  
    
-   * You are missing two things: Form Field elements that has certain common behavior and component itself. 
+   * You are mixing two things: Form Field elements that has certain common behavior and component itself. 
    * Just focus on the text area component and here dont reinvent the wheel look at the other implementation how you can improve it. e.g.: primeng , material 
 
    * The text area should focus on input nothign else:
