@@ -16,7 +16,7 @@ It’s best used for browsing through a set of images. Viewing images one by one
                         (breakpoint)="breakpoint($event)"
                         (afterChange)="afterChange($event)"
                         (beforeChange)="beforeChange($event)">
-        <fdp-carousel-Item [itemsList]="slides"></fdp-carousel-Item>
+        <fdp-carousel-Item [slides]="slides"></fdp-carousel-Item>
  </fdp-carousel>
 ```
 
