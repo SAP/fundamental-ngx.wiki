@@ -99,6 +99,12 @@ Form, Label
 Note: Please note that `label`, `labelIcon` and `isMandatory` will be implemented/changed depending on how Label component is implemented.
 
 ## Questions
+From Kavya-
+1. How do we project the content of the textarea? Using `<ng-content>` [does not seem to work properly](https://stackoverflow.com/questions/44409219/ng-content-and-textarea-compatibility-issue). 
+2. If `rows`,`cols` and/or `height` is already specified, then using `[growing]="true"` should not have any affect right?
+3. Counter implementation, growing functionality, cozy/compact usage all are missing in core currently. Should these features be implemented in core first since they are all Fiori3 requirements?
+4. Similarly, help message styling and some other styling in accordance with Fiori3 are currently not reflecting in core either. Should these be directly implemented in fundamental-styles?
+5. What is the need of `labelIcon`? It is not present in Fiori3 spec but in our FRD. Even if it is needed, will this be part of Label component of Textarea component?
 
 ---
 
