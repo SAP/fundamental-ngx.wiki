@@ -1,4 +1,4 @@
-# Search Input Component
+# carousel Component
 
 ## Summary
 
@@ -144,11 +144,6 @@ export type SearchInputSize = 'small' | 'medium';
 
 ### Related Modules
 
-The following components and/or directives from `@fundamental-ngx/core` will be used:
-
-* [ComboboxComponent](https://sap.github.io/fundamental-ngx/combobox)
-* [PopoverComponent](https://sap.github.io/fundamental-ngx/popover)
-* [MenuComponent](https://sap.github.io/fundamental-ngx/menu)
 
 ### Additional Notes
 
