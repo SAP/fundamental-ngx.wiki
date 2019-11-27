@@ -1,28 +1,23 @@
-# carousel Component
+# Carousel Component
 
 ## Summary
 
-The Search Input component provides a user interface for keyword searching. It consists of an "input field", where the user can input her search term, a "search button", to allow the user to initate a search action, and a "dropdown menu", which allows selection of suggested search terms. Optionaly, there can be a "category dropdown menu", to allow the user to add category context to their search.
+The carousel displays multiple pieces of content in the same place on a page. Users view one piece of content at a time, just like browsing through a set of cards or slides. The carousel provides navigation controls so user can easily move through it, and a paging indicator that informs users of their current position.
 
-The input field will have "clear" input button, represented by a cancel ("X") icon.
+It’s best used for browsing through a set of images. Viewing images one by one helps users to distinguish between different items.
+
 
 
 ## Design
 
 ```html
-<fdp-search-input
-    [placeholder]="'Search'"
-    [suggestions]="suggestions"
-    [inputText]="inputText"
-    [size]="'medium'"
-    [categories]="categories"
-    [categoryLabel]="'Category'"
-    [isLoading]="loading"
-    [hideButtonBorder]=true
-    (inputChange)="onInputChange($event)"
-    (searchSubmit)="onSearchSubmit($event)"
-    (cancelSearch)="onCancelSearch()">
-</fdp-search-input>
+ <fdp-carousel [config]="slideConfig" 
+                        (init)="slickInit($event)"
+                        (breakpoint)="breakpoint($event)"
+                        (afterChange)="afterChange($event)"
+                        (beforeChange)="beforeChange($event)">
+        <fdp-carousel-Item [itemsList]="slides"></fdp-carousel-Item>
+ </fdp-carousel>
 ```
 
 ### Property Bindings
