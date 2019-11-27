@@ -110,3 +110,47 @@ From Kavya-
 
 ## Comments
 
+
+**Frank**
+  * To your questions:
+       1: -> Why do want to project content into text area? its regular input control just like input
+       2: My comments later
+       3: Counter should not be part of the component, but its shoudl be implemented as part of the hint
+       4.5. my comments later 
+ 
+   
+   * You are missing two things: Form Field elements that has certain common behavior and component itself. 
+   * Just focus on the text area component and here dont reinvent the wheel look at the other implementation how you can improve it. e.g.: primeng , material 
+
+   * The text area should focus on input nothign else:
+      - Yes you can have type, but its should be more be `size`
+      - No label, labelIcon, is Mandatory, state, showExceededText, ...=>  all this will be part of the form. 
+      - Help message again will be part of the form, as part of the hint that you can add, when building a form
+      - MaxLen - again you dont need this you build a form control and develop will provide validator, cuz then you will have to handle error messages, translation, etc. 
+      - It should not have columns, it will take up full width of its containers, just like other input controls
+      - Rows|height - combine together to minRows, 
+      - Then when you have this growing, you shoudl specify maxRows how far it can go. 
+          -  I like the binding called autosize like material have it. 
+     - please dont reinvent the wheel look at the existing implementaions, like primeNG , Material 
+     - **showExceededText  **not sure what it is : 
+     - When you will have validation rule for the NgControll (NgModel / FormControllDirective), to alert when its larger than XXX chars, what is the point of shownig exeededText ?
+
+
+```html
+<fdp-textarea
+[type]="cozy|compact"
+[label]="Label for textarea:"
+[labelIcon]="icon-name"
+[isMandatory]="false"
+[placeholderText]="Start writing something"
+[state]="disabled|warning|valid|invalid|readonly"
+[helpMessage]="This is a sample message"
+[growing]="true"
+[maxLength]="350"
+[rows]="7"
+[height]="200px|16rem"
+[cols]="25"
+[showExceededText]="true"
+>
+</fdp-textarea>
+```
