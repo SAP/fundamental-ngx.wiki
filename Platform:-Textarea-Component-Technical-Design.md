@@ -125,13 +125,13 @@ From Kavya-
    * The text area should focus on input nothign else:
       - Yes you can have type, but its should be more be `size`
       - No label, labelIcon, is Mandatory, state, showExceededText, ...=>  all this will be part of the form. 
-      - Help message again will be part of the form, as part of the hint that you can add, when building a form
-      - MaxLen - again you dont need this you build a form control and develop will provide validator, cuz then you will have to handle error messages, translation, etc. 
-      - It should not have columns, it will take up full width of its containers, just like other input controls
-      - Rows|height - combine together to minRows, 
+      - Help message again will be part of the form, as part of the hint.
+      - MaxLen - again you dont need this you build a form control and add Validator validator, There are outofbox  angular directive for Max len.
+      - It should not have columns, it will take up full width of its containers, just like other input controls.
+          unless we support it for other inputs as well. 
+      - **Rows|height** - combine together to minRows, 
       - Then when you have this growing, you shoudl specify maxRows how far it can go. 
-          -  I like the binding called autosize like material have it. 
-     - please dont reinvent the wheel look at the existing implementaions, like primeNG , Material 
+          -  I like the binding called `autosize` like material have it. 
      - **showExceededText  **not sure what it is : 
      - When you will have validation rule for the NgControll (NgModel / FormControllDirective), to alert when its larger than XXX chars, what is the point of shownig exeededText ?
 
