@@ -7,7 +7,7 @@ The text area is used to enter multiple lines of text. When empty, it can hold a
 
 ```html
 <fdp-textarea
-[type]="cozy|compact"
+[size]="cozy|compact"
 [label]="Label for textarea:"
 [labelIcon]="icon-name"
 [isMandatory]="false"
@@ -26,8 +26,8 @@ The text area is used to enter multiple lines of text. When empty, it can hold a
 
 ### Property Bindings
 
-#### `type: string`
-can be `cozy` or `compact` type of textarea form factors
+#### `size: string`
+can be `cozy` or `compact` sizee of textarea form factors
 
 #### `label: string`
 Label is the name of the control. This should not be the same text as placeholder. Part of Label Component.
@@ -63,6 +63,7 @@ Height of the textarea. If both `rows` and `height` are specified, `height` over
 Specifies the visible width of a text area in characters. 
 
 #### `showExceededText: boolean`
+Turns on the counter, which shows the remaining or exceeded number of characters.
 
 ---
 
@@ -138,3 +139,13 @@ From Kavya-
 
 **Kevin**
   * I agree with most of Frank's points, but I'm wondering if we should keep the "state" property so that we're able to add the proper style the text area, when the field is invalid. Or perhaps we should have separate properties for "isValid", "disabled" and "readOnly"?
+
+**Kavya**
+1. `Why do want to project content into text area? its regular input control just like input` --> I saw an example of this in ngx/core so I assumed it would be needed, but I re-checked the code for that and they were taking that from the control itself, so yes this is not needed.
+2. `Counter should not be part of the component, but its shoudl be implemented as part of the hint` --> I looked at MetaUI and am confused about the usage of `hint`, `label` and `placeholder`. Could you clarify what each of these mean? In material I observed that placeholder itself turns into label when focus enters the textarea, are you looking to achieve something similar? Fiori does not have that behavior: it has a separate label at top of textarea, placeholder to prompt text, and message at bottom to give meaningful feedback to user like success, error etc. Also the counter message like '3 characters exceeded' has a different style than the success/error message.
+3. Will rename `type` to `size`
+4. `It should not have columns`- Fiori3 spec says we should be having `cols` and `rows` and `growing` depends on these two properties as well.
+5. Will try to incorporate `autosize` into this design.
+6. Have updated meaning of `showExceededText`.
+7. Kevin, I am also unsure of how to handle `state` because currently core is just adding readonly or disabled attributes directly instead of treating it like a `state`.
+8. Regarding taking common properties like `label, state, helpMessage, etc` into Form, UX team and Manju have a different take on this and would like to discuss this further in the next call.
