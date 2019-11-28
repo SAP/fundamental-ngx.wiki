@@ -101,3 +101,7 @@ how to handle the input validation in the input text, should we proceed with the
 ---
 
 ## Comments
+
+**Frank:**: Please read my other comments I gave about TextArea also you guys should look at and very carefully study and master, Angular Forms. Template/Reactive Driven, Try to write several sample applications, dont start with this yet. 
+
+
