@@ -1,0 +1,103 @@
+# Text input Component
+
+## Summary
+The text input is used to enter single of text. When empty, it can hold a placeholder similar to a select component. You can define the height and width of the text input and also determine specific behaviour when handling texts.
+
+## Design:
+
+```html
+<fdp-input
+[type]="cozy|compact"
+[label]="Label for textarea:"
+[labelIcon]="icon-name"
+[isMandatory]="false | true"
+[placeholderText]="Start writing something"
+[state]="disabled|warning|valid|invalid|readonly"
+[hint]="This is a sample message"
+[growing]="true | false"
+[maxLength]="35"
+[rows]="1"
+[showExceededText]="true"
+[disabled]="true | false"
+>
+</fdp-input>
+```
+
+### Property Bindings
+
+#### `type: string`
+can be `cozy` or `compact` type of input form factors
+
+#### `label: string`
+Label is the name of the control. This should not be the same text as placeholder. Part of Label Component.
+
+#### `labelIcon: string`
+An icon alongside the label to indicate that inline help is available. Part of Label Component(?).
+
+#### `isMandatory: boolean`
+Whether the input is required(asterisk) to be filled. Part of Label Component.
+
+#### `placeholderText: string`
+The prompt text that is displayed when the input field is empty. 
+
+#### `state: string`
+Can be one of `disabled|warning|valid|invalid|readonly`. The `helpMessage` will take the appropriate state's colour.
+
+#### `hint: string`
+A short message to provide feedback to users what has to be entered.  
+
+#### `growing: boolean`
+Whether the input should grow dynamically based on the content.
+
+#### `maxLength: string`
+The maximum number of characters that can be entered in this input.
+
+#### `disabled: boolean`
+this marks input variable as read only.
+
+#### `showExceededText: boolean`
+
+---
+
+### Event Bindings
+
+N/A
+
+---
+
+### Two-Way Bindings
+
+N/A
+
+---
+
+### Content Projection
+
+N/A
+
+---
+
+### Interfaces
+
+N/A
+
+---
+
+### Related Modules
+
+Form, Label
+
+### Additional Notes
+
+Note: Please note that `label`, `labelIcon` and `isMandatory` will be implemented/changed depending on how Label component is implemented.
+
+## Questions
+from Lokanathan:
+
+how to handle the input validation in the input text, should we proceed with the type of data type like number | string | etc
+
+
+
+---
+
+## Comments
