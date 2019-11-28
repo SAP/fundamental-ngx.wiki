@@ -105,3 +105,21 @@ how to handle the input validation in the input text, should we proceed with the
 **Frank:**: Please read my other comments I gave about TextArea also you guys should look at and very carefully study and master, Angular Forms. Template/Reactive Driven, Try to write several sample applications, dont start with this yet. 
 
 
+* Also we need to use common sense too:
+  * Why would you need attribute rows? on the input field? 
+  * we will be changing type - size and leave this reserved for actual type, type is number, text, phone, email, ...
+
+
+
+[type]="cozy|compact"
+[label]="Label for textarea:"
+[labelIcon]="icon-name"
+[isMandatory]="false | true"
+[placeholderText]="Start writing something"
+[state]="disabled|warning|valid|invalid|readonly"
+[hint]="This is a sample message"
+[growing]="true | false"
+[maxLength]="35"
+[rows]="1"
+[showExceededText]="true"
+[disabled]="true | false"
