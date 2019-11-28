@@ -55,7 +55,6 @@ The maximum number of characters that can be entered in this input.
 #### `disabled: boolean`
 this marks input variable as read only.
 
-#### `showExceededText: boolean`
 
 ---
 
