@@ -17,7 +17,6 @@ The text input is used to enter single of text. When empty, it can hold a placeh
 [growing]="true | false"
 [maxLength]="35"
 [rows]="1"
-[showExceededText]="true"
 [disabled]="true | false"
 >
 </fdp-input>
