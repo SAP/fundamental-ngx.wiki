@@ -11,32 +11,46 @@ It’s best used for browsing through a set of images. Viewing images one by one
 ## Design
 
 ```html
-       <fdp-carousel
-                        [slides]="slides"
-                        [config]="carouselConfig" 
-                        (init)="carouselInit($event)"
-                        (afterChange)="afterSlideChange($event)"
-                        (beforeChange)="beforeSlideChange($event)">
+       <fdp-carousel    [carouseltype]="thumbnails|multi-slide|single-slide"
+                        [animationType]="slide|fade"
+                        [isControlable]="true|false"
+                        [interval]="'3000'"
+                        [(onSlide)]="'0'">
+         <fdp-carousel-item [items-list]="slides">
+                   <!--user can define there won't information
+        </fdp-carousel-item>
       </fdp-carousel>
 ```
 
 ### Property Bindings
 
-#### `slides: []`
+#### `carouseltype: thumbnails|multi-slide|single-slide`:String
 
-The list of slides wanted to display those paths will be given here.
+Slide display
+by default it is single-slide
+thumbnails- tiles will be placed in down on select of tile respective image will be shown
+multi-slide- at a time 2 slides will be shown.
 
-#### `carouselConfig: any`
 
-How many slides to show and slides to scroll configuration details will be set here.
-n`
+#### `isControlable: true|false`:Boolean
+
+Slides movement can be controllable by user when it has true value. If it false then slides will be displayed with 3000 timeinterval once after another.
+
+#### `animationType: slide|fade`:String
+
+Tells whether the animation should be in slides or faded
+
+
+#### `interval: number`
+
+Time delay between slides display user can enter there own time interval. By default value will be 3000.
 
 
 ---
 
 ### Event Bindings
 
-#### `carouselInit: EventEmitter<any>`
+#### `onSlide: EventEmitter<any>`
 
 It will handle the initialization of carousel instance with the configuration details given. It handles after and before the change slide events too in the carousel instance. 
 
@@ -87,10 +101,20 @@ N/A
 
 
 **Frank:**
-    - You should support routing a sits always easier to use routes instead of adding all into one template, your config has not information so you could capture some of the fields to get better idea how are you gonig to configure this. 
-    - When it contains internal action to move forward, and backwards, are they going to have a label ? What about i18n?
-   - If its emitter then we should see it from the binding, maybe add `On`. Also you say it handles initialization of the component how? 
+    - You should support routing a sits always easier to use routes instead of adding all into one template, your config has not information so you could capture some of the fields to get better idea how are you gonig to configure this. -
+Created them as a sperate attribute and update the same above
+   
+
+ - When it contains internal action to move forward, and backwards, are they going to have a label ? 
+          updated above, added a control attribute, if user make it as true, forward and backward controller (buttons) will be displayed for them.
+
+
+What about i18n?-
+             Carousel is mainly used for visual representation, so image navigation will be changed from right to left as mentioned in FRD for arabic kind of language. If user is displaying text inside it then user has to take care of specific language they are going to support.
+
+   - If its emitter then we should see it from the binding, maybe add `On`. Also you say it handles initialization of the component how?
      - You are passing `$event` What is going to be inside this event object. 
+   Updated, added onslide funcation, which will take the index of the slide and make it active and user can move forward or backward based on their wish.
 
     - I have already put something in your question section, since we want to be fiori compatible and themeble thing how to use as much as styles/variables from  styles, at the end this all all containers and they should share the same characteristics.. 
      
