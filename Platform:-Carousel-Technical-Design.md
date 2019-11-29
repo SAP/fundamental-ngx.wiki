@@ -54,13 +54,6 @@ Time delay between slides display user can enter there own time interval. By def
 
 It will handle the initialization of carousel instance with the configuration details given. It handles after and before the change slide events too in the carousel instance. 
 
-#### `afterSlideChange: EventEmitter<any>`
-
-It will handle the slide display in carousel. It will have details of current Index of the slide and what should be next slide once a current slide is changed. 
-
-#### `beforeSlideChange: EventEmitter<any>`
-
-It will handle the slide display in carousel. It will have details of current Index of the slide and what should be next slide once a current slide is not changed.
 
 ---
 
