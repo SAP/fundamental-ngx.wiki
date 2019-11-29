@@ -17,7 +17,7 @@ It’s best used for browsing through a set of images. Viewing images one by one
                         [interval]="'3000'"
                         [(onSlide)]="'0'">
          <fdp-carousel-item [items-list]="slides">
-                   <!--user can define there won't information
+                   <!--user can define there won't information-->
         </fdp-carousel-item>
       </fdp-carousel>
 ```
@@ -34,7 +34,7 @@ multi-slide- at a time 2 slides will be shown.
 
 #### `isControlable: true|false`:Boolean
 
-Slides movement can be controllable by user when it has true value. If it false then slides will be displayed with 3000 timeinterval once after another.
+Slides movement can be controllable by user when it has true value. If it false then slides will be displayed with 3000 time interval once after another.
 
 #### `animationType: slide|fade`:String
 
@@ -49,18 +49,12 @@ Time delay between slides display user can enter there own time interval. By def
 ---
 
 ### Event Bindings
-
-#### `onSlide: EventEmitter<any>`
-
-It will handle the initialization of carousel instance with the configuration details given. It handles after and before the change slide events too in the carousel instance. 
-
-
 ---
 
 ### Two-Way Bindings
 
-N/A
-
+#### `onSlide: EventEmitter<any>`
+which slide to consider active. By default 0th index slide will be active but when can pass another index which will be shown as active.
 ---
 
 ### Content Projection
@@ -76,9 +70,30 @@ N/A
 ### Additional Notes
 
 ---
+# Carousel-item Component
+
+## Summary
+
+it will have list of images along with there location details.User can customize this elements inside this component as per there wish.
+
+    can add divs, class, with any other new look or content.
+
+
+### Property Bindings
+
+#### `slides: any = [[]];`
+
+slides can add slides,location, width, content as per there wish.
+
+
+---
+
 ## Notes
 1. Will be using "slick-carousel" library which is built on jquery and has the basic features of carousel.
-1. Will be overriding the functionality, css, scss and themes of this library to make sure it is as per Fiori 3.0 standards.
+        -Won't be using it. it has compatibility issues with fundamental-ngx.
+
+2. Will be overriding the functionality, css, scss and themes of this library to make sure it is as per Fiori 3.0 standards.
+       
 
 
 ## Questions
@@ -90,6 +105,8 @@ N/A
 * Styles can I place in fundamental-styles or do I need to add them in fundamental-ngx/platform styles itself, css has to be developed from scratch to maintain fiori 3 standards for this component.
    - Since Styles does not have anything related to carousel, you need to have styling in the componnet
     - You could also discuss this with designer to take common pieces from Firoi 3, panels, pages, actions, etc. 
+
+* Manju: Is user going to add image by default? if yes then we can have one interface which will have image,ariab-label as properties.
 
 
 
