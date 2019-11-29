@@ -15,6 +15,7 @@
 ## Possibilities
 
 ### Only HTML document is displayed and it has its own ts file
+```
 {
 Language: 'html'
 fileName: 'name-of-file-example'
@@ -23,7 +24,7 @@ Component: 'nameOfComponentInTsFile'
 typescriptFileCode: nameOfExampleTs 
 scssFileCode: nameOfExampleScss //if applicable
 }
-
+```
 ### 2. Only HTML document is displayed and it shares a TS file
 {
 Language: 'html'
