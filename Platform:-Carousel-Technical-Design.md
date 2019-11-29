@@ -11,7 +11,7 @@ It’s best used for browsing through a set of images. Viewing images one by one
 ## Design
 
 ```html
-       <fdp-carousel    [carouseltype]="thumbnails|multi-slide|single-slide"
+       <fdp-carousel    [displayType]="thumbnails|multi-slide|single-slide"
                         [animationType]="slide|fade"
                         [isControlable]="true|false"
                         [interval]="'3000'"
@@ -24,7 +24,7 @@ It’s best used for browsing through a set of images. Viewing images one by one
 
 ### Property Bindings
 
-#### `carouseltype: thumbnails|multi-slide|single-slide`:String
+#### `displayType: thumbnails|multi-slide|single-slide`:String
 
 Slide display
 by default it is single-slide
