@@ -114,20 +114,20 @@ slides can add slides,location, width, content as per there wish.
 **Frank:**
     - You should support routing a sits always easier to use routes instead of adding all into one template, your config has not information so you could capture some of the fields to get better idea how are you gonig to configure this. 
 
-         1.  Created them as a sperate attribute and update the same above
+           ` Created them as a sperate attribute and update the same above`
    
 
  - When it contains internal action to move forward, and backwards, are they going to have a label ? 
-        1.  updated above, added a control attribute, if user make it as true, forward and backward controller (buttons) will be displayed for them.
+       `updated above, added a control attribute, if user make it as true, forward and backward controller (buttons) will be displayed for them.`
 
 
 What about i18n?-
-             1. Carousel is mainly used for visual representation, so image navigation will be changed from right to left as mentioned in FRD for arabic kind of language. If user is displaying text inside it then user has to take care of specific language they are going to support.
+            ` Carousel is mainly used for visual representation, so image navigation will be changed from right to left as mentioned in FRD for arabic kind of language. If user is displaying text inside it then user has to take care of specific language they are going to support.`
 
    - If its emitter then we should see it from the binding, maybe add `On`. Also you say it handles initialization of the component how?
      - You are passing `$event` What is going to be inside this event object. 
-                1.  Updated, added onSlide, which will take the index of the slide and make it active and user can move forward or backward based on their wish.
+             ` Updated, added onSlide, which will take the index of the slide and make it active and user can move forward or backward based on their wish.`
 
-    - I have already put something in your question section, since we want to be fiori compatible and themeble thing how to use as much as styles/variables from  styles, at the end this all containers and they should share the same characteristics.. 
-           1.  - Will make sure to do the same while creating styles.
+   I have already put something in your question section, since we want to be fiori compatible and themeble thing how to use as much as styles/variables from  styles, at the end this all containers and they should share the same characteristics.. 
+          `Will make sure to do the same while creating styles.`
      
