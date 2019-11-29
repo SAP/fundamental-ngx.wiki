@@ -103,6 +103,7 @@ slides can add slides,location, width, content as per there wish.
   - Platform is better, core has mostly things that exists in the styles
 * Is it allowed to use 3rd party library- "slick-carousel"? for avoiding from scratch development.
    - yes. We already discussed this
+     `Needed confirmation for fundamentals team, so added this question here. In fundamentals group I did not get any confirmation on this from Deno or other memebers yet`
 * Styles can I place in fundamental-styles or do I need to add them in fundamental-ngx/platform styles itself, css has to be developed from scratch to maintain fiori 3 standards for this component.
    - Since Styles does not have anything related to carousel, you need to have styling in the componnet
     - You could also discuss this with designer to take common pieces from Firoi 3, panels, pages, actions, etc. 
