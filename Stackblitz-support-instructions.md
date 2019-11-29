@@ -26,6 +26,7 @@ scssFileCode: nameOfExampleScss //if applicable
 }
 ```
 ### 2. Only HTML document is displayed and it shares a TS file
+```
 {
 Language: 'html'
 fileName: 'name-of-file-example'
@@ -35,8 +36,9 @@ Second-file: 'nameOfTsFileThatSharesCode'
 typescriptFileCode: nameOfExampleTs
 scssFileCode: nameOfExampleScss
 }
-
+```
 ### 3. HTML and typescript are displayed
+```
 {
 Language: 'html'
 fileName: 'name-of-file-example'
@@ -49,10 +51,10 @@ Component: 'nameOfComponentInTsFile'
 fileName: nameOfTsFile-example
 code: nameOfExampleTs
 }
-
+```
 ### 4. 2+ Typescript + Module +HTML (optional)
 When Modules require more than one component or any specific adding not given from the default, create a module file and link it.
-
+```
 {
 Language: ‘html’
 fileName: ‘name-of-file-example’
@@ -87,3 +89,4 @@ code: customModule,
 name: 'Module',
 module: 'app.module.ts',
 }
+```
