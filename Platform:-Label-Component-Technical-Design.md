@@ -76,3 +76,10 @@ N/A
 ### Questions:
 ##### Deepak:-
 1.	Will the side of asterisk changes if `Text-alignment` changes from right to left?
+
+*Frank*
+ * it looks straight forward, the only thign I dont thing we need required as part of the label.
+   * just think of it when you will have noLabel Layout as the field will be part of some other group, you will not be able to add asterix to it. and you will have to do this manually. 
+  - Do we need label to wrap? 
+  - What about overflow the `...` 
+
