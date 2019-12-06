@@ -17,6 +17,28 @@ Labels for required fields are marked with an asterisk in some colour.
 </fdp-label>
 ```
 
+Example:
+```
+<fdp-form-group #fg [multiLayout]="true" [formGroup]="form">
+      <fdp-form-field #ff [id]="'firstName'" hint="Hint for one "
+                      zone="zLeft" [validators]="validators">
+        <fdp-label [id]="id" [label]="label" [required]="true" [formControl]="l1_formControl"></fdp-label>
+        <fdp-input [formControl]="ff.formControl"></fdp-input>
+      </fdp-form-field>
+</fdp-form-group>
+
+@Component({
+    selector: 'app-root',
+    templateUrl: ''
+})
+export class AppComponent {
+     constructor() {
+
+    this.form = new FormGroup({});
+
+    this.l1_formControl = new FormControl('', [Validators.somevalidator]);
+}
+```
 ### Property Bindings
 
 #### `id: string`
