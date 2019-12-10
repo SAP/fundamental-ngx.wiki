@@ -16,7 +16,6 @@ The text input is used to enter single of text. When empty, it can hold a placeh
 [hint]="This is a sample message"
 [growing]="true | false"
 [maxLength]="35"
-[rows]="1"
 [disabled]="true | false"
 >
 </fdp-input>
@@ -118,6 +117,5 @@ how to handle the input validation in the input text, should we proceed with the
 [hint]="This is a sample message"
 [growing]="true | false"
 [maxLength]="35"
-[rows]="1"
 [showExceededText]="true"
 [disabled]="true | false"
