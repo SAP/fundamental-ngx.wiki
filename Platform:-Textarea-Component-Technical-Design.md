@@ -7,15 +7,11 @@ The text area is used to enter multiple lines of text. When empty, it can hold a
 
 ```html
 <fdp-textarea
+[formControl]="<id of associated form-field>"
 [size]="cozy|compact"
-[label]="Label for textarea:"
-[labelIcon]="icon-name"
-[isMandatory]="false"
-[placeholderText]="Start writing something"
-[state]="disabled|warning|valid|invalid|readonly"
-[helpMessage]="This is a sample message"
-[growing]="true"
-[maxLength]="350"
+[readonly]="true|false"
+[disabled]="true|false"
+[autosize]="true"
 [rows]="7"
 [height]="200px|16rem"
 [cols]="25"
@@ -23,35 +19,31 @@ The text area is used to enter multiple lines of text. When empty, it can hold a
 >
 </fdp-textarea>
 ```
-
-### Property Bindings
+## Usage with Forms:
+```html
+<fdp-form-field #ff9 
+[id]="'Detailed description'" 
+[placeholder]="'Start entering detailed description'" 
+hint="This is the inline help that comes as a tooltip" 
+zone="zLeft" 
+required="true" 
+[validators]="textareaValidator">
+   <fdp-textarea [formControl]="ff9.formControl" [size]="'cozy'"></fdp-textarea>
+</fdp-form-field>
+```
+### Property Bindings in `fdp-textarea`
 
 #### `size: string`
-can be `cozy` or `compact` sizee of textarea form factors
+can be `cozy` or `compact` size of textarea form factors
 
-#### `label: string`
-Label is the name of the control. This should not be the same text as placeholder. Part of Label Component.
+#### `readonly: boolean`
+whether this textarea is readonly.
 
-#### `labelIcon: string`
-An icon alongside the label to indicate that inline help is available. Part of Label Component(?).
+#### `disabled: boolean`
+whether this textarea is disabled.
 
-#### `isMandatory: boolean`
-Whether the textarea is required(asterisk) to be filled. Part of Label Component.
-
-#### `placeholderText: string`
-The prompt text that is displayed when the input field is empty. 
-
-#### `state: string`
-Can be one of `disabled|warning|valid|invalid|readonly`. The `helpMessage` will take the appropriate state's color.
-
-#### `helpMessage: string`
-A short message to provide feedback to users.  
-
-#### `growing: boolean`
+#### `autosize: boolean`
 Whether the textarea should grow dynamically based on the content.
-
-#### `maxLength: string`
-The maximum number of characters that can be entered in this textarea.
 
 #### `rows: string`
 Specifies the visible number of lines of text.
@@ -64,6 +56,40 @@ Specifies the visible width of a text area in characters.
 
 #### `showExceededText: boolean`
 Turns on the counter, which shows the remaining or exceeded number of characters.
+
+### Property Bindings in `fdp-form-field`
+#### `id: string`
+The label for this form field.
+
+#### `hint: string`
+The text part of inline help that appears as a tooltip. Handled by `form-field`.
+
+#### `placeholder: string`
+The prompt text that is displayed when the input field is empty. Handled by `form-field`.
+
+#### `validators: ValidatorsFn[]`
+array of validations that will be applied to this textarea.
+eg in the above html snippet, `[validators]="textareaValidator"`, `textareaValidator` will be something like this: 
+```ts
+this.textareaValidator = [
+      Validators.maxLength(5), //allows max length of 5 characters
+      Validators.pattern('[a-zA-Z ]*')   //allows only text as input
+    ];
+```
+
+
+### Removed:
+#### `required: boolean`
+Whether the textarea is required(asterisk) to be filled. Handled by `form-field`.
+
+#### `state: string`
+Can be one of `disabled|warning|valid|invalid|readonly`. The `helpMessage` will take the appropriate state's color.
+
+#### `helpMessage: string`
+A short message to provide feedback to users.  
+
+#### `maxLength: string`
+The maximum number of characters that can be entered in this textarea.
 
 ---
 
