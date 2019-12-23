@@ -59,6 +59,7 @@ Setting true will wrap the content to align text with other Form Element.
 #### `required`
 Label will not implement Asterisk(*). It will part of form-field. but placement of Asterisk need to be decided.
 
+## 
 ### Event Bindings
 N/A
  
@@ -76,6 +77,7 @@ N/A
 ### Additional Notes
 1.	Use of fd-form-label as base of fdp-label
 
+##
 ### Questions:
 ##### Deepak:-
 1.	Will the side of asterisk changes if `Text-alignment` changes from right to left?
