@@ -83,3 +83,10 @@ N/A
   - Do we need label to wrap? 
   - What about overflow the `...` 
 
+
+*Deepak:-*
+1. Yes we should extract out required field to form-field.
+   But in that case, who have the responsibility to mark label with proper * sign?
+   Do label will have a empty ng-content to show * sign?
+2. Do we need label to wrap?--- yes in FRD it is mentioned that label should wrap if it is long string and wrap option is  enabled.
+3. What about overflow the `...` ---- css class will have property to do this in case of long label string and when wrapping is disabled. 
