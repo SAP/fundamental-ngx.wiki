@@ -10,7 +10,6 @@ Labels for required fields are marked with an asterisk in some colour.
 <fdp-label
     [id]="id"
     [label]="label"
-    [required]="true|false"
     [asteriskAlignment]="left|right"
     [wrap]="true|false"
     >
@@ -55,7 +54,11 @@ value will decide the position of asterisk, either left-top or right-top. It wil
 
 #### `Wrap: Boolean`
 Setting true will wrap the content to align text with other Form Element.
- 
+
+### Removed:
+#### `required`
+Label will not implement Asterisk(*). It will part of form-field. but placement of Asterisk need to be decided.
+
 ### Event Bindings
 N/A
  
