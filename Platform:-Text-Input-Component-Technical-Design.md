@@ -7,18 +7,27 @@ The text input is used to enter single of text. When empty, it can hold a placeh
 
 ```html
 <fdp-input
-[type]="cozy|compact"
-[label]="Label for textarea:"
+[size]="cozy|compact"
 [labelIcon]="icon-name"
 [isMandatory]="false | true"
 [placeholderText]="Start writing something"
 [state]="disabled|warning|valid|invalid|readonly"
-[hint]="This is a sample message"
-[growing]="true | false"
 [maxLength]="35"
 [disabled]="true | false"
 >
 </fdp-input>
+```
+## Usage with Forms:
+```html
+<fdp-form-field #ff9 
+[id]="'Detailed description'" 
+[placeholder]="'Start entering detailed description'" 
+hint="This is the inline help that comes as a tooltip" 
+zone="zLeft" 
+required="true" 
+[validators]="inputValidator">
+   <fdp-input [formControl]="ff9.formControl" [size]="'cozy'"></fdp-input>
+</fdp-form-field>
 ```
 
 ### Property Bindings
@@ -26,7 +35,7 @@ The text input is used to enter single of text. When empty, it can hold a placeh
 #### `type: string`
 can be `cozy` or `compact` type of input form factors
 
-#### `label: string`
+#### `size: string`
 Label is the name of the control. This should not be the same text as placeholder. Part of Label Component.
 
 #### `labelIcon: string`
@@ -35,24 +44,31 @@ An icon alongside the label to indicate that inline help is available. Part of L
 #### `isMandatory: boolean`
 Whether the input is required(asterisk) to be filled. Part of Label Component.
 
-#### `placeholderText: string`
-The prompt text that is displayed when the input field is empty. 
-
 #### `state: string`
 Can be one of `disabled|warning|valid|invalid|readonly`. The `helpMessage` will take the appropriate state's colour.
 
+#### `maxlength: number`
+maxlength variable is used to restrict the length of the input values.
+
+### Property Bindings in `fdp-form-field`
+#### `id: string`
+The label for this form field.
+
 #### `hint: string`
-A short message to provide feedback to users what has to be entered.  
+The text part of inline help that appears as a tooltip. Handled by `form-field`.
 
-#### `growing: boolean`
-Whether the input should grow dynamically based on the content.
+#### `placeholder: string`
+The prompt text that is displayed when the input field is empty. Handled by `form-field`.
 
-#### `maxLength: string`
-The maximum number of characters that can be entered in this input.
-
-#### `disabled: boolean`
-this marks input variable as read only.
-
+#### `validators: ValidatorsFn[]`
+array of validations that will be applied to this input.
+eg in the above html snippet, `[validators]="inputValidator"`, `inputValidator` will be something like this: 
+```ts
+this.inputValidator = [
+      Validators.maxLength(5), //allows max length of 5 characters
+      Validators.pattern('[a-zA-Z ]*')   //allows only text as input
+    ];
+```
 
 ---
 
