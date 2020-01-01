@@ -10,6 +10,7 @@ Labels for required fields are marked with an asterisk in some colour.
 <fdp-label
     [id]="id"
     [label]="label"
+    [required]="true|false"
     [asteriskAlignment]="left|right"
     [wrap]="true|false"
     >
@@ -55,9 +56,8 @@ value will decide the position of asterisk, either left-top or right-top. It wil
 #### `Wrap: Boolean`
 Setting true will wrap the content to align text with other Form Element.
 
-### Removed:
 #### `required`
-Label will not implement Asterisk(*). It will part of form-field. but placement of Asterisk need to be decided.
+this field value will be coming from form-field required property. but in case of standalone component, this property passed value will be used to mark Asterisk(*).
 
 ## 
 ### Event Bindings
@@ -90,8 +90,7 @@ N/A
 
 
 *Deepak:-*
-1. Yes we should extract out required field to form-field.
-   But in that case, who have the responsibility to mark label with proper * sign?
-   Do label will have a empty ng-content to show * sign?
-2. Do we need label to wrap?--- yes in FRD it is mentioned that label should wrap if it is long string and wrap option is  enabled.
+1. required field: If we move required field to form-field, we won't be able to use this label component without forms. So, for working without forms. we need to keep required property.
+2. Do we need label to wrap?--- yes in FRD it is mentioned that label should wrap if it is long string and wrap option is enabled.
 3. What about overflow the `...` ---- css class will have property to do this in case of long label string and when wrapping is disabled. 
+4. Q: how width of Label is fixed, if it used with form-field?
