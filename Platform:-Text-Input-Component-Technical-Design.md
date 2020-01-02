@@ -32,11 +32,8 @@ required="true"
 
 ### Property Bindings
 
-#### `type: string`
-can be `cozy` or `compact` type of input form factors
-
 #### `size: string`
-Label is the name of the control. This should not be the same text as placeholder. Part of Label Component.
+can be `cozy` or `compact` type of input form factors
 
 #### `labelIcon: string`
 An icon alongside the label to indicate that inline help is available. Part of Label Component(?).
