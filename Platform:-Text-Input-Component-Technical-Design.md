@@ -132,3 +132,16 @@ how to handle the input validation in the input text, should we proceed with the
 [maxLength]="35"
 [showExceededText]="true"
 [disabled]="true | false"
+
+
+**Frank:**: 
+   - Why do you need maxLength ? the lengh should be always dictacted by container. 
+         -  Or if its not lenght like px then it can be limited by validators but this is something I already said before. 
+   - Inputs will not have any functionality for mandatory to add asterix
+   - no HINT, no labelIcon it will be part of the container, cuz then you will have to handle errors and everything
+   - Why Growing? Have copy this from text area? 
+   - field should have IDs, names just like regular form field. 
+
+
+
+  
