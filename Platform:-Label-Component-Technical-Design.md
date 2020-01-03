@@ -112,3 +112,22 @@ please see required and wrap property uses here.
 Here required and wrap is required by LabelComponent, and it need to be passed from `fdp-form-field` only.
 
 4. As Label-component is inside form-field, user will not be supplying FormControl for LabelComponent. Is my Assumption correct?
+
+*Frank:-*
+ - Now we are touching topic that without having design for form layouts you are not able to do this properly. 
+ - We dont know how labels will appear in the forms, where how how to put asterix, what about forms without label? 
+
+
+Right now we need proper design that talk about how to layout:
+  - Labels and input together, 
+  - where and what position to show hints, where to show errors
+  - Can we have labels next to the field or only on top of, what about fields without labels
+  - Can we layout fields only into 1 columns or more colummns? 
+  - Can have one show other complex fields? like address so it there will be forms inside form? 
+  - What if the fields is other complex fields (entity) do we need to navigate to detail of such entity? 
+  - What about line items on enterprise we deal with line items .. 
+
+
+Right now we are building a house from top instead of from bottom up. 
+
+
