@@ -21,23 +21,19 @@ Example:
 ```
 <fdp-form-group #fg [multiLayout]="true" [formGroup]="form">
       <fdp-form-field #ff [id]="'firstName'" hint="Hint for one "
-                      zone="zLeft" [validators]="validators">
-        <fdp-label [id]="id" [label]="label" [required]="true" [formControl]="l1_formControl"></fdp-label>
+                      zone="zLeft" [validators]="validators" [required]="true" [label-wrap]="true">
         <fdp-input [formControl]="ff.formControl"></fdp-input>
       </fdp-form-field>
 </fdp-form-group>
 
-@Component({
-    selector: 'app-root',
-    templateUrl: ''
-})
-export class AppComponent {
-     constructor() {
+Inside form-field/form-field.component.html 
+    <ng-template #renderer>
+      <div fd-form-item style="display: inline-block;">
+        <fdp-label [id]="id" [label]="label" _**[required]="required" [label-wrap]="true"**_></fdp-label>
+        <ng-content></ng-content>
+      </div>
+    </ng-template>
 
-    this.form = new FormGroup({});
-
-    this.l1_formControl = new FormControl('', [Validators.somevalidator]);
-}
 ```
 ### Property Bindings
 
