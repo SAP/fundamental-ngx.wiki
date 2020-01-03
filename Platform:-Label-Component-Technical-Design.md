@@ -90,7 +90,21 @@ N/A
 
 
 *Deepak:-*
-1. required field: If we move required field to form-field, we won't be able to use this label component without forms. So, for working without forms. we need to keep required property.
-2. Do we need label to wrap?--- yes in FRD it is mentioned that label should wrap if it is long string and wrap option is enabled.
-3. What about overflow the `...` ---- css class will have property to do this in case of long label string and when wrapping is disabled. 
-4. Q: how width of Label is fixed, if it used with form-field?
+1. Do we need label to wrap?--- yes in FRD it is mentioned that label should wrap if it is long string and wrap option is enabled.
+2. What about overflow the `...` ---- when wrapping is disabled, Truncation class will apply. 
+3. required field: Assuming Label will be part of `form-field`(As implemented in Demo). we have to pass properties necessary in Label component with help of `form-field` making a property of `form-field`. Same have to be done for `required` field.
+Ex: <fdp-form-field #ffl1 [id]="'firstName'" hint="Hint for one " zone="zLeft"
+                      [validators]="validators" rank="10" **_[required]="required" [label-wrap]="true"_**>
+        <fdp-input [formControl]="ffl1.formControl"></fdp-input>
+      </fdp-form-field>
+
+    inside form-field/form-field.component.html 
+    <ng-template #renderer>
+      <div fd-form-item style="display: inline-block;">
+        <fdp-label [id]="id" [label]="label" _**[required]="required" [label-wrap]="true"**_></fdp-label>
+        <ng-content></ng-content>
+      </div>
+    </ng-template>
+Here required and label-wrap is required by LabelComponent, and it need to be passed from `fdp-form-field` only.
+
+4. As Label-component is inside form-field, user will not be supplying FormControl for LabelComponent. Is my Assumption correct?
