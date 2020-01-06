@@ -21,7 +21,7 @@ Example:
 ```
 <fdp-form-group #fg [multiLayout]="true" [formGroup]="form">
       <fdp-form-field #ff [id]="'firstName'" hint="Hint for one "
-                      zone="zLeft" [validators]="validators" [required]="true" [label-wrap]="true">
+                      zone="zLeft" [validators]="validators" [required]="true" [wrap]="true">
         <fdp-input [formControl]="ff.formControl"></fdp-input>
       </fdp-form-field>
 </fdp-form-group>
@@ -29,7 +29,7 @@ Example:
 Inside form-field/form-field.component.html 
     <ng-template #renderer>
       <div fd-form-item style="display: inline-block;">
-        <fdp-label [id]="id" [label]="label" _**[required]="required" [label-wrap]="true"**_></fdp-label>
+        <fdp-label [id]="id" [label]="label" [required]="required" [wrap]="true"></fdp-label>
         <ng-content></ng-content>
       </div>
     </ng-template>
