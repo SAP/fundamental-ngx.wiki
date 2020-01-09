@@ -17,10 +17,10 @@
 ### Only HTML document is displayed and it has its own ts file
 ```
 {
-Language: 'html'
+language: 'html'
 fileName: 'name-of-file-example'
 code: nameOfExampleHtml 
-Component: 'nameOfComponentInTsFile'
+component: 'nameOfComponentInTsFile'
 typescriptFileCode: nameOfExampleTs 
 scssFileCode: nameOfExampleScss //if applicable
 }
@@ -28,11 +28,11 @@ scssFileCode: nameOfExampleScss //if applicable
 ### 2. Only HTML document is displayed and it shares a TS file
 ```
 {
-Language: 'html'
+language: 'html'
 fileName: 'name-of-file-example'
 code: nameOfExampleHtml
-Component: 'nameOfComponentInTsFile'
-Second-file: 'nameOfTsFileThatSharesCode'
+component: 'nameOfComponentInTsFile'
+second-file: 'nameOfTsFileThatSharesCode'
 typescriptFileCode: nameOfExampleTs
 scssFileCode: nameOfExampleScss
 }
@@ -40,14 +40,14 @@ scssFileCode: nameOfExampleScss
 ### 3. HTML and typescript are displayed
 ```
 {
-Language: 'html'
+language: 'html'
 fileName: 'name-of-file-example'
 code: nameOfExampleHtml
 scssFileCode: nameOfExampleScss
 },
 {
-Language: 'typescript'
-Component: 'nameOfComponentInTsFile'
+language: 'typescript'
+component: 'nameOfComponentInTsFile'
 fileName: nameOfTsFile-example
 code: nameOfExampleTs
 }
@@ -56,7 +56,7 @@ code: nameOfExampleTs
 When Modules require more than one component or any specific adding not given from the default, create a module file and link it.
 ```
 {
-Language: ‘html’
+language: ‘html’
 fileName: ‘name-of-file-example’
 code: nameOfExampleHtml
 scssFileCode: nameOfExampleScss //if applicable
