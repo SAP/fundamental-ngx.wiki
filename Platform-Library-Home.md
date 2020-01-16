@@ -1,6 +1,7 @@
 ### This is a repository for design documents for components under platform library.
 
 ### Technical Design Documents
+* [Action Bar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Bar-Component-Technical-Design)
 * [Alert](https://github.com/SAP/fundamental-ngx/wiki/Platform:-AlertComponent-Technical-Design)
 * [Badge*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Badge-Component-Technical-Design)
 * [Button](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Button-Component-V1.0-Technical-Design)
