@@ -1,5 +1,12 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
+### [0.13.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#breaking-changes)
+* Introduced [Checkbox](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#checkbox) and [Radio](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#radio) as a standalone components
+* [Dropdown](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#dropdown) is now marked as deprecated
+* [InputGroup](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#inputgroup) 
+has now removed `InputGroupSearchComponent`
+* Completely refactor of [SideNavigation](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#sidenavigation)
+
 ### [0.12.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.12.0-Breaking-changes)
 * Introduced new properties to `combobox`
 * To add native elements stylings it's needed to add `fd-form-control` directive
