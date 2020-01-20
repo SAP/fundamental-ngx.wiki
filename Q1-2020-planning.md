@@ -8,7 +8,8 @@
   * Breadcrumb
   * Link
   * Tabs
-* Storybook adoption
+  * Shellbar
+* Storybook adoption *Gracjan*
 
 ## Sprint 30
 TBD
