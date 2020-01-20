@@ -12,7 +12,7 @@ Link will have a distinct visual cue to represent navigational action.
     [importance]="standard|emphasized"
     [wrap]="true|false"
     [disabled]="true|false"
-    [popover-text]="string" 
+    [popoverText]="string" 
     (onClick)="onNavigaion($event)"
     >
     <ng-content></ng-content>
@@ -33,7 +33,7 @@ Setting true will wrap the content to align text with other Form Element.
 #### `disabled: Boolean`
 link can be in enabled or disabled status.
 
-#### `popover-text: string`
+#### `popoverText: string`
 A popup text will be displayed on long mouse-hover.
 
 ## 
