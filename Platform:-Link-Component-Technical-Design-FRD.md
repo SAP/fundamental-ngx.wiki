@@ -8,20 +8,21 @@ Link will have a distinct visual cue to represent navigational action.
 
 ```
 <fdp-link
-    [text]="string"
+    [href]="string"
     [importance]="standard|emphasized"
     [wrap]="true|false"
     [disabled]="true|false"
     [popover-text]="string" 
     (onClick)="onNavigaion($event)"
     >
+    <ng-content></ng-content>
 </fdp-link>
 ```
 
 ### Property Bindings
 
-#### `text: string`
-Link text to identify as Navigational text.
+#### `href: string`
+navigational url relative or external.
 
 #### `importance: standard|emphasized`
 this value of importance will make the link text normal or bold text.
