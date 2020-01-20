@@ -1,6 +1,6 @@
 ## Stable Components
 
-## Sprint 30
+## Sprint 29
 * Adopting `fundamental-styles` version `0.5`
   * Token and Tokenizer
   * Toggle
@@ -10,5 +10,5 @@
   * Tabs
 * Storybook adoption
 
-## Sprint 31
+## Sprint 30
 TBD
