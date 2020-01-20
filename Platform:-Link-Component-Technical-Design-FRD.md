@@ -56,3 +56,5 @@ N/A
 
 ##
 ### Questions:
+Deepak:
+1. For displaying Pop-over text do we need Pop-over component implementation planned in Q1/Q2?
