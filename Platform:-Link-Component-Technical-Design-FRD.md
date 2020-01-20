@@ -13,7 +13,7 @@ Link will have a distinct visual cue to represent navigational action.
     [wrap]="true|false"
     [disabled]="true|false"
     [popoverText]="string" 
-    (onClick)="onNavigaion($event)"
+    (onClick)="onLinkClick($event)"
     >
     <ng-content></ng-content>
 </fdp-link>
