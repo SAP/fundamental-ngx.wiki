@@ -2,7 +2,7 @@
 
 ## Sprint 30
 * Adopting `fundamental-styles` version `0.5`
-* * Token and Tokenizer
+  * Token and Tokenizer
 * * Toggle
 * * Popover
 * * Breadcrumb
