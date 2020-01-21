@@ -89,5 +89,7 @@ This Menu design is modular and more easily extensible - we can use the same bas
 
 The cascading menu feature as defined by MegaMenu can be applied to any trigger element - thus we don't need to create a separate MegaMenu component.
 
+Consider incorporating ["lazy rendering"](https://material.angular.io/components/menu/overview#lazy-rendering) of menus.
+
 ## References
 * [Material Design: Menu](https://material.angular.io/components/menu/overview)
