@@ -4,6 +4,7 @@
 * [Action Bar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Bar-Component-Technical-Design)
 * [Alert](https://github.com/SAP/fundamental-ngx/wiki/Platform:-AlertComponent-Technical-Design)
 * [Badge*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Badge-Component-Technical-Design)
+* [Busy Indicator*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Busy-Indicator-Component-Technical-Design)
 * [Button](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Button-Component-V1.0-Technical-Design)
 * [Carousel](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Carousel-Technical-Design)
 * [Combobox](https://github.com/SAP/fundamental-ngx/wiki/Platform:-ComboBox)
