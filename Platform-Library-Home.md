@@ -17,6 +17,7 @@
 * [Modal](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Modal-Technical-Design)
 * [Popover](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Popover-Technical-Design)
 * [Search Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchInput-Technical-Design)
+* [Shellbar *](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Shellbar-Component-Technical-Design)
 * [Status Label*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Status-Label-Component-Technical-Design)
 * [Tabs](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tabs-Component-Technical-Design)
 * [Text Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Text-Input-Component-Technical-Design)
