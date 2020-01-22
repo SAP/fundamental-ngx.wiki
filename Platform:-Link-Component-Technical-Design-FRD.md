@@ -80,3 +80,8 @@ From Sushma:
         In realtime, we use these to properties more for business interactions.
 1).  Can we have [target]="self|top|blank|parent|custome etc.
 2).   We need to have [id] as well.
+
+
+Frank:
+ - Why do we need now popoever? What it is for? 
+  - You should have also a click event, please look at the link from MetaUI, 
