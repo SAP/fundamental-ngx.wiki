@@ -41,6 +41,7 @@ A popup text will be displayed on long mouse-hover.
 
 ##
 Template:
+```
 <a
     class="fd-link"
     [attr.href]="href"
@@ -50,7 +51,7 @@ Template:
 >
     <ng-content></ng-content>
 </a>
-
+```
 ## 
 ### Event Bindings
 N/A
