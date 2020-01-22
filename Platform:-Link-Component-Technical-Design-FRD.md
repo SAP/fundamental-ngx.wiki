@@ -73,3 +73,10 @@ N/A
 ### Questions:
 Deepak:
 1. For displaying Pop-over text do we need Pop-over component implementation planned in Q1/Q2?
+
+From Sushma:
+***
+
+        In realtime, we use these to properties more for business interactions.
+1).  Can we have [target]="self|top|blank|parent|custome etc.
+2).   We need to have [id] as well.
