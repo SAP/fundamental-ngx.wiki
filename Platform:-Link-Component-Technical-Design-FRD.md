@@ -9,11 +9,11 @@ Link will have a distinct visual cue to represent navigational action.
 ```
 <fdp-link
     [href]="string"
-    [importance]="standard|emphasized"
+    [isEmphasized]="true|false"
+    [isInverted]="true|false"
     [wrap]="true|false"
     [disabled]="true|false"
     [popoverText]="string" 
-    (onClick)="onLinkClick($event)"
     >
     <ng-content></ng-content>
 </fdp-link>
@@ -24,8 +24,11 @@ Link will have a distinct visual cue to represent navigational action.
 #### `href: string`
 navigational url relative or external.
 
-#### `importance: standard|emphasized`
-this value of importance will make the link text normal or bold text.
+#### `isEmphasized: true|false`
+this value of isEmphasized will make the link text normal if false or bold text if true.
+
+### `isInverted:true|false`
+if value is true, link colour will be inverted else not.
 
 #### `Wrap: Boolean`
 Setting true will wrap the content to align text with other Form Element.
@@ -36,10 +39,21 @@ link can be in enabled or disabled status.
 #### `popoverText: string`
 A popup text will be displayed on long mouse-hover.
 
+##
+Template:
+<a
+    class="fd-link"
+    [attr.href]="href"
+    [attr.aria-disabled]="disabled"
+    [ngClass]="{ 'fd-link--emphasized': isEmphasized, 'fd-link--inverted': isInverted }"
+    (click)="onLinkClick($event)"
+>
+    <ng-content></ng-content>
+</a>
+
 ## 
 ### Event Bindings
-#### `onClick: EventEmitter<Link>`
-On link click it will check if Navigation is successful or Not. In case of failure, it can notify to application
+N/A
  
 ### Two-Way Bindings
 N/A
