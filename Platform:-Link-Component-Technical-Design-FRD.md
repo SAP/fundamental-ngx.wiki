@@ -84,4 +84,5 @@ From Sushma:
 
 Frank:
  - Why do we need now popoever? What it is for? 
+  - from what I read above is this something like a hint? cant we use native property called title? 
   - You should have also a click event, please look at the link from MetaUI, 
