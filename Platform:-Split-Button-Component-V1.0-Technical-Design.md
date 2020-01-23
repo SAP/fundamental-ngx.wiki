@@ -116,7 +116,7 @@ N/A
 ### Additional Notes
 
 ---
-# Components used in it
+### Components used in it
 * fdp-popover-> to display the popover on click of menu icon
 * fdp-menu-> can be used by the customer to insert a list of menu items.
 
