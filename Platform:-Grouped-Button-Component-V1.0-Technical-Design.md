@@ -6,11 +6,13 @@ Also called Segmented buttons:
 
 This is a composite component consisting of two or more normal buttons logically grouped. For each individual button, the functionality and design are as defined for normal button component.
 
+In this only one of the options can be active, the others remain or become inactive. Pressing an option activates it. By default, the control for segmented buttons calculates the button width and applies it to all buttons within the group. You can change this by setting the width for individual buttons.
+
 
 ## Design
 ***signature***
 ```html
- <fdp-buttons-group [multi]="true|false" >
+ <fdp-buttons-group>
     <button fd-button-grouped [id]="'1'" [size]="'xs'" [glyph]="'survey'" [state]="'selected'"></button>
     <button fd-button-grouped [id]="'2'" [size]="'xs'" [glyph]="'pie-chart'"></button>
     <button fd-button-grouped [id]="'3'" [size]="'xs'" [glyph]="'pool'"></button>
