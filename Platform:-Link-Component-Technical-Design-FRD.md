@@ -11,9 +11,11 @@ Link will have a distinct visual cue to represent navigational action.
     [href]="string"
     [isEmphasized]="true|false"
     [isInverted]="true|false"
+    [target]="_blank | _self | _parent | _top | framename"
     [wrap]="true|false"
     [disabled]="true|false"
-    [popoverText]="string" 
+    [popoverText]="string"
+    (click)="gotoUserDefinedFuncion($event)" 
     >
     <ng-content></ng-content>
 </fdp-link>
@@ -30,6 +32,9 @@ this value of isEmphasized will make the link text normal if false or bold text 
 ### `isInverted:true|false`
 if value is true, link colour will be inverted else not.
 
+### `target: _blank | _self | _parent | _top | framename`
+specify target where navigation window will open.
+
 #### `Wrap: Boolean`
 Setting true will wrap the content to align text with other Form Element.
 
@@ -39,15 +44,17 @@ link can be in enabled or disabled status.
 #### `popoverText: string`
 A popup text will be displayed on long mouse-hover.
 
+
 ##
 Template:
 ```
 <a
     class="fd-link"
     [attr.href]="href"
+    [attr.target]="target"
     [attr.aria-disabled]="disabled"
     [ngClass]="{ 'fd-link--emphasized': isEmphasized, 'fd-link--inverted': isInverted }"
-    (click)="onLinkClick($event)"
+    (click)="clicked($event)"
 >
     <ng-content></ng-content>
 </a>
@@ -89,3 +96,18 @@ Frank:
 
 Kevin:
   - Is the "wrap" property part of the Fiori 3 specification? I did not see this feature mentioned. 
+
+Deepak:
+  @sushma:
+   - yes, link should have [target]. but it was not mentioned in FRD. will ask Manju to include it and then i will 
+     implement it.
+   - [id], link should not have id. if given and page have multiple links in a page, then a page will have 
+     multiple link element with same id.
+
+  @Frank:
+    - In FRD popover/tooltip is for Accessibility on hover(with time delay)
+    - As popover/tooltip not completed yet, will use Native element like title.
+    - i have put onclick event inside template, which will Emit the click event, user can also call user-defined 
+      functions, if they want to inside fdp-link tag.
+  @Kevin:
+     - In FRD, wrapping functionality for link is required if width increases more than user provides.
