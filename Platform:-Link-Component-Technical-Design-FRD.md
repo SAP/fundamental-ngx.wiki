@@ -10,8 +10,8 @@ Link will have a distinct visual cue to represent navigational action.
 <fdp-link
     [id]="string"
     [href]="string"
-    [isEmphasized]="true|false"
-    [isInverted]="true|false"
+    [type]="standard|emphasized"
+    [inverted]="true|false"
     [target]="_blank | _self | _parent | _top | framename"
     [wrap]="true|false"
     [disabled]="true|false"
@@ -30,10 +30,10 @@ optional field to get id from user.
 #### `href: string`
 navigational url relative or external.
 
-#### `isEmphasized: true|false` 
-this value of isEmphasized will make the link text normal if false or bold text if true.
+#### `type: standard|emphasized` 
+this value of type as emphasized will make the link bold text, if type is standard then link will be regular.
 
-#### `isInverted:true|false` 
+#### `inverted:true|false` 
 if value is true, link colour will be inverted else not.
 
 #### `target: _blank | _self | _parent | _top | framename` 
@@ -51,6 +51,8 @@ A popup text will be displayed on long mouse-hover.
 
 ##
 Template:
+
+Setting value of isEmphasized to true in ngOninit() if value of type=emphasized.
 ```
 <a
     class="fd-link"
@@ -58,7 +60,7 @@ Template:
     [attr.href]="href"
     [attr.target]="target"
     [attr.aria-disabled]="disabled"
-    [ngClass]="{ 'fd-link--emphasized': isEmphasized, 'fd-link--inverted': isInverted }"
+    [ngClass]="{ 'fd-link--emphasized': isEmphasized, 'fd-link--inverted': inverted }"
     (click)="clicked($event)"
 >
     <ng-content></ng-content>
