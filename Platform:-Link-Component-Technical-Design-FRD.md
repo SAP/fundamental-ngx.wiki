@@ -29,10 +29,10 @@ navigational url relative or external.
 #### `isEmphasized: true|false`
 this value of isEmphasized will make the link text normal if false or bold text if true.
 
-### `isInverted:true|false`
+#### `isInverted:true|false`
 if value is true, link colour will be inverted else not.
 
-### `target: _blank | _self | _parent | _top | framename`
+#### `target: _blank | _self | _parent | _top | framename`
 specify target where navigation window will open.
 
 #### `Wrap: Boolean`
@@ -96,7 +96,7 @@ Frank:
 
 Kevin:
   - Is the "wrap" property part of the Fiori 3 specification? I did not see this feature mentioned. 
-
+----------------------------------------------------------------------------------------------------
 Deepak:
   @sushma:
    - yes, link should have [target]. but it was not mentioned in FRD. will ask Manju to include it and then i will 
