@@ -8,6 +8,7 @@ Link will have a distinct visual cue to represent navigational action.
 
 ```
 <fdp-link
+    [id]="string"
     [href]="string"
     [isEmphasized]="true|false"
     [isInverted]="true|false"
@@ -23,22 +24,25 @@ Link will have a distinct visual cue to represent navigational action.
 
 ### Property Bindings
 
+#### `id: string` 
+optional field to get id from user.
+
 #### `href: string`
 navigational url relative or external.
 
-#### `isEmphasized: true|false`
+#### `isEmphasized: true|false` 
 this value of isEmphasized will make the link text normal if false or bold text if true.
 
-#### `isInverted:true|false`
+#### `isInverted:true|false` 
 if value is true, link colour will be inverted else not.
 
-#### `target: _blank | _self | _parent | _top | framename`
+#### `target: _blank | _self | _parent | _top | framename` 
 specify target where navigation window will open.
 
 #### `Wrap: Boolean`
 Setting true will wrap the content to align text with other Form Element.
 
-#### `disabled: Boolean`
+#### `disabled: Boolean` 
 link can be in enabled or disabled status.
 
 #### `popoverText: string`
@@ -50,6 +54,7 @@ Template:
 ```
 <a
     class="fd-link"
+    [attr.id]="id"
     [attr.href]="href"
     [attr.target]="target"
     [attr.aria-disabled]="disabled"
@@ -100,15 +105,18 @@ Kevin:
 Deepak:
   
   @sushma:
+
    - yes, link should have [target]. but it was not mentioned in FRD. will ask Manju to include it and then i will 
      implement it.
-   - [id], link should not have id. if given and page have multiple links in a page, then a page will have 
-     multiple link element with same id.
+   - [id], i will include it as optional field.
 
   @Frank:
+
     - In FRD popover/tooltip is for Accessibility on hover(with time delay)
     - As popover/tooltip not completed yet, will use Native element like title.
     - i have put onclick event inside template, which will Emit the click event, user can also call user-defined 
-      functions, if they want to inside fdp-link tag.
+      functions on click event, if they want to inside fdp-link tag.
+
   @Kevin:
-     - In FRD, wrapping functionality for link is required if width increases more than user provides.
+
+     - In FRD, wrapping functionality for link is required if width increases more than user provided value.
