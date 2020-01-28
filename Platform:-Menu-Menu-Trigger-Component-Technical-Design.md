@@ -93,3 +93,24 @@ Consider incorporating ["lazy rendering"](https://material.angular.io/components
 
 ## References
 * [Material Design: Menu](https://material.angular.io/components/menu/overview)
+
+## Questions 
+
+From Kavya: 
+We need to consider using the following existing features in Menu based on the new Fiori3 guidelines: 
+* Group headers need to be removed and separator lines should be used instead to show grouping
+* Add-on icon that allows to be selected/de-selected needs to be removed
+* The proposed design needs to also handle icons, both primary and secondary. The secondary icon should be shown only when the item triggers a submenu, therefore it should be handled in the library itself, right? Should options to change the secondary icon be given to end-user?
+* Scrolling and scrollLimit should be defined as in the existing platform Menu design.  With the new design, we can possibly also separate out scrolling functionality for submenus independent of menu. 
+```html
+<fdp-menu-button [triggerFor]="rootList" [isSplit]="true" [isScrolling]="true" [scrollLimit]="3">Menu</fdp-button>
+<fdp-menu #rootList>
+    <fdp-menu-item [triggerFor]="sublistA" [primaryIcon]="sap-icon--grid">Item A</fdp-menu-item>
+    <fdp-menu-item [triggerFor]="sublistB">Item B</fdp-menu-item>
+    <fdp-menu-item (click)="invokeC()">Item C</fdp-menu-item>
+    <fdp-menu-item (click)="invokeD()">Item D</fdp-menu-item>
+</fdp-menu>
+```
+* Currently when we use a menu with a trigger, it is usually as part of a popover, where `fdp-menu-button` is part of `fd-popover-control`  and `fdp-menu`  is part of `fd-popover-body`. Does this new design also take into account that menu and its trigger will be ultimately part of the `fd-popover component`?
+
+***
