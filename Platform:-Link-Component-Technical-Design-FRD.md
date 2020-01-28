@@ -68,8 +68,8 @@ Setting value of isEmphasized to true in ngOninit() if value of type=emphasized.
 ```
 ## 
 ### Event Bindings
-click = new EventEmitter();
-The "click" event binding emits an event whenever user clicks on link.
+#### click = new EventEmitter();
+* The "click" event binding emits an event whenever user clicks on link.
  
 ### Two-Way Bindings
 N/A
