@@ -16,6 +16,7 @@ Link will have a distinct visual cue to represent navigational action.
     [wrap]="true|false"
     [disabled]="true|false"
     [popoverText]="string"
+    [width]="'widthValue'"
     (click)="gotoUserDefinedFuncion($event)" 
     >
     <ng-content></ng-content>
@@ -48,6 +49,8 @@ link can be in enabled or disabled status.
 #### `popoverText: string`
 A popup text will be displayed on long mouse-hover.
 
+#### `width: string`
+Width given for link text, ex:[width]="'250px'", It will be useful for truncation and wrapping of link text.
 
 ##
 Template:
@@ -60,12 +63,17 @@ Setting value of isEmphasized to true in ngOninit() if value of type=emphasized.
     [attr.href]="href"
     [attr.target]="target"
     [attr.aria-disabled]="disabled"
-    [ngClass]="{ 'fd-link--emphasized': isEmphasized, 'fd-link--inverted': inverted }"
-    (click)="clicked($event)"
+    [ngClass]="{'fd-link--emphasized':isEmphasized,'fd-link--inverted':inverted,'fdp-link-truncate__txt': !wrap}"
+    (click)="clicked($event)",
+    [ngStyle]="{ width: width }"
+    (focus)="onFocusEvent()"
+    (focusout)="onFocusOutEvent()"
 >
     <ng-content></ng-content>
 </a>
 ```
+#### focus and focusout, used for displaying tooltip.
+
 ## 
 ### Event Bindings
 #### click = new EventEmitter();
