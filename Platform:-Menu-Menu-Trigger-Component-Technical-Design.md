@@ -1,16 +1,16 @@
 # Menu/Menu Trigger
 ## Summary
 
-A Menu is a set of action items or Menu Items, which appear/disappear on click of a trigger element. Menu Items are clickable items which invoke some action within an application. Examples of trigger elements of a Menu include a Menu Button or a Menu Item.
+A Menu is a set of action items or Menu Items, which appear/disappear on click of a trigger element. Menu Items are clickable items which invoke some action within an application. A "trigger" element can be any element which has the `menuTriggerFor` directive.
 
 ## Example
 
 ```html
-<fdp-menu-button [triggerFor]="rootList" [isSplit]="true">Menu</fdp-button>
+<fdp-button [menuTriggerFor]="rootList" [isSplit]="true">Menu</fdp-button>
 
 <fdp-menu #rootList>
-    <fdp-menu-item [triggerFor]="sublistA">Item A</fdp-menu-item>
-    <fdp-menu-item [triggerFor]="sublistB">Item B</fdp-menu-item>
+    <fdp-menu-item [menuTriggerFor]="sublistA">Item A</fdp-menu-item>
+    <fdp-menu-item [menuTriggerFor]="sublistB">Item B</fdp-menu-item>
     <fdp-menu-item (click)="invokeC()">Item C</fdp-menu-item>
     <fdp-menu-item (click)="invokeD()">Item D</fdp-menu-item>
 </fdp-menu>
@@ -22,7 +22,7 @@ A Menu is a set of action items or Menu Items, which appear/disappear on click o
 </fdp-menu>
 
 <fdp-menu #subListB>
-    <fdp-menu-item [triggerFor]="subListB1">Item B1</fdp-menu-item>
+    <fdp-menu-item [menuTriggerFor]="subListB1">Item B1</fdp-menu-item>
     <fdp-menu-item (click)="invokeB2()">Item B2</fdp-menu-item>
     <fdp-menu-item (click)="invokeB3()">Item B3</fdp-menu-item>
 </fdp-menu>
@@ -34,7 +34,7 @@ A Menu is a set of action items or Menu Items, which appear/disappear on click o
 </fdp-menu>
 
 <!-- Shellbar menu button -->
-<fdp-shellbar-menu-button [triggerFor]="shellbarMenu"></fd-shellbar-menu-button>
+<fdp-shellbar-menu-button [menuTriggerFor]="shellbarMenu"></fd-shellbar-menu-button>
 
 <fdp-menu #shellbarMenu>
     <fd-menu-item>First</fd-menu-item>
@@ -48,9 +48,9 @@ A Menu is a set of action items or Menu Items, which appear/disappear on click o
     <fdp-menu-item>New</fdp-menu-item>
 </fdp-menu>
 
-<fdp-menu-button [triggerFor]="commonMenu">First Button</fdp-menu-button>
-<fdp-menu-button [triggerFor]="commonMenu">Second Button</fdp-menu-button>
-<fdp-menu-button [triggerFor]="commonMenu">Third Button</fdp-menu-button>
+<fdp-menu-button [menuTriggerFor]="commonMenu">First Button</fdp-menu-button>
+<fdp-menu-button [menuTriggerFor]="commonMenu">Second Button</fdp-menu-button>
+<fdp-menu-button [menuTriggerFor]="commonMenu">Third Button</fdp-menu-button>
 
 <!-- Menu component for constructing a menu from a list of menu item data -->
 <fdp-dynamic-menu-button [list]="menuList"></fdp-dynamic-menu-button>
@@ -62,16 +62,16 @@ A Menu is a set of action items or Menu Items, which appear/disappear on click o
 
 The menu architecture should be patterned after the Angular Material Menu. The Menu should include the following features:
 
-* Menus have a designated trigger element (i.e. MenuButton, MenuItem) identified by "triggerFor" attribute.
+* Menus have a designated trigger element (i.e. MenuButton, MenuItem) identified by "menuTriggerFor" directive.
 * Menu should allow for keyboard navigation through all menu items and subitems.
 * Menu should be constructed declaratively.
 * Menus can have multiple trigger elements
 
-### Base Class
+### MenuTrigger Directive
 
-We should create a MenuTriggerBase class which will serve as the common class from which all "trigger" elements are extended. It will encapsulate all the functionality needed to establish menu association, show/hide the associated menu, and handle keyboard inputs.
+We should create a MenuTrigger (`menuTriggerFor`) directive class which will serve as the class for which the menu trigger behavior will be applied. It will encapsulate all the functionality needed to establish menu association, show/hide the associated menu, and handle keyboard inputs.
 
-This base component should be able to be extended several of the requested components like:
+The combination of the MenuTrigger directive and Button component should be able to be extended several of the requested components like:
 
 * Menu Button
 * Split Menu Button
@@ -79,7 +79,21 @@ This base component should be able to be extended several of the requested compo
 * Overflow Menu Button (?)
 * Toolbar Menu Button
 * Shellbar Menu Button
-* Menu Item
+
+## MenuItem Component
+
+### Property Bindings
+
+#### `iconClass: String`
+
+The class name for the icon to be included in the menu item.
+
+### Events
+
+#### `click`
+
+When a menu item is clicked, it will emit a click event.
+
 
 ## Notes
 
