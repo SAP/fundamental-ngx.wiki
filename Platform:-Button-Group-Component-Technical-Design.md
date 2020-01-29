@@ -23,7 +23,9 @@ Aria-label for button group.
 ## Template
 
 ```html
-<div class="fd-button-group" role="group" [attr.aria-label]="{{label}}"><ng-content></ng-content></div>
+<div class="fd-button-group" role="group" [attr.aria-label]="{{label}}">
+    <ng-content></ng-content>
+</div>
 ```
 
 ## Notes
