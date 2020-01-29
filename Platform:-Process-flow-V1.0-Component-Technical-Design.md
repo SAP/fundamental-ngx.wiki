@@ -238,39 +238,116 @@ The default value is two
 
 ### Property Bindings
 
-#### `[id]="laneHeaderID`:String
+#### `[children]="[]`:any[]
 
-    Id of the process flow lane header id
+    Node children array.
 
-#### `[iconSrc]="path of the icon"`:string
-
-    The path of the icon to be displayed in the middle of the control.
-
-#### `[position]="0"`:int
+#### `[focused]="true|false"`:boolean
    
-    It specifies the position of the lane in the process flow. 
-    The numbering of the position has to be sequential and needs to start from 0.
+   Whether the node should be displayed in-focus state.
+   the default value is false
 
-#### `[state]="[]"`: ProcessFlowLaneState[]
+#### `[highlighted]="true|false"`:boolean
+   
+   Whether the node should be displayed highlighted state.
+   the default value is false
 
-     The user can explicitly set an array with the two properties state and value of the state.
-      For example:
-             [state:ProcessFlowNodeState.Neutral, value: 20].
+#### `[isTitleClickable]="true|false"`:boolean
+   
+   Whether the node Title is Clickable.
+   the default value is false
 
-      Possible states are states are positive, negative, neutral, and planned.
+#### `[laneId]="linkedlaneId"`: string
+   Specifies the assignment of the node to the respective lane.
 
-#### `[text]="text information "`:string
+#### `[laneId]="linkedlaneId"`: string
+   Specifies the assignment of the node to the respective lane.
 
-       Text information for the user which will be displayed in the process flow.
+#### `[nodeId]="nodeid "`:string
+    id for the node
+
+#### `[selected]=="true|false"`:boolean
+   
+    Whether the node should be displayed in the selected state.
+    the default value is false
+
+
+#### `[nodeState]=" "Critical| Negative| Neutral| Planned| PlannedNegative| Positive","`: ProcessFlowNodeState
+        State of the current node.
+
+#### `[stateText]="text on the node"`: string
+        
+        Description of the state, 
+
+        for example: "Status OK"
+
+#### `[tag]="obj"`: object
+      
+      The user-defined object which is returned back to the user by on node click.
+
+#### `[texts]="[text1,text2]"`: string[]
+      
+       The property contains the additional texts on the node. 
+       One array must not contain more than two strings.
+       Additional strings in the array should be ignored.
+
+#### `[title]="node title"`: string
+    
+       current Node title.
+
+#### `[titleAbbreviation]="node title Abbreviation"`: string
+ 
+      It is used in zoom level 'Three'.
+
+#### `[nodeType]="Single|aggregated"`: ProcessFlowNodeType
+   
+      Type of the node.
 ---
 
 ### Event Bindings
 
-#### `(headerPress)="onheaderPress()"`
-      This event is triggered when the header column is clicked.
-      It is available only in header mode. i.e. when no nodes are defined.
+#### `(nodePress)="onNodePress()"`
+   
+      This event is triggered when the user clicks on the node. 
+      However, this event should not be fired if the title Press event has been fired.
+
+#### `(titlePress)="onTitlePress()"`
+   
+      This event handler is executed when the user clicks the node title. It should be triggered only when the title is clickable (isTitleClickable equals true).
+---
+
+
+##ProcessFlow.config.ts
+
+### Paramter values
+
+#### `processFlowConnectionState ="[Dimmed| Highlighted| Regular| Regular]"
+#### `processFlowConnectionType ="[Normal | Normal ]"
+#### `processFlowDisplayState ="[ "Dimmed
+                                | DimmedFocused
+                                | Highlighted
+                                | HighlightedFocused
+                                | Regular
+                                | RegularFocused
+                                | Selected
+                                | SelectedFocused
+                                | SelectedHighlighted 
+                                | SelectedHighlightedFocused", ]"
+#### `processFlowLaneState ="[ state | value]"
+#### `processFlowNodeState ="[ Critical
+                               | Negative
+                               | Neutral
+                               | Planned
+                               | PlannedNegative
+                               | Positive"]"
+#### `processFlowNodeType ="[ Aggregated | Single]"
+#### `processFlowZoomLevel ="[ One | two | three| four]"
+
 
 ---
+
+
+
 ### Content Projection
 
 N/A
@@ -283,10 +360,6 @@ N/A
 
 ### Additional Notes
 
----
-### Components used in it
-* fdp-popover-> to display the popover on click of menu icon
-* fdp-menu-> can be used by the customer to insert a list of menu items.
 
 --
 
