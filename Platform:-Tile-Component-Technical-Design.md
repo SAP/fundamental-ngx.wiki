@@ -13,8 +13,12 @@ This design assumes that Fundamental-Styles will eventually adopt the Fiori 3 de
     <fdp-tile-footer>Tile #1 footer content.</fdp-tile-footer>
   </fdp-tile>
   <fdp-tile [minWidth]="2" [maxWidth]="4" [title]="Tile #2" [subtitle]="The second tile">
-    <p>Tile #2 content.</p>
-    <fdp-tile-footer>Tile #2 footer content.</fdp-tile-footer>
+    <fdp-tile-column>Tile #2 left content.</fdp-tile-column>
+    <fdp-tile-column>Tile #2 right content.</fdp-tile-column>
+    <fdp-tile-footer>
+       <fdp-tile-column>Tile #2 left footer content.<fdp-tile-column>
+       <fdp-tile-column>Tile #2 right footer content.<fdp-tile-column>
+    </fdp-tile-footer>
   </fdp-tile>
 </fdp-tile-grid>
 ```
@@ -57,12 +61,17 @@ Sets the maximum width of tile to specified number of grid units. Minimum value 
 
 ## Projected Content
 
-## Body
+### Body
 
 Any content within the `fdp-tile` element will be projected into the body of the tile, with the exception of elements in a `fdp-tile-footer` element.
 
-## Footer
+### Footer
 
 Any content in the `fdp-tile-footer` element will be projected into the tile footer.
+
+
+## Tile Columns
+
+Tile content can be split into two columns using the `fdp-tile-column` component. The `fdp-tile-column` component will put the encapsulated content into a container (`div`) with the proper spacing and padding.
 
 
