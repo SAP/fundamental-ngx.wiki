@@ -80,6 +80,10 @@ The combination of the MenuTrigger directive and Button component should be able
 * Toolbar Menu Button
 * Shellbar Menu Button
 
+## Menu Component
+
+The MenuComponent is a container which contains MenuItems.
+
 ## MenuItem Component
 
 ### Property Bindings
@@ -93,6 +97,10 @@ The class name for the icon to be included in the menu item.
 #### `click`
 
 When a menu item is clicked, it will emit a click event.
+
+### Notes
+
+When the MenuTrigger directive is applied to a MenuItem, the MenuItem will include a "dropdown" arrow to indicate that a menu will "cascade" from it.
 
 
 ## Notes
