@@ -17,6 +17,7 @@
 * [Grouped Button](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Grouped-Button-Component-V1.0-Technical-Design)
 * [Label](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Label-Component-Technical-Design)
 * [Link*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Link-Component-Technical-Design)
+* [List*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-List-Item-Component-Technical-Design)
 * [MegaMenu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Mega-Menu-component-Technical-Design)
 * [Menu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design)
 * [Menu/Menu Trigger*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Menu-Trigger-Component-Technical-Design)
