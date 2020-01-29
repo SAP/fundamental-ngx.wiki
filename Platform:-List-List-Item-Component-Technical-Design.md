@@ -113,6 +113,10 @@ Sets the data for the item which will be included in the `itemSelectChange` payl
 
 This component identifies the title for the ListItem.
 
+#### `fdp-list-item-info`
+
+This component identifies additional information which will be right justified in the ListItem.
+
 #### `fdp-list-item-action`
 
 This component identifies the buttons which will be right justified in the ListItem.
@@ -138,6 +142,10 @@ This component identifies the primary byline that will appear under the title, l
 #### `fdp-list-item-secondary-byline`
 
 This component identifies the secondary byline that will appear under the title, right justified.
+
+#### `fdp-list-item-info`
+
+This component identifies additional information which will be right justified in the ListItem.
 
 #### `fdp-list-item-action`
 
