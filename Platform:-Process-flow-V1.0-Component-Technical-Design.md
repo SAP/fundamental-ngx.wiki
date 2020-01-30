@@ -366,6 +366,7 @@ N/A
 ## Notes
        
 As discussed, We can have connections and their connected nodes and labels in JSON object formate as well.
+```html
 connnectionlist[]=
         [
         {id: "1", lane: "0", title: "Order 1", titleAbbreviation: "Serv 01",
@@ -414,11 +415,11 @@ connnectionlist[]=
 		})
 	}]
 }]
-
+```
 Similarly, user can pass other directive values of connection,lane,nodes
 then the signature will be
 
-
+```html
 <fdp-process-flow 
                  [id]="componentID"
                  [foldedCorners]="true|false|null|undefined"
@@ -431,5 +432,6 @@ then the signature will be
                 (headerPress)="onHeaderPress()">
                    
 </fdp-process-flow>
+```
 ## Questions
 
