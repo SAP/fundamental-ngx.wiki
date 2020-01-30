@@ -68,6 +68,9 @@ name: ‘Name Displayed On site',
 thirdFile: ‘filename-3—example’,
 fileName: 'filename-3—example',
 component: 'nameOfThirdComponent'
+imports: 'all extra imports needed'(using backticks)
+declarationArray: 'All extra components'
+(if needed) entryComponent: 'list of entry components'
 },
 {
 language: 'typescript',
@@ -82,11 +85,5 @@ language: 'typescript',
 code: nameOfExampleTs,
 fileName: ‘main-typescript-example',
 component: 'MainComponent'
-},
-{
-language: 'typescript',
-code: customModule,
-name: 'Module',
-module: 'app.module.ts',
 }
 ```
