@@ -13,6 +13,7 @@
 ```html
      <fdp-split-button [id]="splitbuttonID"
                        [closeOnEscapeKey]="true|false"
+                       [menuTriggerFor]="menuList"
                        [(isOpen)]="true|false"
                        [compact]="true|false"
                        [glyph]="'slim-arrow-down'"// any image icon
@@ -21,13 +22,12 @@
                        [options]="emphasized|light|default"
                        [mainActionTitle]="title of first button"
                        [secondActionTitle]="title of second button"
-                       [focusTrapped]="true|false"
-                       [triggers]="['']"
-                       [closeOnOutsideClick]="true|false"
+                      // [focusTrapped]="true|false"
+                     //  [triggers]="['']"
+                    //   [closeOnOutsideClick]="true|false"
                        (primaryButtonClicked)="primaryButtonClicked()"
                        (secondryButtonClicked)="secondryButtonClicked()"
                        (isOpenChange)="onPopoverChange()">
-             <fdp-menu>-------</fdp-menu>
  <fdp-split-button
 ```
 
@@ -131,3 +131,10 @@ N/A
 Kevin:
 
 I've been working on designing a new Menu system which I feel is more flexible (see [Menu/Menu Trigger](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Menu-Trigger-Component-Technical-Design) document). Using the new Menu system we would not need to incorporate the Menu and Popover into the Split Button component. Instead we could design the Spit Button as just a button element and add a "trigger" directive to it, which will associate it with an independent Menu component.
+
+Update it that means we don't need to have right?
+  [focusTrapped]="true|false"
+  [triggers]="['']"
+  [closeOnOutsideClick]="true|false"
+
+query: Will a split button exists without menu option? because FRD says both are buttons in split.
