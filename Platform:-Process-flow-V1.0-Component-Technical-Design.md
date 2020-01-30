@@ -365,7 +365,71 @@ N/A
 
 ## Notes
        
+As discussed, We can have connections and their connected nodes and labels in JSON object formate as well.
+connnectionlist[]=
+        [
+        {id: "1", lane: "0", title: "Order 1", titleAbbreviation: "Serv 01",
+	children: [
+	{
+		nodeId: 5,
+		connectionLabel:ProcessFlowConnectionLabel({
+		id: "myLabelId1To5",
+		text: "my node5 text",
+		enabled: false,
+		icon: "sap-icon--success",
+		state: ProcessFlowConnectionLabelState.Positive		
+		})
+	},
+        {
+		nodeId: 1,
+		connectionLabel:ProcessFlowConnectionLabel({
+		id: "myLabelId5To1",
+		text: "my node5 text",
+		enabled: true,
+		icon: "sap--icon-failure",
+		state: ProcessFlowConnectionLabelState.Negative		
+		})
+	}]
+   },
+ {id: "2", lane: "1", title: "Order 2", titleAbbreviation: "Serv 02",
+	children: [
+	{
+		nodeId: 5,
+		connectionLabel:ProcessFlowConnectionLabel({
+		id: "myLabelId1To5",
+		text: "my node5 text",
+		enabled: false,
+		icon: "sap-icon--success",
+		state: ProcessFlowConnectionLabelState.Positive		
+		})
+	},
+        {
+		nodeId: 1,
+		connectionLabel:ProcessFlowConnectionLabel({
+		id: "myLabelId5To1",
+		text: "my node5 text",
+		enabled: true,
+		icon: "sap--icon-failure",
+		state: ProcessFlowConnectionLabelState.Negative		
+		})
+	}]
+}]
+
+Similarly, user can pass other directive values of connection,lane,nodes
+then the signature will be
 
 
+<fdp-process-flow 
+                 [id]="componentID"
+                 [foldedCorners]="true|false|null|undefined"
+                 [scrollable]="true|false"
+                 [showLabels]="true|false"
+                 [wheelZoomable]="true|false"
+                 (labelPress)="onLabelPress()"
+                 (onError)="onError()"
+                (nodePress)="onNodePress()"
+                (headerPress)="onHeaderPress()">
+                   
+</fdp-process-flow>
 ## Questions
 
