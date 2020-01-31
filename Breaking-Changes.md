@@ -2,12 +2,10 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0--Breaking-Changes-and-Features#breaking-changes)
 * Added `[inShellbar]` input to Combobox component, only used in the [Shellbar](https://github.com/SAP/fundamental-ngx/wiki/0.14.0--Breaking-Changes-and-Features#shellbar) component to apply specific styles to the search input combobox found in the shellbar.
-
-### Toggle
-* Add [noText] input: only used in Toggle component
-* Add [dir] input: only used in Toggle component
-* Add [semantic] input: only used in Toggle component
-* Removed size input
+* Add `[noText]` input: only used in Toggle component
+* Add `[dir]` input: only used in Toggle component
+* Add `[semantic]` input: only used in Toggle component
+* Removed `[size]` input
 
 ### [0.13.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#breaking-changes)
 * Introduced [Checkbox](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#checkbox) and [Radio](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#radio) as a standalone components
