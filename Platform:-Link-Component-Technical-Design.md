@@ -8,15 +8,45 @@ Simple anchor link. See [Fundamental-Styles implementation](https://sap.github.i
 ## Example
 
 ```html
-<fdp-link href="#">Link</fdp-link>
-<fdp-link href="#" disabled="true">Disabled Link</fdp-link>
+<fdp-link [href]="'#'"
+    [hreflang]="'en'"
+    [download]="'/path/to/download/file'"
+    [media]="'print and (resolution:300dpi)'"
+    [rel]="'nofollow'"]
+    [target]="target"
+    [type]="'text/html'">Link</fdp-link>
+<fdp-link [href]="'#'"[disabled]="true">Disabled Link</fdp-link>
 ```
 
 ## Property Bindings
 
+### `download: String`
+
+The filename of the file which will be downloaded when the user clicks on the link.
+
 ### `href: String`
 
-Hyper-link reference.
+URL of the page the link references.
+
+### `hreflang: String`
+
+The language of the linked document. (e.g. 'en', 'fr', 'de', 'jp')
+
+### `media: String`
+
+The media/device that the linked document is optimized for.
+
+### `rel: String`
+
+The relationship between current document and linked document. (e.g. 'alternate', 'external', 'nofollow')
+
+### `target: String`
+
+Specifies where to open the linked document.
+
+### `type: String`
+
+The media type of the linked document.
 
 ### `disabled: Boolean`
 
