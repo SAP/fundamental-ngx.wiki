@@ -15,7 +15,7 @@ Link will have a distinct visual cue to represent navigational action.
     [target]="_blank | _self | _parent | _top | framename"
     [wrap]="true|false"
     [disabled]="true|false"
-    [popoverText]="string"
+    [toolTipText]="string"
     [width]="'widthValue'"
     (click)="gotoUserDefinedFuncion($event)" 
     >
@@ -46,8 +46,8 @@ Setting true will wrap the content to align text with other Form Element.
 #### `disabled: Boolean` 
 link can be in enabled or disabled status.
 
-#### `popoverText: string`
-A popup text will be displayed on long mouse-hover.
+#### `toolTipText: string`
+A popup tooltip text will be displayed on long mouse-hover.
 
 #### `width: string`
 Width given for link text, ex:[width]="'250px'", It will be useful for truncation and wrapping of link text.
@@ -58,10 +58,11 @@ Template:
 Setting value of isEmphasized to true in ngOninit() if value of type=emphasized.
 ```
 <a
+    #link
     class="fd-link"
     [attr.id]="id"
     [attr.href]="href"
-    [attr.target]="target"
+    [target]="target"
     [attr.aria-disabled]="disabled"
     [ngClass]="{'fd-link--emphasized':isEmphasized,'fd-link--inverted':inverted,'fdp-link-truncate__txt': !wrap}"
     (click)="clicked($event)",
