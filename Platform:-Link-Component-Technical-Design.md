@@ -52,7 +52,12 @@ The media type of the linked document.
 
 Sets link in "disabled" mode.
 
+
 ## Template
 ```html
 <a class="fd-link" [attr.href]="href" [attr.aria-disabled]="disabled"><ng-content></ng-content></a>
 ```
+
+## Notes
+
+Reference to link attributes: https://www.w3schools.com/tags/tag_a.asp
