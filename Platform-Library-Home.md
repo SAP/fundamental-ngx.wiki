@@ -1,6 +1,6 @@
 ### This is a repository for design documents for components under platform library.
 
-### Technical Design Documents
+### Technical Design Documents - Q1
 * [Action Bar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Bar-Component-Technical-Design)
 * [Alert](https://github.com/SAP/fundamental-ngx/wiki/Platform:-AlertComponent-Technical-Design)
 * [Badge*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Badge-Component-Technical-Design)
@@ -39,3 +39,10 @@
 
 ### Misc
 * [Button](https://github.com/SAP/fundamental-ngx/wiki/Button-Component:Design)
+
+### Technical Design Documents - Q2
+* [Search Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchInput-Technical-Design)
+* [Carousel](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Carousel-Technical-Design)
+* [Tabs/Navigation](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tabs-Component-Technical-Design)
+
+### Technical Design Documents - Q3
