@@ -1,6 +1,15 @@
 ### Methods and Variables naming
 * public: `lowerCamelCase`. Example:  `firstName`, `addProductToShopCart()`
 * private: `lowerCamelCase` with `_` prefix. Example: `_firstName`, `_addProductToShopCart()`
+* Properties/Decorators: `variable declaration should starts from newline from decorator`. Example 
+```typescript
+/** Bad Usage */
+@Input() disabled: boolean = false;
+
+/** Good Usage */
+@Input()
+disabled: boolean = false;
+```
 
 ### Comments
 * Comments should be consistent, for `*.ts` files, we should add comments, directly above the commented property.
@@ -28,3 +37,4 @@ private _propertyWithoutComment: string;
 
 ### Angular
 * All components should have `changeDetectionStrategy.OnPush`. It improves the performance of library.
+
