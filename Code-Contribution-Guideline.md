@@ -12,7 +12,7 @@ disabled: boolean = false;
 ```
 
 ### Comments
-* Comments should be consistent, for `*.ts` files, we should add comments, directly above the commented property.
+* Comments should be consistent, for methods and variables in `*.ts` files, we should add comments, directly above the commented property.
 ```typescript
 /** Example of 1 line comment */
 public firstName: string = '';
