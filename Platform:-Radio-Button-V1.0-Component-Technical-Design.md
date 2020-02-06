@@ -90,10 +90,6 @@ N/A
 
  3). In few cases, preselection might result in incorrect inputs.
         Ex: Gender selection in a form. 
-
-        In this case, we should offer no preselection and decide whether
-       user input is mandatory or not depending on the use case.
-
-If a choice is mandatory, set an error state if validation proves that a user did not select an option.
+        In this case, we should offer no preselection and decide whether user input is mandatory or not depending on the use case.
 ## Questions
 
