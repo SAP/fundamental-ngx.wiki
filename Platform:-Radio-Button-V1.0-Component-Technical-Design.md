@@ -1,86 +1,33 @@
 # Process flow
 ## Summary
-    The Process Flow allows us to show flows of multiple object types, for example, documents or approvals.
-
-*      It enables us to display documents or other items in their flow. 
-*      The items or documents are displayed as nodes in a lane containing a lane header with a donut chart. 
-*      The donut chart reflects the status of the nodes in its lane. 
-*      The chevron arrows Chevron arrow >> in the lane header separate the lanes from one another. 
-*      Connector lines show the process flow of the items between the nodes.
+    
+    Radio buttons allow the user to see all options and select one. 
+    This is used when there are more than 1 option. 
 
 ## Example
 
 ```html
-<fdp-process-flow 
-                 [id]="componentID"
-                 [foldedCorners]="true|false|null|undefined"
-                 [scrollable]="true|false"
-                 [showLabels]="true|false"
-                 [wheelZoomable]="true|false"
-                 (labelPress)="onLabelPress()"
-                 (onError)="onError()">
-         <fdp-process-flow-connection
-                 [id]="connectionID"
-                 [drawData]="{ flowLine = "r|t|l| b",
-                                   targetNodeState = "Critical
-                                                | Negative
-                                                | Neutral
-                                                | Planned
-                                                | PlannedNegative
-                                                | Positive",
-                                   displayState= "Dimmed
-                                                | DimmedFocused
-                                                | Highlighted
-                                                | HighlightedFocused
-                                                | Regular
-                                                | RegularFocused
-                                                | Selected
-                                                | SelectedFocused
-                                                | SelectedHighlighted
-                                                | SelectedHighlightedFocused",
-                                   hasArrow= "true|false"
-                         }
-                 [state]="selected| Regular | Highlighted| Dimmed"
-                 [type]="Normal | Planned"
-                 [zoomLevel]="one|two|three|four"
-                 [priority]=0
-                 [state]= "Critical | Negative | Neutral | Positive " > <fdp-process-flow-connection> 
-          <fdp-process-flow-lane-header
-                 [iconSrc]="URI of the icon"
-                 [laneId]="laneheaderID"
-                 [position]="0"
-                 [laneState]= positive | negative | neutral | planned
-                 [text]= "Message on lane for user"
-                 (headerPress)="onHeaderPress()"> </fdp-process-flow-lane-header> 
-          <fdp-process-flow-node
-                 [children]="[]"
-                 [focused]="true|false"
-                 [highlighted]="true|false"
-                 [isTitleClickable]="true|false"
-                 [laneId]="mappedlaneId"
-                 [nodeId]="nodeID"
+<fdp-radio-button 
+                 [Id]="radiobuttonID"
+                 [value]="value 1"
+                 [name]="radioName"
+                 [disabled]="true|false"
+                 [groupId]="idOfButtongroup"
                  [selected]="true|false"
-                 [nodeState]= positive | negative | neutral | planned
-                 [stateText]="status OK"
-                 [tag]="obj[]"
-                 [texts]="[text1, text2]"
-                 [title]="titleofNode"
-                 [titleAbbreviation]="titleofNodeAbrevation"
-                 [nodetype]="Neutral"
-                 (titlePress)="ontitlePress()"
-                 (nodePress)="onNodePress()"></fdp-process-flow-node> 
-</fdp-process-flow>
+                 [required]="true|false"
+                 (onChange)="onChange($event)" >
+</fdp-radio-button>
 
 ```
-##ProcessFlow component
+##RadioButton component
 
 ### Property Bindings
 
-#### `[id]="componentID`:String
+#### `[id]="radiobuttonID`:String
 
-Id of the process flow component
+Id of the radio button.
 
-#### `[foldedCorners]="true|false|null|undefined"`:boolean
+#### `[value]="value 1"`:String
 
  This property defines the folded corners for the single node control.
  
