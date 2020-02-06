@@ -47,7 +47,7 @@ The default value is true
 #### `[required]="true|false"`:boolean
 
      Whether the radio button is required.
-    it will be used only when radio is not part of forms.
+     it will help when it is not part of the form.
 
 The default value is false
 
@@ -82,10 +82,18 @@ N/A
 
 ## Notes
 
- 1). The radio button will be part of the form controller. so label, positions, validations should be handled in form contoller.
+ 1). The radio button will be part of the form controller. so label, positions, validations should be handled in form controller.
 
  2). When the Radio button is not part of form then we will be using independent components along with it.
      for example for the label, we can use the label component.
      and validations can be handled during CTA on a respective page based on business requirements.
+
+ 3). In few cases, preselection might result in incorrect inputs.
+        Ex: Gender selection in a form. 
+
+        In this case, we should offer no preselection and decide whether
+       user input is mandatory or not depending on the use case.
+
+If a choice is mandatory, set an error state if validation proves that a user did not select an option.
 ## Questions
 
