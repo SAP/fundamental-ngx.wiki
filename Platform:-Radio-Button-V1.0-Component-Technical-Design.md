@@ -47,6 +47,7 @@ The default value is true
 #### `[required]="true|false"`:boolean
 
      Whether the radio button is required.
+    it will be used only when radio is not part of forms.
 
 The default value is false
 
@@ -86,6 +87,5 @@ N/A
  2). When the Radio button is not part of form then we will be using independent components along with it.
      for example for the label, we can use the label component.
      and validations can be handled during CTA on a respective page based on business requirements.
-
 ## Questions
 
