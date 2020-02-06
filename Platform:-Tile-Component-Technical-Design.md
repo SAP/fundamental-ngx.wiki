@@ -7,7 +7,7 @@ This design assumes that Fundamental-Styles will eventually adopt the Fiori 3 de
 ## Example
 
 ```html
-<fdp-tile-grid>
+<fdp-tile-grid> <!- Tile grid is not part of the Tile component, please see TitleGrid spec -->
   <fdp-tile [width]="1" [title]="Tile #1" [subtitle]="The first tile">
     <p>Tile #1 content.</p>
     <fdp-tile-footer>Tile #1 footer content.</fdp-tile-footer>
