@@ -82,7 +82,7 @@ N/A
 
 ## Notes
 
- 1). The radio button will be part of the farm controller. so label, positions, validations should be handled by using from form-field component.
+ 1). The radio button will be part of the form controller. so label, positions, validations should be handled in form contoller.
 
  2). When the Radio button is not part of form then we will be using independent components along with it.
      for example for the label, we can use the label component.
