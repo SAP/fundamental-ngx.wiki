@@ -138,3 +138,17 @@ Update it that means we don't need to have right?
   [closeOnOutsideClick]="true|false"
 
 query: Will a split button exists without menu option? because FRD says both are buttons in split.
+
+
+
+## Design with MenuTrigger
+
+```html
+<fdp-split-button [menu]="menu" (mainClick)="onMainClick()"></fdp-split-button>
+```
+
+Template:
+```html
+<button (click)="onMainClick()"></button>
+<button [menuTriggerFor]="menu"></button>
+```
