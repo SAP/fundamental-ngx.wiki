@@ -75,3 +75,9 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
 Tile content can be split into two columns using the `fdp-tile-column` component. The `fdp-tile-column` component will put the encapsulated content into a container (`div`) with the proper spacing and padding.
 
 
+
+## Notes
+* Need "Basic" tile from which we can extend to more complex tiles like "KPI Tile" and "Carousel Tile"
+* Create separate doc for TileGrid
+
+
