@@ -10,6 +10,7 @@ This is signature design for button component in Platform library.
         [type]='type'
         (action)='onClicked($event)'
         [options]='options'
+        [ng-width]='20rem'
         [disabled]='disabled'>
          buttonlabel
 </fdp-button>
