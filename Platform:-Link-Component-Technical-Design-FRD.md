@@ -13,10 +13,8 @@ Link will have a distinct visual cue to represent navigational action.
     [type]="standard|emphasized"
     [inverted]="true|false"
     [target]="_blank | _self | _parent | _top | framename"
-    [wrap]="true|false"
     [disabled]="true|false"
-    [toolTipText]="string"
-    [width]="'widthValue'"
+    [title]="string"
     (click)="gotoUserDefinedFuncion($event)" 
     >
     <ng-content></ng-content>
@@ -40,17 +38,12 @@ if value is true, link colour will be inverted else not.
 #### `target: _blank | _self | _parent | _top | framename` 
 specify target where navigation window will open.
 
-#### `Wrap: Boolean`
-Setting true will wrap the content to align text with other Form Element.
-
 #### `disabled: Boolean` 
 link can be in enabled or disabled status.
 
-#### `toolTipText: string`
-A popup tooltip text will be displayed on long mouse-hover.
+#### `title: string`
+A tooltip text will be displayed on long mouse-hover.
 
-#### `width: string`
-Width given for link text, ex:[width]="'250px'", It will be useful for truncation and wrapping of link text.
 
 ##
 Template:
@@ -59,21 +52,21 @@ Setting value of isEmphasized to true in ngOninit() if value of type=emphasized.
 ```
 <a
     #link
-    class="fd-link"
+    fd-link
+    class="fdp-link-truncate__txt"
     [attr.id]="id"
     [attr.href]="href"
     [target]="target"
-    [attr.aria-disabled]="disabled"
-    [ngClass]="{'fd-link--emphasized':isEmphasized,'fd-link--inverted':inverted,'fdp-link-truncate__txt': !wrap}"
+    [disabled]="disabled"
+    [emphasized]="emphasized"
+    [inverted]="inverted"
+    [title]="title ? title : ''"
+    [attr.aria-label]="title ? title : ''"
     (click)="clicked($event)",
-    [ngStyle]="{ width: width }"
-    (focus)="onFocusEvent()"
-    (focusout)="onFocusOutEvent()"
 >
     <ng-content></ng-content>
 </a>
 ```
-#### focus and focusout, used for displaying tooltip.
 
 ## 
 ### Event Bindings
