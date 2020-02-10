@@ -57,7 +57,7 @@ The template for this component should utilize the Fundamental Styles [example f
 ```html
 <div class="fd-action-bar">
     <div class="fd-action-bar__back" *ngIf="showBackButton">
-        <button type="button" class="fd-button fd-button--light fd-button--compact sap-icon--nav-back" (click)="onBackButtonClick()"></button>
+        <button type="button" [attr.aria-label]="{{backButtonLabel}}" class="fd-button fd-button--light fd-button--compact sap-icon--nav-back" (click)="onBackButtonClick()"></button>
     </div>
     <div class="fd-action-bar__header">
         <h3 class="fd-action-bar__title">{{title}}</h3>
