@@ -10,6 +10,7 @@ The Action Bar is a header which is located at the top of the page and contains 
     title="Main Title"
     description="Action bar description."
     showBackButton="true"
+    [backButtonLabel]="'Go Back'"
     (backButtonClick)="onBackButtonClick()">
     <fdp-action-bar-actions>
         <button>Save</button>
@@ -31,6 +32,10 @@ Action bar description. The description field is optional, and will not be displ
 ### `showBackButton: Boolean`
 
 Show/hide the action bar back button.
+
+### `backButtonLabel: String`
+
+Label for back button which appears as tooltip on hover, and is used in aria-label for accessibility.
 
 ## Event Bindings
 
