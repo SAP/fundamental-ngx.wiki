@@ -54,13 +54,6 @@ Tiles within a grid are positioned end-to-end horizontally and will wrap to the 
 
 ### Property Bindings
 
-#### `title: String`
-
-Title of the tile.
-
-#### `subtitle: String`
-
-Subtitle of the tile.
 
 #### `width: Number`
 
@@ -74,11 +67,6 @@ Sets the minimum width of tile to specified number of grid units. Minimum value 
 
 Sets the maximum width of tile to specified number of grid units. Minimum value of "2", maximum value of "5"
 
-### Event Binding
-
-### `tileClick`
-
-Event emitted when tile is clicked.
 
 ### Tile Columns
 
@@ -91,18 +79,31 @@ Tile content can be split into two columns using the `fdp-tile-column` component
 ### Example
 
 ```html
-<fdp-launch-tile [title]="'Launch Tile'" [subtitle]="'Subtitle'" (tileClick)="onTileClick()">
+<fdp-launch-tile
+  [title]="'Launch Tile'"
+  [subtitle]="'Subtitle'"
+  (tileClick)="onTileClick()">
   <fdp-tile-body>Body content.</fdp-tile-body>
   <fdp-tile-footer>footer content</fdp-tile-footer>
 </fdp-launch-tile>
 ```
 ### Property Bindings
 
-Same as BaseTile.
+Has same properties as BaseTile with the following additional properties.
 
-### Event Bindings
+#### `title: String`
 
-Same as BaseTile.
+Title of the tile.
+
+#### `subtitle: String`
+
+Subtitle of the tile.
+
+### Event Binding
+
+### `tileClick`
+
+Event emitted when tile is clicked.
 
 ### Projected Content
 
@@ -117,6 +118,17 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
 ---
 
 ## SlideTile
+
+### Example
+
+```html
+<fdp-slide-tile [delay]="2000">
+  <fdp-slide-tile-frame
+    [title]="Slide #1 Title"
+    [subtitle]="Slide #1 Subtitle"
+    [footer]="Slide #1 footer content"></fdp-slide-tile-frame>
+</fdp-slide-tile>
+```
 
 ---
 
