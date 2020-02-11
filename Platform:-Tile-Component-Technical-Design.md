@@ -25,6 +25,15 @@ This design assumes that Fundamental-Styles will eventually adopt the Fiori 3 de
 
 ## Design
 
+The Fiori 3 design documentation outlines several tile types:
+
+* Launch Tile
+* Slide Tile
+* Feed Tile
+* KPI Tile
+
+Each one of these tiles have different specifications for the layout of the tile interior. However all tiles have the same specifications for the "outer" tile dimensions and behavior within the tile grid. As such, we should design a "BaseTile" component from which all tile types will extend from.
+
 ### Tile Sizes
 
 Fiori 3 specifications define two sizes of tile: "small" and "large". The size of the tile used is determined by screen size. The Fundamental-Styles CSS library should be able to handle this size switching using media type rules. Consequently, we do not have to handle the size properties at the component level.
@@ -37,44 +46,52 @@ Tile component widths can be specified by setting a minimum width, maximum width
 
 Tiles within a grid are positioned end-to-end horizontally and will wrap to the next row based on available screen width.
 
-## Property Bindings
+---
 
-### `title: String`
+## BaseTile
+
+### Property Bindings
+
+#### `title: String`
 
 Title of the tile.
 
-### `subtitle: String`
+#### `subtitle: String`
 
 Subtitle of the tile.
 
-### `width: Number`
+#### `width: Number`
 
 Sets the width of tile to specified number of grid units. Minimum value of "2", maximum value of "5"
 
-### `minWidth: Number`
+#### `minWidth: Number`
 
 Sets the minimum width of tile to specified number of grid units. Minimum value of "2", maximum value of "5"
 
-### `maxWidth: Number`
+#### `maxWidth: Number`
 
 Sets the maximum width of tile to specified number of grid units. Minimum value of "2", maximum value of "5"
 
-## Projected Content
+### Projected Content
 
-### Body
+#### Body
 
 Any content within the `fdp-tile` element will be projected into the body of the tile, with the exception of elements in a `fdp-tile-footer` element.
 
-### Footer
+#### Footer
 
 Any content in the `fdp-tile-footer` element will be projected into the tile footer.
 
 
-## Tile Columns
+### Tile Columns
 
 Tile content can be split into two columns using the `fdp-tile-column` component. The `fdp-tile-column` component will put the encapsulated content into a container (`div`) with the proper spacing and padding.
 
+---
 
+## LaunchTile
+
+---
 
 ## Notes
 * Need "Basic" tile from which we can extend to more complex tiles like "KPI Tile" and "Carousel Tile"
