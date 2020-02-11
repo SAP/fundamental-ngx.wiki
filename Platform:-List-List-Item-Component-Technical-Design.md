@@ -77,15 +77,17 @@ A List is a group of related items. The List can be for display only or can allo
 </fdp-list>
 ```
 
+---
+
 ## List Component
 
 ### Property Bindings
 
-#### `isBorderless: Boolean`
+#### `isBorderless: boolean`
 
 Sets whether or not to show item borders.
 
-#### `isSelectable: Boolean`
+#### `isSelectable: boolean`
 
 Sets whether or not the list will be selectable. If `true` then all contained list items will have a checkbox element, and the element will emit a `itemSelectChange` event upon user interaction.
 
@@ -98,6 +100,8 @@ When user clicks on any of the item checkboxes an `itemSelectChange` event will 
 ### Projected Content
 
 The List component expects its content to contain components of type `ListItem`, `BylineListItem`, `ListGroupHeader` or `ListFooter`.
+
+---
 
 ## ListItem Component
 
@@ -120,6 +124,8 @@ This component identifies additional information which will be right justified i
 #### `fdp-list-item-action`
 
 This component identifies the buttons which will be right justified in the ListItem.
+
+---
 
 ## BylineListItem Component
 
@@ -151,9 +157,13 @@ This component identifies additional information which will be right justified i
 
 This component identifies the buttons which will be right justified in the BylineListItem.
 
+---
+
 ## ListGroupHeader Component
 
 This component will display its text content as a group header.
+
+---
 
 ## ListFooter Component
 
