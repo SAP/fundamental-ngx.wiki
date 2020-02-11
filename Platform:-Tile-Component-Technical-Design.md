@@ -80,6 +80,7 @@ Tile content can be split into two columns using the `fdp-tile-column` component
 
 ```html
 <fdp-launch-tile
+  [width]="2"
   [title]="'Launch Tile'"
   [subtitle]="'Subtitle'"
   (tileClick)="onTileClick()">
@@ -101,7 +102,7 @@ Subtitle of the tile.
 
 ### Event Binding
 
-### `tileClick`
+#### `tileClick`
 
 Event emitted when tile is clicked.
 
@@ -122,13 +123,32 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
 ### Example
 
 ```html
-<fdp-slide-tile [delay]="2000">
+<fdp-slide-tile [delay]="2000" [width]="3">
   <fdp-slide-tile-frame
     [title]="Slide #1 Title"
     [subtitle]="Slide #1 Subtitle"
-    [footer]="Slide #1 footer content"></fdp-slide-tile-frame>
+    [footer]="Slide #1 footer content"
+    [image]="http://example.com/images/tree.jpg"
+    (tileClick)="onFrameOneClick()"></fdp-slide-tile-frame>
+  <fdp-slide-tile-frame
+    [title]="Slide #2 Title"
+    [subtitle]="Slide #2 Subtitle"
+    [footer]="Slide #2 footer content"
+    [image]="http://example.com/images/ocean.jpg"
+    (tileClick)="onFrameTwoClick()"></fdp-slide-tile-frame>
+  <fdp-slide-tile-frame
+    [title]="Slide #3 Title"
+    [subtitle]="Slide #3 Subtitle"
+    [footer]="Slide #3 footer content"
+    [image]="http://example.com/images/mountain.jpg"
+    (tileClick)="onFrameThreeClick()"></fdp-slide-tile-frame>
 </fdp-slide-tile>
 ```
+
+### Property Binding
+
+#### `delay: number`
+Number of millisecond delay between next frame.
 
 ---
 
