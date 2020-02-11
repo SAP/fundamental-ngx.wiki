@@ -100,11 +100,18 @@ Tile content can be split into two columns using the `fdp-tile-column` component
 ### Example
 
 ```html
-<fdp-launch-tile [title]="Launch Tile" [subtitle]="Subtitle" (tileClick)="onTileClick()">
+<fdp-launch-tile [title]="'Launch Tile'" [subtitle]="'Subtitle'" (tileClick)="onTileClick()">
   <fdp-tile-body>Body content.</fdp-tile-body>
   <fdp-tile-footer>footer content</fdp-tile-footer>
 </fdp-launch-tile>
 ```
+### Property Bindings
+
+Same as BaseTile.
+
+### Event Bindings
+
+Same as BaseTile.
 
 ### Projected Content
 
@@ -118,11 +125,11 @@ Content of tile footer.
 
 ---
 
-## FeedTile
+## SlideTile
 
 ---
 
-## SlideTile
+## FeedTile
 
 ---
 
