@@ -11,24 +11,22 @@
 ## Design
 
 ```html
-     <fdp-split-button [id]="splitbuttonID"
-                       [closeOnEscapeKey]="true|false"
-                       [menuTriggerFor]="menuList"
-                       [(isOpen)]="true|false"
-                       [compact]="true|false"
-                       [glyph]="'slim-arrow-down'"// any image icon
-                       [disabled]="true|false"// by default false
-                       [fdType]="standard|positive|medium|negative"
-                       [options]="emphasized|light|default"
-                       [mainActionTitle]="title of first button"
-                       [secondActionTitle]="title of second button"
-                      // [focusTrapped]="true|false"
-                     //  [triggers]="['']"
-                    //   [closeOnOutsideClick]="true|false"
-                       (primaryButtonClicked)="primaryButtonClicked()"
-                       (secondryButtonClicked)="secondryButtonClicked()"
-                       (isOpenChange)="onPopoverChange()">
- <fdp-split-button
+<fdp-split-button
+    [id]="splitbuttonID"
+    [closeOnEscapeKey]="true|false"
+    [menuTriggerFor]="menuList"
+    [(isOpen)]="true|false"
+    [compact]="true|false"
+    [glyph]="'slim-arrow-down'"// any image icon
+    [disabled]="true|false"// by default false
+    [fdType]="standard|positive|medium|negative"
+    [options]="emphasized|light|default"
+    [primaryButtonTitle]="title of first button"
+    [secondaryButtonTitle]="title of second button"
+    (primaryButtonClicked)="primaryButtonClicked()"
+    (secondaryButtonClicked)="secondaryButtonClicked()"
+    (isOpenChange)="onPopoverChange()">
+</fdp-split-button>
 ```
 
 ### Property Bindings
@@ -53,7 +51,7 @@ Is button in compact mode or not.
 
 #### `[glyph]="'slim-arrow-down'"`:string
 
-To place a icon.
+To place a icon. Default is 'slim-arrow-down'.
 
 #### `[disabled]="true|false"`:boolean
 To disable the split button.
@@ -64,17 +62,17 @@ Decides the type of split button. Applys to both first and second button/button 
 #### `[options]="emphasized|light|default"`:string
 Decides the options for split button. Applys to both first and second button/button with icon.
 
-#### `[mainActionTitle]="title of first button"`:string
+#### `[primaryButtonTitle]="title of first button"`:string
 Title of the fist button.
 
-#### `[secondActionTitle]="title of second button"`:string
+#### `[secondaryButtonTitle]="title of second button"`:string
 Title of second button
                   
 #### `[focusTrapped]="true|false"`:boolean
- Trap focus within the popover element  
+Trap focus within the popover element  
 
-#### ` [triggers]="[HTML DOM Events] "`:string
-      It Accepts any HTML DOM Events on popover such as click, focus etc
+#### `[triggers]="[HTML DOM Events] "`:string
+It Accepts any HTML DOM Events on popover such as click, focus etc
 
 #### `[closeOnOutsideClick]="true|false"`:boolean
 Closes Popover on click of outside real-estate.
@@ -87,7 +85,7 @@ Closes Popover on click of outside real-estate.
 #### `(primaryButtonClicked)="primaryButtonClicked()`
 Event triggered on click of firt button.
 
-#### `(secondryButtonClicked)="secondryButtonClicked()`
+#### `(secondaryButtonClicked)="secondaryButtonClicked()`
 Event triggered on click of second button.
 
 #### `(isOpenChange)="onPopoverChange()`
