@@ -13,8 +13,7 @@
 ```html
 <fdp-split-button
     [id]="splitbuttonID"
-    [closeOnEscapeKey]="true|false"
-    [menuTriggerFor]="menuList"
+    [menu]="menuList"
     [(isOpen)]="true|false"
     [compact]="true|false"
     [glyph]="'slim-arrow-down'"// any image icon
@@ -31,72 +30,55 @@
 
 ### Property Bindings
 
-#### `[id]="splitbuttonID`:String
+#### `id: string`
 
-Id of the split button
+ID of the split button.
 
-#### `[closeOnEscapeKey]="true|false"`:boolean
-
-Popover should close when the escape key is pressed
-
-
-#### `[compact]="true|false"`:boolean
+#### `compact: boolean`
 
 Is button in compact mode or not.
 
+#### `glyph: string`
 
-#### `[compact]="true|false"`:boolean
+The name of icon to display for secondary button. Default is 'slim-arrow-down'.
 
-Is button in compact mode or not.
-
-#### `[glyph]="'slim-arrow-down'"`:string
-
-To place a icon. Default is 'slim-arrow-down'.
-
-#### `[disabled]="true|false"`:boolean
+#### `disabled :boolean`
 To disable the split button.
 
-#### `[fdType]="standard|positive|medium|negative"`:string
-Decides the type of split button. Applys to both first and second button/button with icon.
+#### `fdType :string`
+Decides the type of split button. Applies to both first and second button/button with icon.
 
-#### `[options]="emphasized|light|default"`:string
-Decides the options for split button. Applys to both first and second button/button with icon.
+#### `options: string`
+Decides the options for split button. Applies to both first and second button/button with icon.
 
-#### `[primaryButtonTitle]="title of first button"`:string
+#### `primaryButtonTitle: string`
 Title of the fist button.
 
-#### `[secondaryButtonTitle]="title of second button"`:string
-Title of second button
-                  
-#### `[focusTrapped]="true|false"`:boolean
-Trap focus within the popover element  
+#### `secondaryButtonTitle: string`
+Title of second button.
 
-#### `[triggers]="[HTML DOM Events] "`:string
-It Accepts any HTML DOM Events on popover such as click, focus etc
-
-#### `[closeOnOutsideClick]="true|false"`:boolean
-Closes Popover on click of outside real-estate.
-
+#### `menu: string`
+Reference to menu which will be controlled by the split button.
 
 ---
 
 ### Event Bindings
 
-#### `(primaryButtonClicked)="primaryButtonClicked()`
+#### `primaryButtonClicked``
 Event triggered on click of firt button.
 
-#### `(secondaryButtonClicked)="secondaryButtonClicked()`
+#### `secondaryButtonClicked`
 Event triggered on click of second button.
 
-#### `(isOpenChange)="onPopoverChange()`
-Event triggered when is open popover changed
+#### `isOpenChange`
+Event triggered when is open popover changed.
 
 
 ---
 
 ### Two-Way Bindings
 
-#### `[(isOpen)]="true|false"`:boolean
+#### `isOpen: boolean`
 The popover is open or closed.
 
 ---
