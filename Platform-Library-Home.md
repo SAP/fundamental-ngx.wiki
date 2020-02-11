@@ -9,6 +9,7 @@
 * [Button Group*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Button-Group-Component-Technical-Design)
 * [Calendar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Calendar-Component-Techical-Design)
 * [Carousel](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Carousel-Technical-Design)
+* [Checkbox*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Checkbox-Component-Technical-Design)
 * [Combobox*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-ComboBox-Component-Technical-Design)
 * [Contextual Menu*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Contextual-Menu-Component-Technical-Design)
 * [Counter*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Counter-Component-Technical-Design)
