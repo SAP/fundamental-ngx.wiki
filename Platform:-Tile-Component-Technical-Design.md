@@ -246,6 +246,7 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
   [subtitle]="'Subtitle'"
   [kpi]="144"
   [trend]="up|down|neutral"
+  [state]="positive|negative|critical|neutral"
   [unit]="MB"
   (tileClick)="onTileClick()">
   <fdp-tile-footer>footer content</fdp-tile-footer>
@@ -270,7 +271,11 @@ KPI number to display.
 
 #### `trend: 'up'|'down'|'neutral'`
 
-Trend state; can be one of 'up', 'down' or 'neutral'. The state will set the trend icon, and will determine the font color of KPI.
+Trend state; can be one of 'up', 'down' or 'neutral'. The state will set the trend icon.
+
+#### `state: 'positive'|'negative'|'critical'|'neutral'`
+
+Sets the font color of KPI.
 
 #### `unit: string`
 
@@ -291,6 +296,7 @@ Event emitted when tile is clicked.
 #### `fdp-tile-footer`
 
 Any content in the `fdp-tile-footer` element will be projected into the tile footer.
+
 ---
 
 ## Notes
