@@ -205,11 +205,11 @@ Event emitted on click of frame.
 
 Has same properties as BaseTile with the following additional properties.
 
-#### `title: String`
+#### `title: string`
 
 Title of the tile.
 
-#### `subtitle: String`
+#### `subtitle: string`
 
 Subtitle of the tile.
 
@@ -237,6 +237,60 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
 
 ## KPITile
 
+### Example
+
+```html
+<fdp-kpi-tile>
+  [width]="2"
+  [title]="'KPI Tile'"
+  [subtitle]="'Subtitle'"
+  [kpi]="144"
+  [trend]="up|down|neutral"
+  [unit]="MB"
+  (tileClick)="onTileClick()">
+  <fdp-tile-footer>footer content</fdp-tile-footer>
+</fdp-kpi-tile>
+```
+
+### Property Bindings
+
+Has same properties as BaseTile with the following additional properties.
+
+#### `title: string`
+
+Title of the tile.
+
+#### `subtitle: string`
+
+Subtitle of the tile.
+
+#### `kpi: number`
+
+KPI number to display.
+
+#### `trend: 'up'|'down'|'neutral'`
+
+Trend state; can be one of 'up', 'down' or 'neutral'. The state will set the trend icon, and will determine the font color of KPI.
+
+#### `unit: string`
+
+The units of the KPI.
+
+#### `icon: string`
+
+Icon class name to display to the side of KPI. (optional).
+
+### Event Binding
+
+#### `tileClick`
+
+Event emitted when tile is clicked.
+
+### Projected Content
+
+#### `fdp-tile-footer`
+
+Any content in the `fdp-tile-footer` element will be projected into the tile footer.
 ---
 
 ## Notes
