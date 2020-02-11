@@ -129,26 +129,56 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
     [subtitle]="Slide #1 Subtitle"
     [footer]="Slide #1 footer content"
     [image]="http://example.com/images/tree.jpg"
-    (tileClick)="onFrameOneClick()"></fdp-slide-tile-frame>
+    (frameClick)="onFrameOneClick()"></fdp-slide-tile-frame>
   <fdp-slide-tile-frame
     [title]="Slide #2 Title"
     [subtitle]="Slide #2 Subtitle"
     [footer]="Slide #2 footer content"
     [image]="http://example.com/images/ocean.jpg"
-    (tileClick)="onFrameTwoClick()"></fdp-slide-tile-frame>
+    (frameClick)="onFrameTwoClick()"></fdp-slide-tile-frame>
   <fdp-slide-tile-frame
     [title]="Slide #3 Title"
     [subtitle]="Slide #3 Subtitle"
     [footer]="Slide #3 footer content"
     [image]="http://example.com/images/mountain.jpg"
-    (tileClick)="onFrameThreeClick()"></fdp-slide-tile-frame>
+    (frameClick)="onFrameThreeClick()"></fdp-slide-tile-frame>
 </fdp-slide-tile>
 ```
 
 ### Property Binding
 
+Has same properties as BaseTile with the following additional properties.
+
 #### `delay: number`
 Number of millisecond delay between next frame.
+
+---
+
+## SlideTileFrame
+
+### Example
+
+See SlideTile example above.
+
+### Property Bindings
+
+#### `title: string`
+
+Title displayed in slide tile frame.
+
+#### `subtitle: string`
+
+Subtitle displayed in slide tile frame.
+
+#### `footer: string`
+
+Footer text displayed in slide tile frame.
+
+### Event Bindings
+
+#### `frameClick`
+
+Event emitted on click of frame.
 
 ---
 
