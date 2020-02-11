@@ -174,6 +174,10 @@ Subtitle displayed in slide tile frame.
 
 Footer text displayed in slide tile frame.
 
+#### `image: string`
+
+URL of image to display in background.
+
 ### Event Bindings
 
 #### `frameClick`
@@ -191,7 +195,6 @@ Event emitted on click of frame.
 ---
 
 ## Notes
-* Need "Basic" tile from which we can extend to more complex tiles like "KPI Tile" and "Carousel Tile"
-* Create separate doc for TileGrid
+
 
 
