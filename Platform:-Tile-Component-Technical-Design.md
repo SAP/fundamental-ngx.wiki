@@ -93,6 +93,18 @@ Tile content can be split into two columns using the `fdp-tile-column` component
 
 ---
 
+## FeedTile
+
+---
+
+## SlideTile
+
+---
+
+## KPITile
+
+---
+
 ## Notes
 * Need "Basic" tile from which we can extend to more complex tiles like "KPI Tile" and "Carousel Tile"
 * Create separate doc for TileGrid
