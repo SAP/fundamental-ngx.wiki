@@ -6,8 +6,6 @@
 * The label specifies the default action and the expand icon opens a menu that list the available actions.
 * The split button provides a quick and compact way for users to initiate a default action, or choose another action. 
 
-
-
 ## Design
 
 ```html
@@ -16,12 +14,13 @@
     [menu]="menuList"
     [(isOpen)]="true|false"
     [compact]="true|false"
-    [glyph]="'slim-arrow-down'"// any image icon
+    [glyph]="'sap-icon--slim-arrow-down'"// any image icon
     [disabled]="true|false"// by default false
     [fdType]="standard|positive|medium|negative"
     [options]="emphasized|light|default"
-    [primaryButtonTitle]="title of first button"
-    [secondaryButtonTitle]="title of second button"
+    [groupLabel]="button group"
+    [primaryButtonLabel]="first button"
+    [secondaryButtonLabel]="second button"
     (primaryButtonClicked)="primaryButtonClicked()"
     (secondaryButtonClicked)="secondaryButtonClicked()"
     (isOpenChange)="onPopoverChange()">
@@ -40,7 +39,7 @@ Is button in compact mode or not.
 
 #### `glyph: string`
 
-The name of icon to display for secondary button. Default is 'slim-arrow-down'.
+The name of icon to display for secondary button. Default is 'sap-icon--slim-arrow-down'.
 
 #### `disabled :boolean`
 To disable the split button.
@@ -51,11 +50,11 @@ Decides the type of split button. Applies to both first and second button/button
 #### `options: string`
 Decides the options for split button. Applies to both first and second button/button with icon.
 
-#### `primaryButtonTitle: string`
-Title of the fist button.
+#### `primaryButtonLabel: string`
+Label of the first button.
 
-#### `secondaryButtonTitle: string`
-Title of second button.
+#### `secondaryButtonLabel: string`
+Label of second button.
 
 #### `menu: string`
 Reference to menu which will be controlled by the split button.
@@ -65,7 +64,7 @@ Reference to menu which will be controlled by the split button.
 ### Event Bindings
 
 #### `primaryButtonClicked``
-Event triggered on click of firt button.
+Event triggered on click of first button.
 
 #### `secondaryButtonClicked`
 Event triggered on click of second button.
@@ -90,17 +89,18 @@ N/A
 ---
 
 
-### Related Modules
+### Template
 
-
-### Additional Notes
-
----
-### Components used in it
-* fdp-popover-> to display the popover on click of menu icon
-* fdp-menu-> can be used by the customer to insert a list of menu items.
-
---
+```html
+<div class="fd-button-split fd-has-margin-right-small" role="group" aria-label="{{groupLabel}}">
+  <button class="fd-button"
+    (click)="onPrimaryButtonClick()">{{primaryButtonLabel}}</button>
+  <button class="fd-button"
+    [menuTriggerFor]="menu"
+    (click)="onSecondaryButtonClick()"
+    aria-label="{{secondaryButtonLabel}}"></button>
+</div>
+```
 
 ## Notes
        
