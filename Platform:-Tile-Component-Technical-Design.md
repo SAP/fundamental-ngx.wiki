@@ -188,6 +188,51 @@ Event emitted on click of frame.
 
 ## FeedTile
 
+### Example
+
+```html
+<fdp-feed-tile
+  [width]="4"
+  [title]="Feed Title"
+  [subtitle]="Subtitle"
+  [counter]="21"
+  (tileClick)="onTileClick()">
+  <fdp-tile-body>Body content.</fdp-tile-body>
+  <fdp-tile-footer>footer content</fdp-tile-footer>
+</fdp-feed-tile>
+```
+### Property Bindings
+
+Has same properties as BaseTile with the following additional properties.
+
+#### `title: String`
+
+Title of the tile.
+
+#### `subtitle: String`
+
+Subtitle of the tile.
+
+#### `counter: number`
+
+Counter which is displayed in the tile.
+
+### Event Binding
+
+#### `tileClick`
+
+Event emitted when tile is clicked.
+
+### Projected Content
+
+#### `fdp-tile-body`
+
+Any content within the `fdp-tile-body` element will be projected into the body of the tile.
+
+#### `fdp-tile-footer`
+
+Any content in the `fdp-tile-footer` element will be projected into the tile footer.
+
 ---
 
 ## KPITile
