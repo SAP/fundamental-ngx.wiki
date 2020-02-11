@@ -21,6 +21,7 @@
 * [MegaMenu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Mega-Menu-component-Technical-Design)
 * [Menu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design)
 * [Menu/Menu Trigger*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Menu-Trigger-Component-Technical-Design)
+* [Menu Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Button-Component-Technical-Design)
 * [Modal](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Modal-Technical-Design)
 * [Popover](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Popover-Technical-Design)
 * [Search Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchInput-Technical-Design)
