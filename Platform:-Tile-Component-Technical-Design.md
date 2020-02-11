@@ -72,6 +72,12 @@ Sets the minimum width of tile to specified number of grid units. Minimum value 
 
 Sets the maximum width of tile to specified number of grid units. Minimum value of "2", maximum value of "5"
 
+### Event Binding
+
+### `tileClick`
+
+Event emitted when tile is clicked.
+
 ### Projected Content
 
 #### Body
@@ -90,6 +96,25 @@ Tile content can be split into two columns using the `fdp-tile-column` component
 ---
 
 ## LaunchTile
+
+### Example
+
+```html
+<fdp-launch-tile [title]="Launch Tile" [subtitle]="Subtitle" (tileClick)="onTileClick()">
+  <fdp-tile-body>Body content.</fdp-tile-body>
+  <fdp-tile-footer>footer content</fdp-tile-footer>
+</fdp-launch-tile>
+```
+
+### Projected Content
+
+#### `fdp-tile-body`
+
+Content of tile body.
+
+#### `fdp-tile-footer`
+
+Content of tile footer.
 
 ---
 
