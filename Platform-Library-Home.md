@@ -29,7 +29,7 @@
 * [Shellbar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Shellbar-Component-Technical-Design)
 * [Split Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Split-Button-Component-V1.0-Technical-Design)
 * [Status Label*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Status-Label-Component-Technical-Design)
-* [Table](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Datatable-Technical-Design)
+* [Table*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Datatable-Technical-Design)
 * [Tabs](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tabs-Component-Technical-Design)
 * [Text Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Text-Input-Component-Technical-Design)
 * [Text Area](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Textarea-Component-Technical-Design)
