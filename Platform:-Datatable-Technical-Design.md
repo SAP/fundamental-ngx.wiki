@@ -104,7 +104,7 @@ As already mentioned above the internal implementation is going to be based on c
 * Groupping Column 
 * Pivotal Columns
 
-Each column have two main parts: _Header_ and _Body_. Default implementations should be capable extract a value with current context and interpolate it to the body area. 
+Each column have two main parts: _Header_ and _Body_. Default implementations should be capable extract a value from current context and interpolate it to the body area. 
 
 ```html
    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
