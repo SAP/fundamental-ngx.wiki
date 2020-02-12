@@ -53,7 +53,7 @@ To create simple table that is interpolating read only values we can use somethi
 
 **Bindings:**
 
- * _datasource_: Provides states and component model. DT datasource should look like this
+ * _datasource_ : Provides states and component model. DT datasource should look like this
 
 ```ts
   type FdpDataTableDataSource<T> = DataTableDataSource<T> | T[];
@@ -77,7 +77,7 @@ Extends above DT to show selection column
 
 **Bindings:**
 
- * _ showSelectionColumn_ : Turns on/off selection mode. This bindings goes side by side with the selection mode that can be set. Default implementaiton should set `none`
+ * _showSelectionColumn_ : Turns on/off selection mode. This bindings goes side by side with the selection mode that can be set. Default implementaiton should set `none`
 
 ```html
 <fdp-datatable  [datasource]="users" [showSelectionColumn]="true" [selectionMode]='single'>
