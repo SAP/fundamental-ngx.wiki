@@ -153,6 +153,7 @@ Just like it's mentioned in `DataSource` document above, it should be possible t
 
 **Bindings:**
   * _entityClass_: Name of the entity for which DataProvider will be loaded.
+    * additionaly we could set a `[entityClassPredicate]="map with key values"` to set additional query parameters
 
 
 
