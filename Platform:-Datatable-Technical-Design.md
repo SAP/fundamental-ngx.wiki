@@ -90,7 +90,7 @@ Extends above DT to show selection column
    _types are self explenatory_
 
 
-## 3. Simple table with different fdp-dt-column properties
+## 3. Simple table with different fdp-dt-column options
 
 ```html
  <fdp-dt-column key="firstName" 
