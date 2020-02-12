@@ -267,6 +267,9 @@ As you can see the column content is wrapped with `renderingTemplate` which we c
 </ng-template>
 ```
 
+Composition of above components always starts from Table -> TableWrapper -> TableBody (also header, footer) -> TableRow -> TableColumn -> TableCell.
+
+
 
 
 
