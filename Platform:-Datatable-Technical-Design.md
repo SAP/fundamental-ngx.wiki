@@ -135,13 +135,57 @@ To create expandable detail row you provide one single template `fdp-dt-detail-c
 
 
 
+## 5. Data based on dataType 
+
+Just like it's mentioned in `DataSource` document above, it should be possible to also initialize data based on the domain class type. On the application level we register different providers based on TYPE and datatable internally look up the registery retrieve right DataSource and initialize dataSource internally.
+
+
+
+```HTML
+<fdp-datatable  [entityClass]="'User'" >
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column2>
+</fdp-datatable>
+``` 
 
 
 **Bindings:**
+  * _entityClass_: Name of the entity for which DataProvider will be loaded.
 
- * _datasource_ : Provides states and component model. DT datasource should look like this
 
 
+## 6. Set initial sorting Key and sorting order on table level 
+
+Just like it's mentioned in `DataSource` document above, it should be possible to also initialize data based on the domain class type. On the application level we register different providers based on TYPE and datatable internally look up the registery retrieve right DataSource and initialize dataSource internally.
+
+
+
+```HTML
+<fdp-datatable  [entityClass]="'User'" initialSortKey="firstName" initialSortOrder="descending">
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column2>
+</fdp-datatable>
+``` 
+
+
+**Bindings:**
+  * _initialSortKey_: What column is used as first for the sorting 
+  * _initialSortOrder_: Allow to change sorting direction
+
+Both datatable as well as column should allow to pass additional styling classes so DT can be stylable on every level.
+
+  * _pageSize_: Used for paging to set initial page size
+  * _displayRowSize_: When virtual scrolling is used sets visible scrolling limit. 
+
+
+
+
+
+***
 
 
 ## Datatable internal design
@@ -317,6 +361,11 @@ As you can see the column content is wrapped with `renderingTemplate` which we c
 ```
 
 Composition of above components always starts from Table -> TableWrapper -> TableBody (also header, footer) -> TableRow -> TableColumn -> TableCell.
+
+In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
+
+![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
+
 
 
 
