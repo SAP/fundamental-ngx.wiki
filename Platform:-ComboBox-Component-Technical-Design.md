@@ -87,9 +87,9 @@ The combobox component should be able to be bound to an Angular form control ele
 
 Event triggered on selection of item.
 
-
 ### Projected Content
 
+The component should allow for an `ng-template` to be inserted for customization of typeahead item display.
 
 
 
