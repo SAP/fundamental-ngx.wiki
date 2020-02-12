@@ -182,8 +182,27 @@ Both datatable as well as column should allow to pass additional styling classes
   * _displayRowSize_: When virtual scrolling is used sets visible scrolling limit. 
 
 
+**Evemts:**
+ * _onRowClick_: Based on selection mode it triggers event for the rows selected
+ * _onRowSelectionChange_: When multi or single selection mode is enabled it will trigger event when checkbox o  radio buttons is selected
+* _onCellChange_: When cell body selection changes we fire event
+* _onHeaderSelection_: When cell header selection changes we fire event
 
 
+
+## 7. Tree table
+
+`more coming...`
+
+
+
+
+
+***
+
+**Notes :** My original implementation of the data table had all the features build in include, all the different columsn, support for tree table, Pivotal (analytical) layouts, but what if each if these feature will be implemented by set of **directives**. 
+
+I think it should be possible to add directive conditionaly and apply different set of behavior. 
 
 ***
 
