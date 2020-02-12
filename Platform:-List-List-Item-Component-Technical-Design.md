@@ -77,7 +77,6 @@ A list can optionally bind a datasource from which it can get item data.
         <fdp-list-item-action><fdp-button>Delete</fdp-button></fdp-list-item-action>
     </fdp-byline-list-item>
 </fdp-list>
-```
 
 <!-- List with a datasource -->
 
@@ -91,6 +90,7 @@ A list can optionally bind a datasource from which it can get item data.
        </fdp-byline-list-item>
     </ng-template>
 </fdp-list>
+```
 ---
 
 ## List Component
