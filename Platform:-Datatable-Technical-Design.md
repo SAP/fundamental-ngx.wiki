@@ -133,7 +133,7 @@ Or each of these areas should support templating so on the application can provi
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-4.0.png)
 
-Data are render column by column, header -> body. Depending if selection needs to be supported selection column is rendered as first one. 
+Data are rendered column by column, header -> body. Depending if selection needs to be supported selection column is rendered as first one. 
 
 ### Detail row Column
 
