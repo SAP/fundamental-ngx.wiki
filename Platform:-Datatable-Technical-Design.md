@@ -2,10 +2,283 @@
 
 ## Summary
 
+Datatable **(DT)** implements data grid that is used to render tabular-like data. 
+
+Existing `@fundamental-ngx/core` datatable implementation is based on plain HTML `table` with set of directives which is good buliding block to build more advanced structure to support enterprise use-cases but it does not provides enterprise grade functionality.
+
+This documents focuses not only on the **component signature** but also on the **design principles** centered around this complex component. 
+
+DT Implementation is giong to be centered **around columns** which is completly different concept than any other implementations such as PrimeNG or Angular Material. Treating everything as column gives us great way to render any kinds DT of structure.
+
+Existing `core`  [implementation](https://sap.github.io/fundamental-ngx/#/core/table) might looks like this:
+
+```HTML
+<table fd-table>
+    <thead fd-table-header>
+        <tr fd-table-row>
+            <th fd-table-cell fdColumnSortable [sortDir]="column1SortDir" (click)="sortColumn1()">Column 1</th>
+            <th fd-table-cell>Column 2</th>
+            <th fd-table-cell>Column 3</th>
+            <th fd-table-cell fdColumnSortable [sortDir]="dateSortDir" (click)="sortDate()">Date</th>
+            <th fd-table-cell>Type</th>
+        </tr>
+    </thead>
+    <tbody fd-table-body>
+        <tr *ngFor="let row of tableRows" fd-table-row>
+            <td fd-table-cell class="fd-has-font-weight-semi"><a href="#">{{row.column1}}</a></td>
+            <td fd-table-cell>{{row.column2}}</td>
+            <td fd-table-cell>{{row.column3}}</td>
+            <td fd-table-cell>{{row.date}}</td>
+            <td fd-table-cell><fd-icon [glyph]="row.type"></fd-icon></td>
+        </tr>
+    </tbody>
+</table>
+```
+
+`Platform` implementation consists from set of high-order components which makes the composition easy even for more complex use cases. Since datatable needs to work also with large datasets we also need to introduce concept called [DataSource](https://github.com/SAP/fundamental-ngx/wiki/Data-Components-Standard-for-Enterprise-scale) to be able to manage large set of data.
 
 
-## Example
+## 1. Simple table
 
-## Property Bindings
+To create simple table that is interpolating read only values we can use something like this. 
 
-## Event Bindings
+```HTML
+<fdp-datatable  [datasource]="users" >
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column2>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column2>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column2>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column2>
+</fdp-datatable>
+``` 
+
+**Bindings:**
+
+ * _datasource_: Provides states and component model. DT datasource should look like this
+
+```ts
+  type FdpDataTableDataSource<T> = DataTableDataSource<T> | T[];
+```
+It should be able to work both with array and specific datasource implementations. 
+
+
+
+## 2. Simple table with selection column
+
+Extends above DT to show selection column
+
+```HTML
+<fdp-datatable  [datasource]="users" [showSelectionColumn]="true">
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column2>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column2>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column2>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column2>
+</fdp-datatable>
+``` 
+
+**Bindings:**
+
+ * _ showSelectionColumn_ : Turns on/off selection mode. This bindings goes side by side with the selection mode that can be set. Default implementaiton should set `none`
+
+```html
+<fdp-datatable  [datasource]="users" [showSelectionColumn]="true" [selectionMode]='single'>
+```
+
+ * _selectionMode_: Sets selection mode characteristics for the datatable. posible values are:   
+   ```ts
+       export type SelectionMode = 'multi' | 'single' | 'cell' | 'none';   
+   ```
+   _types are self explenatory_
+
+
+
+
+... more to come
+
+
+## Datatable internal design
+
+As already mentioned above the internal implementation is going to be based on columns. What does it means for us is to have differents set of column's type implementations that we can plugin to enable different behaviors. Different types of column could be:
+* SingleSelection Column
+* MultiSelection Column
+* Detail Row Colum
+* Groupping Column 
+* Pivotal Columns
+
+Each column have two main parts: _Header_ and _Body_. Default implementations should be capable extract a value with current context and interpolate it to the body area. 
+
+```html
+   <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+```
+ 
+ * _key_:  maps to Object field name
+
+Or each of these areas should support templating so on the application can provide its own content:
+
+
+```html
+   <fdp-dt-column key="firstName" label="First Name" > 
+     <ng-template #body let-colum let-item="rowData">
+          <span class="fancyCell">       
+              {{item.firstName}}
+          </span>
+        </ng-template>
+    </fdp-dt-column>
+```
+
+   * _item(rowData)_:  Current Object rendered for a row
+   * _column_:  Should refer to current column instance 
+
+
+### Regular Column
+
+![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-4.0.png)
+
+Data are render column by column, header -> body. Depending if selection needs to be supported selection column is rendered as first one. 
+
+### Detail row Column
+
+![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-2.0.png)
+
+Details column provides expandable functionality and render one column across whole datatable. 
+
+### Pivotal row column
+
+![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-3.0.png)
+
+Since pivot is nothing else than connected directional graph with 1 root and the edges are implemented by columns with variable column span pivotal structure should provide this functionality
+
+
+#### High level component structure
+
+Following above DT signature, where we defined `<fdp-datatable> tag followed column definition `<fdp-dt-column>`, the datatable will have 3 main parts:
+* TableWrapper Component
+* Datatable Component
+* DT Column component(s)
+
+**TableWrapper** is responsible for laying out header, data(rows), footer. This wrapper implements virtual scrolling as well as pagging functionality. 
+
+```html
+<fdp-dt-wrapper #dtWrapper>
+    <ng-template #headingArea>
+        <ng-content select="fdp-dt-header"></ng-content>
+    </ng-template>
+
+    <ng-template #headerRows let-colsToRender >
+        <ng-container *ngTemplateOutlet="header; context:{$implicit: colsToRender }">
+        </ng-container>
+    </ng-template>
+
+    <ng-template #bodyRows let-colsToRender>
+       <ng-container *ngTemplateOutlet="body; context:{$implicit: colsToRender}"></ng-container>
+    </ng-template>
+</fdp--dt-wrapper>
+```
+
+This is something that defines main table structure inside `fdp-datatable` html template. Wrappers uses `ng-template` to layout the main sections of the components. When rendering each row:
+
+```html
+  <ng-container *ngTemplateOutlet="body; context:{$implicit: colsToRender}"></ng-container>
+```
+
+the **body** TemplateOutlet iterates thru columns and iterates each one by one from 1st to last. The body rendering part could look like this:
+
+```html
+
+<ng-template #body let-colsToRender>
+
+    <tbody>
+    <ng-template ngFor let-rowData [ngForOf]="dataToRender" let-even="even" let-odd="odd"
+                 let-rowIndex="index" [ngForTrackBy]="rowTrackBy">
+        <ng-container *ngTemplateOutlet="rowTemplate; context:{$implicit: rowData, even:even,
+                                          odd:odd, rowIndex:rowIndex, colsToRender:colsToRender}">
+        </ng-container>      
+    </ng-template>
+    </tbody>
+</ng-template>
+
+
+<ng-template #rowTemplate let-rowData let-even="event" let-odd="odd" let-rowIndex="rowIndex"
+             let-nestingLevel="nestingLevel" let-colsToRender="colsToRender">
+
+
+    <tr #rowElement (click)="handleRowClickIfEnabled($event, rowData)">
+        <ng-template ngFor let-col [ngForOf]="colsToRender" let-colIndex="index">
+
+            <ng-container *ngTemplateOutlet="col.rendererTemplate;
+                    context:{$implicit: false, data:rowData, rowIndex:rowIndex,columnIndex: colIndex}">
+            </ng-container>
+        </ng-template>
+    </tr>
+</ng-template>
+``` 
+
+The important part to note we are using the same provent technique that is also used for the Form Layout, where the html template is wrapped with `ng-template` to prevent unwanted rendering. 
+
+The column template definition looks like this:
+
+```html
+<ng-template #renderingTemplate let-column="column" let-dataToRender="data"
+             let-localColumnIndex="localColumnIndex"
+             let-columnIndex="columnIndex"
+             let-rowIndex="rowIndex">
+
+    <ng-template *ngIf="isHeader" [ngTemplateOutlet]="colHeader"
+                 [ngTemplateOutletContext]="{$implicit....}">
+    </ng-template>
+
+    <ng-template *ngIf="!isHeader" [ngTemplateOutlet]="colBody"
+                 [ngTemplateOutletContext]="{$implicit: co...">
+    </ng-template>
+</ng-template>
+``` 
+
+As you can see the column content is wrapped with `renderingTemplate` which we call when iterating over the columns. as you can see in above example.  Then the main content of the column might look like this:
+
+```html
+<ng-template #colBody let-data="data" let-rowIndex="rowIndex">
+
+    <td #cell (click)="dt.onCellSelectionChange(cell, this, data)"    >
+
+         ....
+        <ng-container *ngTemplateOutlet="bodyCell">
+        </ng-container>
+        ...
+    </td>
+</ng-template>
+
+
+<ng-template #bodyCell let-data="data" let-rowIndex="rowIndex">
+       <!--
+           when no template is used use our FieldPath to access the object value based on the
+           key binding and interporate result
+        -->
+        <span class="dt-col-cell-data" *ngIf="!bodyTemplate">
+            {{dt.getValue(data, key)}}
+        </span>
+
+    <!--
+        In case application wants to provide their own cell component they use
+        #body ng-template to do so.
+    -->
+    <span class="dt-col-cell-data" *ngIf="bodyTemplate">
+            <ng-container *ngTemplateOutlet="bodyTemplate;
+            context: {$implicit: this, rowData: data, rowIndex: rowIndex}"></ng-container>
+        </span>
+</ng-template>
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
