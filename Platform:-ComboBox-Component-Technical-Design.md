@@ -29,9 +29,15 @@ The signature will be similar to  `core` combobox with a few adjustments to alig
 
 ```html
 <fdp-combobox [(ngModel)]="searchTermOne"
-             [dataSource]="addresses"
-             [placeholder]="'Type some text...'"
-             [maxHeight]="'250px'">
+    [dataSource]="addresses"
+    [placeholder]="'Type some text...'"
+    [maxHeight]="'250px'">
+</fdp-combobox>
+
+<fdp-combobox [dataSource]="addresses"
+    [placeholder]="'Type some text...'"
+    [maxHeight]="'250px'"
+    (select)="onSelect($event)">
 </fdp-combobox>
 ```
 
@@ -39,12 +45,10 @@ We need also support several `ng-template` to be able to modify rendered items
 
 ```html
 <fdp-combobox [(ngModel)]="searchTermOne"
-             [dataSource]="addresses"
-             [placeholder]="'Type some text...'"
-             [maxHeight]="'250px'">
-
+    [dataSource]="addresses"
+    [placeholder]="'Type some text...'"
+    [maxHeight]="'250px'">
    <ng-template #sugessionItem let-item let-index="index">
-
         <div class="fd-template-container-div">
             <fd-icon [glyph]="item.icon" size="l" class="fd-template-icon"></fd-icon>
             <span>{{item.name}}</span>
@@ -54,6 +58,37 @@ We need also support several `ng-template` to be able to modify rendered items
 ```
 
 Since its form components then it needs to also provide `id`.
+
+## Design
+
+### Property Bindings
+
+#### `dataSource: DataSource | [string] | Observable<[string]>`
+
+Can be a datasource, string array, or observable which returns a string array.
+
+#### `placeholder: string`
+
+Placeholder text for input field.
+
+#### `maxHeight: string`
+
+The CSS dimension string which sets the maxHeight of the dropdown component of the typeahead option list.
+
+### Two-Way Bindings
+
+#### `ngModel`
+
+The combobox component should be able to be bound to an Angular form control element via the ngModel directive.
+
+### Event Bindings
+
+#### `select`
+
+Event triggered on selection of item.
+
+
+### Projected Content
 
 
 
