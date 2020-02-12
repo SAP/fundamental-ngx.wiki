@@ -8,7 +8,7 @@ Existing `@fundamental-ngx/core` datatable implementation is based on plain HTML
 
 This documents focuses not only on the **component signature** but also on the **design principles** centered around this complex component. 
 
-DT Implementation is giong to be centered **around columns** which is completly different concept than any other implementations such as PrimeNG or Angular Material. Treating everything as column gives us great way to render any kinds DT of structure.
+DT Implementation is giong to be centered **around columns** which is completly different concept than any other implementations such as PrimeNG or Angular Material. Treating everything as column gives us great way to render any kinds features.
 
 Existing `core`  [implementation](https://sap.github.io/fundamental-ngx/#/core/table) might looks like this:
 
