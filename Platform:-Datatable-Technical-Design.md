@@ -44,10 +44,10 @@ To create simple table that is interpolating read only values we can use somethi
 
 ```HTML
 <fdp-datatable  [datasource]="users" >
-    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column2>
-    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column2>
-    <fdp-dt-column key="department" label="Department" > </fdp-dt-column2>
-    <fdp-dt-column key="email" label="Email" > </fdp-dt-column2>
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column>
 </fdp-datatable>
 ``` 
 
@@ -68,10 +68,10 @@ Extends above DT to show selection column
 
 ```HTML
 <fdp-datatable  [datasource]="users" [showSelectionColumn]="true">
-    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column2>
-    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column2>
-    <fdp-dt-column key="department" label="Department" > </fdp-dt-column2>
-    <fdp-dt-column key="email" label="Email" > </fdp-dt-column2>
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column>
 </fdp-datatable>
 ``` 
 
@@ -112,6 +112,34 @@ Extends above DT to show selection column
   * _sortOrdering_:  Sorting direction
   * _isDraggable_:  Main column header if we allow dragging by showing dragging handle
  
+
+
+## 4. Detail row
+
+To create expandable detail row you provide one single template `fdp-dt-detail-column` that based on current column it can render different content
+
+```HTML
+<fdp-datatable  [datasource]="users" >
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column2>
+
+    <fdp-dt-detail-column >
+        <ng-template #body let-colum let-item="rowData">
+              ....
+        </ng-template>
+    </fdp-dt-detail-column>
+</fdp-datatable>
+``` 
+
+
+
+
+
+**Bindings:**
+
+ * _datasource_ : Provides states and component model. DT datasource should look like this
 
 
 
