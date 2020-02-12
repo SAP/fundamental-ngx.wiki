@@ -63,7 +63,7 @@ Since its form components then it needs to also provide `id`.
 
 ### Property Bindings
 
-#### `dataSource: DataSource | [string] | Observable<[string]>`
+#### `dataSource: AutoCompleteDataSource | [string] | Observable<[string]>`
 
 Can be a datasource, string array, or observable which returns a string array.
 
