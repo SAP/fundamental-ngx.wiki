@@ -90,9 +90,30 @@ Extends above DT to show selection column
    _types are self explenatory_
 
 
+## 3. Simple table with selection supporting different properties
+
+```hthml
+ <fdp-dt-column key="firstName" 
+                label="First Name" 
+                align="left" 
+                isVisible="false" 
+                sortable="true" 
+                sortOrdering="descending" 
+                isDraggable="true" 
+   > </fdp-dt-column2>
+```
+
+**Bindings:**
+  * _key_: What field name to read from the given object
+  * _label_: Column header label or we can use Or you can use `headerTemplate` to define your own template
+  * _align_: Cell alignment. It inserts regular align attribute to the table cell
+  * _isVisible_:  If false applies a class style that hides the column
+  * _sortable_:  Marks column as sortable which means sorting icon is added to the header with special sorting handling
+  * _sortOrdering_:  Sorting direction
+  * _isDraggable_:  Main column header if we allow dragging by showing dragging handle
+ 
 
 
-... more to come
 
 
 ## Datatable internal design
