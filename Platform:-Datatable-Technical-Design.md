@@ -200,7 +200,7 @@ Both datatable as well as column should allow to pass additional styling classes
 
 ***
 
-**Notes :** My original implementation of the data table had all the features build in include, all the different columsn, support for tree table, Pivotal (analytical) layouts, but what if each if these feature will be implemented by set of **directives**. 
+**Notes :** My original implementation of the data table had all the features built-in, all the different columns, support for tree table, Pivotal (analytical) layouts, but what if each of these features will be implemented by set of **directives**. 
 
 I think it should be possible to add directive conditionaly and apply different set of behavior. 
 
