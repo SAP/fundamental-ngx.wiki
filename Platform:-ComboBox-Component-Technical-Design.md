@@ -1,5 +1,10 @@
-Autocomplete-like component that provides Typeahead fundanality needs to support varienty of input types such as Array, Observable or DataSource. 
+# Combobox
 
+## Summary
+
+The combobox is a selection input for selecting a value from a very large set of options. It is often connected to some backend service. It has a "typeahead" feature which enables to user to pair down the set of options based on keyword input.
+
+Autocomplete-like component that provides Typeahead functionality needs to support variety of input types such as Array, Observable or DataSource. 
 
 **Arrays**
 
@@ -8,13 +13,16 @@ Array is pretty much clear as `core` component already works with `[]` but what 
 
 **Observable**
 
-Reactive stream that can emits data array everytime the array changes. This is usually output type from a HTTP requests. 
+Reactive stream that can emits data array every time the array changes. This is usually output type from a HTTP requests. 
 
 
 **DataSource**
 
-A need for the `DataSource` I have already described in this document [Enterprise Data](https://github.com/SAP/fundamental-ngx/wiki/Data-Components-Standard-for-Enterprise-scale) where I tried to stress how important is to be able to connect directly to your data espetially if we are working with tousands or milions of records. 
+A need for the `DataSource` I have already described in this document [Enterprise Data](https://github.com/SAP/fundamental-ngx/wiki/Data-Components-Standard-for-Enterprise-scale) where I tried to stress how important is to be able to connect directly to your data especially if we are working with thousands or millions of records. 
 On this level we will create a new interface similar to the one used by cdk datatable, to define several abstract methods that a specific component implementation needs to extend in order to unify a way how we work with a data. 
+
+
+## Example
 
 The signature will be similar to  `core` combobox with a few adjustments to align inputs naming with similar components (`select`).
 
@@ -46,6 +54,7 @@ We need also support several `ng-template` to be able to modify rendered items
 ```
 
 Since its form components then it needs to also provide `id`.
+
 
 
 
