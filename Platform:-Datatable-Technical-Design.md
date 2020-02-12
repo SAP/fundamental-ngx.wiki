@@ -159,7 +159,6 @@ Just like it's mentioned in `DataSource` document above, it should be possible t
 
 ## 6. Set initial sorting Key and sorting order on table level 
 
-Just like it's mentioned in `DataSource` document above, it should be possible to also initialize data based on the domain class type. On the application level we register different providers based on TYPE and datatable internally look up the registery retrieve right DataSource and initialize dataSource internally.
 
 
 
