@@ -90,17 +90,17 @@ Extends above DT to show selection column
    _types are self explenatory_
 
 
-## 3. Simple table with selection supporting different properties
+## 3. Simple table with different fdp-dt-column properties
 
-```hthml
+```html
  <fdp-dt-column key="firstName" 
                 label="First Name" 
                 align="left" 
                 isVisible="false" 
                 sortable="true" 
                 sortOrdering="descending" 
-                isDraggable="true" 
-   > </fdp-dt-column2>
+                isDraggable="true"> 
+</fdp-dt-column>
 ```
 
 **Bindings:**
