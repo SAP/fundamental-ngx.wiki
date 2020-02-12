@@ -150,7 +150,7 @@ Since pivot is nothing else than connected directional graph with 1 root and the
 
 #### High level component structure
 
-Following above DT signature, where we defined `<fdp-datatable> tag followed column definition `<fdp-dt-column>`, the datatable will have 3 main parts:
+Following above DT signature, where we defined `<fdp-datatable>` tag followed column definition `<fdp-dt-column>`, the datatable will have 3 main parts:
 * TableWrapper Component
 * Datatable Component
 * DT Column component(s)
