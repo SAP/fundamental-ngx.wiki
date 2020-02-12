@@ -4,6 +4,8 @@
 
 A List is a group of related items. The List can be for display only or can allow selection of items or it can include item actions.
 
+A list can optionally bind a datasource from which it can get item data.
+
 ## Example
 
 ```html
@@ -77,6 +79,18 @@ A List is a group of related items. The List can be for display only or can allo
 </fdp-list>
 ```
 
+<!-- List with a datasource -->
+
+<fdp-list [datasource]="users">
+    <fdp-list-group-header>Users</fdp-list-group-header>
+    <ng-template #userTemplate let-item="item">
+       <fdp-byline-list-item>
+            <fdp-list-item-title>{{item.name}}</fdp-list-item-title>
+            <fdp-list-item-byline>{{item.email}}</fdp-list-item-byline>
+            <fdp-list-item-action><fdp-button>Send Note</fdp-button></fdp-list-item-action>
+       </fdp-byline-list-item>
+    </ng-template>
+</fdp-list>
 ---
 
 ## List Component
@@ -90,6 +104,10 @@ Sets whether or not to show item borders.
 #### `isSelectable: boolean`
 
 Sets whether or not the list will be selectable. If `true` then all contained list items will have a checkbox element, and the element will emit a `itemSelectChange` event upon user interaction.
+
+### `datasource: DataSource | [any] | Observable<[any]>
+
+A datasource, string array, or observable which returns a string array.
 
 ### Events
 
