@@ -174,7 +174,7 @@ Following above DT signature, where we defined `<fdp-datatable>` tag followed co
 </fdp--dt-wrapper>
 ```
 
-This is something that defines main table structure inside `fdp-datatable` html template. Wrappers uses `ng-template` to layout the main sections of the components. When rendering each row:
+This goes to the main `fdp-datatable.component.ts` html template. Wrapper uses `ng-template` to layout the main sections of the components. When rendering each row:
 
 ```html
   <ng-container *ngTemplateOutlet="body; context:{$implicit: colsToRender}"></ng-container>
