@@ -1,5 +1,7 @@
 # Datatable
 
+![Datatable](https://imgur.com/me8b1kj)
+
 ## Summary
 
 Datatable **(DT)** implements data grid that is used to render tabular-like data. 
@@ -355,6 +357,7 @@ Or each of these areas should support templating so on the application can provi
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-4.0.png)
 
+
 Data are rendered column by column, header -> body. Depending if selection needs to be supported selection column is rendered as first one. 
 
 ### Detail row Column
@@ -494,6 +497,20 @@ Composition of above components always starts from Table -> TableWrapper -> Tabl
 In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
