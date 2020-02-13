@@ -10,11 +10,10 @@
 2. Go to the docs folder of the example component you are in.
 3. Go to the array of Example Files
 4. Import all files using import * as nameUsedInExampleFile from '!raw-loader!./pathToFile
-**5. Make sure the secondary files and tertiary .ts files are placed in the order below**
-
+**5. Make sure the secondary files and tertiary .ts files are placed in the order below** (* NEW - Remove)
 ## Possibilities
 
-### Only HTML document is displayed and it has its own ts file
+### Only HTML document is displayed and it has its own ts file, (*NEW if there is anything in TS file instead of empty file)
 ```
 {
 language: 'html'
@@ -25,6 +24,8 @@ typescriptFileCode: nameOfExampleTs
 scssFileCode: nameOfExampleScss //if applicable
 }
 ```
+
+
 ### 2. Only HTML document is displayed and it shares a TS file
 ```
 {
@@ -37,18 +38,28 @@ typescriptFileCode: nameOfExampleTs
 scssFileCode: nameOfExampleScss
 }
 ```
+### 2 NEW. Only HTML Document is displayed and TS file is empty and there is not need to put it inside stackblitz (empty ts file will be created automatically)
+```
+{
+language: 'html'
+fileName: 'name-of-file-example'
+code: nameOfExampleHtml
+scssFileCode: nameOfExampleScss //If needed
+}
+```
+
 ### 3. HTML and typescript are displayed
 ```
 {
 language: 'html'
 fileName: 'name-of-file-example'
 code: nameOfExampleHtml
-scssFileCode: nameOfExampleScss
+scssFileCode: nameOfExampleScss //IF needed
 },
 {
 language: 'typescript'
-component: 'nameOfComponentInTsFile'
-fileName: nameOfTsFile-example
+component: 'NameOfComponentInTsFile'
+fileName: name-of-file-example
 code: nameOfExampleTs
 }
 ```
@@ -86,4 +97,38 @@ code: nameOfExampleTs,
 fileName: ‘main-typescript-example',
 component: 'MainComponent'
 }
+```
+
+### 4 NEW - When there is more than 1 typescript file
+
+```
+{
+language: ‘html’
+fileName: ‘name-of-file-example’
+code: codeOfHtml
+scssFileCode: nameOfExampleScss //if applicable
+},
+{
+language: 'typescript',
+code: codeOfMainExampleTs,
+fileName: ‘main-typescript-example',
+component: 'MainComponent',
+main: true
+},
+{
+language: 'typescript',
+code: codeOfThirdExampleTs,
+name: 'Name Displayed On site',
+fileName: 'second-example',
+component: 'nameOfSecondComponent',
+entryComponent: true // IF needed (false by default)
+},
+{
+language: 'typescript',
+code: codeOfThirdExampleTs,
+name: ‘Name Displayed On site',
+fileName: 'third—example',
+component: 'nameOfThirdComponent'
+entryComponent: true // IF needed (false by default)
+},
 ```
