@@ -207,14 +207,13 @@ Both datatable as well as column should allow to pass additional styling classes
 ## 7. Tree table
 
 Three table will let us to display data in hierarchical order so we can navigate thru them. To do that DT needs to be 
-pretty generic in terms how we do this. There are two way how to go around it:
+pretty generic in terms how we do this. There are two ways how to go around it:
 
 1)  Use one of the column for tree control. We have also build pretty flexible tree control that can be applied over
 any component that requires this outline-like functionality
 
 
-2) Treat this like single, multi selection column which we insert automatically. For this option I dont really want to
- as we want to keep DT light as possible.  
+2) Treat this like single, multi selection column to insert it automatically. 
 
 
 
@@ -234,11 +233,11 @@ any component that requires this outline-like functionality
 </fdp-datatable>
 ```
 
-By adding control we enable table to support tree pretty natural way.  When using outline format TREE, we expect 
+By adding outline control to the first column we enable table to support tree pretty natural way.  When using outline format TREE, we expect 
 application will provide whole tree structure. When the Tree data contains children it will show collapsible control 
 to dive in.
 
-The other approach works similar way but you dont provide whole structure but its more lazy free in terms of how you
+The other approach works similar way but you dont provide whole structure but its more lazy and free in terms of how you
  provide a data.There is a callback to get children every time you try to expand each level.
 
 
@@ -309,9 +308,11 @@ export interface OutlineNode extends Identity
 
 ***
 
-**Notes :** My original implementation of the data table had all the features built-in, all the different columns, support for tree table, Pivotal (analytical) layouts, but what if each of these features will be implemented by set of **directives**. 
+**Notes :** My original implementation of the data table had all the features built-in, all the different columns, 
+support for tree table, Pivotal (analytical) layouts, but what if each of these features will be implemented by 
+set of **directives**. Each directive adds different set of behavior and the main datatable can be pretty light. 
 
-I think it should be possible to add directive conditionaly and apply different set of behavior. 
+I think it should be possible to add directive conditionally and apply different set of behavior. 
 
 ***
 
@@ -493,21 +494,6 @@ Composition of above components always starts from Table -> TableWrapper -> Tabl
 In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
