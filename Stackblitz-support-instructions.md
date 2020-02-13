@@ -1,7 +1,7 @@
 # Mandatory requirements
-1. Selectors end with -example
-2. If there is a css associated to the example, it is in a scss file and not inline.
-3. Make sure all filenames end with -example
+1. Selectors end with -example (* New - Not anymore)
+2. If there is a css associated to the example, it is in a scss file and not inline. (* New styles can be inline - second option is not available in this case )
+3. Make sure all filenames end with -example (* New - Not anymore)
 4. If and only if all components contain just the templateUrl and selector are they allowed to be in the same .ts file. Otherwise place them in their own typescript files.
 5. Make sure the selector corresponds to the filename
 
