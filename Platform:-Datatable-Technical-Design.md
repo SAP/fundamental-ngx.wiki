@@ -1,6 +1,6 @@
 # Datatable
 
-![Datatable](https://i.imgur.com/EMmhvdZm.png)
+![Datatable](https://i.imgur.com/EMmhvdZl.png)
 
 ## Summary
 
