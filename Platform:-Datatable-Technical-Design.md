@@ -53,7 +53,7 @@ To create simple table that is interpolating read only values we can use somethi
 
 **Bindings:**
 
- * _datasource_ : Provides states and component model. DT datasource should look like this
+ * _datasource_ : Provides state and component model. DT datasource should look like this
 
 ```ts
   type FdpDataTableDataSource<T> = DataTableDataSource<T> | T[];
@@ -89,8 +89,13 @@ Extends above DT to show selection column
    ```
    _types are self explenatory_
 
+* _showSelectAll_: Displays the select all checkbox in case of multiselection 
 
-## 3. Simple table with different fdp-dt-column options
+
+## 3. Simple table with different column options
+
+Table columns can accept variety of inputs, which align, make the column visible or even sortable. 
+
 
 ```html
  <fdp-dt-column key="firstName" 
@@ -116,10 +121,12 @@ Extends above DT to show selection column
 
 ## 4. Detail row
 
-To create expandable detail row you provide one single template `fdp-dt-detail-column` that based on current column it can render different content
+To create expandable detail row you provide one single template `fdp-dt-detail-column` which takes into 
+ account current column to render different content. For each of the row it provides collapsible control to show or 
+ hide the detail row.
 
 ```HTML
-<fdp-datatable  [datasource]="users" >
+<fdp-datatable  [datasource]="users"  showRowDetailExpansionControl="false">
     <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
     <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
     <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
@@ -134,15 +141,21 @@ To create expandable detail row you provide one single template `fdp-dt-detail-c
 ``` 
 
 
+**Bindings:**
+  * _showRowDetailExpansionControl_: Render or hide expansion control for row detail columns. Expansion control makes sense for
+  simple table, when using this inside outline (tree table), its driven by outline control
+
 
 ## 5. Data based on dataType 
 
-Just like it's mentioned in `DataSource` document above, it should be possible to also initialize data based on the domain class type. On the application level we register different providers based on TYPE and datatable internally look up the registery retrieve right DataSource and initialize dataSource internally.
+Just like it's mentioned in `DataSource` document above, it should be possible to also initialize data based 
+on the domain class type. On the application level we register different providers based on TYPE (wheather we call data connector or 
+something else)  and datatable internally look up the registery retrieve right DataSource and initialize dataSource internally.
 
 
 
 ```HTML
-<fdp-datatable  [entityClass]="'User'" >
+<fdp-datatable  [entityClass]="'User'" [pageSize]="15" emptyMessage="No records found">
     <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
     <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
     <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
@@ -152,14 +165,15 @@ Just like it's mentioned in `DataSource` document above, it should be possible t
 
 
 **Bindings:**
+  * _pageSize_: Used for paging or lazy virtual scrolling to set initial fetch limit size
+  * _emptyMessage_: Default message when there are no data. 
+     * we should also provide a `ng-template`
   * _entityClass_: Name of the entity for which DataProvider will be loaded.
     * additionaly we could set a `[entityClassPredicate]="map with key values"` to set additional query parameters
 
 
 
 ## 6. Set initial sorting Key and sorting order on table level 
-
-
 
 
 ```HTML
@@ -192,9 +206,104 @@ Both datatable as well as column should allow to pass additional styling classes
 
 ## 7. Tree table
 
-`more coming...`
+Three table will let us to display data in hierarchical order so we can navigate thru them. To do that DT needs to be 
+pretty generic in terms how we do this. There are two way how to go around it:
+
+1)  Use one of the column for tree control. We have also build pretty flexible tree control that can be applied over
+any component that requires this outline-like functionality
 
 
+2) Treat this like single, multi selection column which we insert automatically. For this option I dont really want to
+ as we want to keep DT light as possible.  
+
+
+
+```html
+<fdp-datatable  [datasource]="usersTree" [outlineFormat]="'tree'" [pivotalLayout]="true" >
+    <fdp-dt-column key="ID" >
+        <ng-template #body let-colum let-item="rowData">
+            <fdp-outline-control #outlineCtrl>
+                {{item.id}}
+            </fdp-outline-control>
+        </ng-template> 
+    </fdp-dt-column>
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column>
+</fdp-datatable>
+```
+
+By adding control we enable table to support tree pretty natural way.  When using outline format TREE, we expect 
+application will provide whole tree structure. When the Tree data contains children it will show collapsible control 
+to dive in.
+
+The other approach works similar way but you dont provide whole structure but its more lazy free in terms of how you
+ provide a data.There is a callback to get children every time you try to expand each level.
+
+
+```html
+<fdp-datatable  [datasource]="usersTree" [pivotalLayout]="true" [children]="children"
+    pushRootSectionOnNewLine="true">
+    <fdp-dt-column key="ID" >
+        <ng-template #body let-colum let-item="rowData">
+            <fdp-outline-control #outlineCtrl>
+                {{item.id}}
+            </fdp-outline-control>
+        </ng-template> 
+    </fdp-dt-column>
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column>
+</fdp-datatable>
+```
+
+
+
+**Bindings:**
+  * _pivotalLayout_: When active applies special styles to the DT. Later on once pivot is implemented this will also add additional behavior to the DT                           
+  * _outlineFormat_: Outline should supports  two modes `free`, where application is responsible to retrieve children
+   for each node and `tree` with specific `OutlineNode` structure
+  * _children_: Custom method provided by application to retrieve list of children for current item. If  children is undefined then, default 'children' field is used <currentItem>.children 
+  * _disableParentSelection_: In Case if all the Children under Parent are selected, should be the parent also selected 
+  * _pushRootSectionOnNewLine_: Pushes node section on the new line  
+  * _indentationPerLevel_: You can change default indentation for the outline nodes  
+   
+```ts
+  export type ModelFormat = 'free' | 'tree';
+```
+```ts
+export interface OutlineNode extends Identity
+{
+    /**
+     * Reference to parent node.
+     */
+    parent: OutlineNode;
+
+    /**
+     * Node's children. Even its a field it can be implemented lazily using getter where a target
+     * object does not implement this as a public field but a getter with control over the
+     * retrieved list
+     */
+    children: OutlineNode[];
+
+    /**
+     * Different states for outline Node
+     *
+     * isExpanded: boolean;= moving out as this is managed by expansionstate.
+     */
+    isExpanded: boolean;
+    isSelected: boolean;
+    isMatch?: boolean;
+    readonly?: boolean;
+    type?: string;
+    draggable?: boolean;
+    droppable?: boolean;
+    visible?: boolean;
+
+}
+```
 
 
 
