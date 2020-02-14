@@ -2,6 +2,7 @@
 
 ### Technical Design Documents
 * [Action Bar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Bar-Component-Technical-Design)
+* [Action Button Group*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Button-Group-Component-Technical-Design)
 * [Alert](https://github.com/SAP/fundamental-ngx/wiki/Platform:-AlertComponent-Technical-Design)
 * [Badge*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Badge-Component-Technical-Design)
 * [Busy Indicator/Loading Indicator*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Busy-Indicator-Component-Technical-Design)
