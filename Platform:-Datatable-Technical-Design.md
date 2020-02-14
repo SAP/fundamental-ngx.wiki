@@ -202,7 +202,7 @@ Both datatable as well as column should allow to pass additional styling classes
   * _displayRowSize_: When virtual scrolling is used sets visible scrolling limit. 
 
 
-**Evemts:**
+**Events:**
  * _onRowClick_: Based on selection mode it triggers event for the rows selected
  * _onRowSelectionChange_: When multi or single selection mode is enabled it will trigger event when checkbox o  radio buttons is selected
 * _onCellChange_: When cell body selection changes we fire event
