@@ -355,6 +355,94 @@ their top to bottom levels (Column Fields).
 
 
 
+## 8. Extensibility Support
+
+Since DT does not implement only Read-only data we need to be able to provide a support to extends and modify this table 
+on several levels:
+ * Content Templating
+ * Styling
+ 
+ 
+  
+#### Content Templating
+
+As I have mentioned above the `<fdp-dt-column>` has two parts the one that renders a header and also a body. To be 
+able to add custom content to it we need to use `ng-template` to provide custom content
+ 
+```html
+<fdp-dt-column key="ID" >
+    <ng-template #header let-column let-rowData="rowData">
+                This is my Custom Header with 3 lines and some picture
+    </ng-template>
+ 
+    <ng-template #body let-column let-rowData="rowData">
+            My Custom content with <fdp-select></fdp-select> input
+    </ng-template>
+
+</fdp-dt-column>
+```
+
+To remove the repetition in case column definition would be identical for every column we need to be able to define the 
+template once one DT level so it can be applied to each column.
+
+
+
+```html
+<fdp-datatable  >
+    <fdp-dt-column key="ID" > </fdp-dt-column>
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>    
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" >
+         <ng-template #body let-column let-rowData="rowData">
+                    My Custom content with <fdp-select></fdp-select> input
+          </ng-template>
+    </fdp-dt-column>
+    
+    
+        <!-- Global templates for all columns, unless column defines its own body/header template to override this -->
+        <ng-template #dtBody let-column let-rowData="rowData">
+            default body
+        </ng-template>
+    
+        <ng-template #dtHeader let-column let-rowData="rowData">
+            Default header             
+        </ng-template>    
+</fdp-datatable>
+```
+
+#### Styling
+
+The more advanced or complex template you implement there will be more needs to also tweaks and adjust it's visual aspect 
+using CSS. Todo this we need to expose also expose styling inputs
+
+
+```html
+
+<fdp-datatable  tableStyleClass="my-custom-template"
+      
+>
+    <fdp-dt-column key="email" 
+            [dataStyleClass]="xxxx"
+            [headerStyleClass]="xxxx"
+            [bodyClassFn]="Dynamic class based on type or value"  
+            
+> 
+    </fdp-dt-column>
+</fdp-datatable>
+```
+
+
+
+**Bindings:**
+  * _tableStyleClass_: Used by DT Wrapper to add app class into the table tag
+  * _headerStyleClass_: Default static class that is added to the TH into the header. 
+  * _dataStyleClass_: Default static class that is added to the td into the body. 
+  * _bodyClassFn_: Retrieves dynamic class based on data and then its added to the table cell TD
+    * We have agreed that we will try to avoid callback functions but this this case I could not find better way to 
+    do it. 
+    
+    
 
 
 
@@ -548,6 +636,7 @@ Composition of above components always starts from Table -> TableWrapper -> Tabl
 In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
+
 
 
 
