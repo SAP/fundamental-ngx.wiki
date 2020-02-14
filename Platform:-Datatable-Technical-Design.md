@@ -40,7 +40,9 @@ Existing `core`  [implementation](https://sap.github.io/fundamental-ngx/#/core/t
 ```
 
 which let's you define basic structure and this we are going to extends in `Platform` implementation. 
-It will consists from set of high-order components which makes the composition easy even for more complex use cases. Since datatable needs to work also with large datasets we also need to introduce concept called [DataSource](https://github.com/SAP/fundamental-ngx/wiki/Data-Components-Standard-for-Enterprise-scale) to be able to manage large set of data.
+It will consists from set of high-order components which makes the composition easy even for more complex use 
+cases. Since datatable needs to work also with large datasets we also need to introduce concept 
+called [DataSource](https://github.com/SAP/fundamental-ngx/wiki/Data-Components-Standard-for-Enterprise-scale).
 
 
 ## 1. Simple table
