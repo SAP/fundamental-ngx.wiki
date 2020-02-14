@@ -120,7 +120,7 @@ To layout the form you use  `<fdp-form-group>` and its `<fdp-form-field>` Curren
 * _multiLayout_: Turn on the multilayout support otherwise its 1 column
 * _formGroup_: Ability to assign formGroup to comunicate with the FormAPI
 * _noLabelLayout_: Forms without labels
-* _labelLayout_: Vertical / Horizontal
+* _labelLayout_: Vertical / Horizontal 
 * _object_: This is jsut a convient way to initialize `formControl` values
     * This maps to `id`
     
@@ -129,6 +129,7 @@ To layout the form you use  `<fdp-form-group>` and its `<fdp-form-field>` Curren
 * _label_: Can provide label for the field
 * _hint_: Help message
 * _zone_: In case of multizone layout it will move field to the correct position
+* _columms_: Specify how many columns the current fields occupies
 * _rank_: Fields can be ranked by number to keep their order
 * _validators_: Assign set of built-in or custom NG validators for each fields
 * _required_: Sets the asterix flag and adds default `Validators.required`
