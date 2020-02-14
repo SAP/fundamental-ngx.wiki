@@ -415,8 +415,7 @@ template once one DT level so it can be applied to each column.
 
 #### Styling
 
-The more advanced or complex template you implement there will be more needs to also tweaks and adjust it's visual aspect 
-using CSS. Todo this we need to expose also expose styling inputs
+DT needs to allow application developer to adjust some visual aspect it using CSS. Todo this we need to expose also expose styling inputs
 
 
 ```html
@@ -672,18 +671,5 @@ Composition of above components always starts from Table -> TableWrapper -> Tabl
 In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
