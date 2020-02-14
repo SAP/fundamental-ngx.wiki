@@ -1,6 +1,7 @@
 # Datatable
 
 ![Datatable](https://i.imgur.com/qGRiXvx.png)
+![Datatable](https://i.imgur.com/g6ArF5s.png)
 
 ## Summary
 
@@ -208,8 +209,8 @@ Both datatable as well as column should allow to pass additional styling classes
 
 ## 7. Tree table
 
-Three table will let us to display data in hierarchical order so we can navigate thru them. To do that DT needs to be 
-pretty generic in terms how we do this. There are two ways how to go around it:
+Three table will let us to display data in hierarchical order (shown above) and to do that the DT needs to be 
+pretty generic in terms. There are two ways how to go around it:
 
 1)  Use one of the column for tree control. We have also build pretty flexible tree control that can be applied over
 any component that requires this outline-like functionality
@@ -305,6 +306,37 @@ export interface OutlineNode extends Identity
 
 }
 ```
+
+
+
+## 8. Grouping
+Grouping enables DT to aggregate information by selected column(s). The grouping should support nested as well. Not only
+to be able to group by one column but also within the grouped section.
+
+![Datatable](https://i.imgur.com/g6ArF5s.png)
+
+Not like a tree structure grouping is more complex topic and therefore in this sections we focus  on usage from application 
+point of view and in the **Datatable internal design** I will try to highlight some ideas how to implement this.
+
+In general this functionality should work in two modes. We need to be able to group data in memory in case we are using
+e.g. `ArrayDataProvide` (Data provider that works with local array and does not communicate with backend) or group data 
+on the backend. 
+
+Since Grouping involves more work we need to introduce new Specific GroupingAPI which is going to be first ground work to 
+be closer to the `Pivot table` support.
+
+In grouping we compute a set of unique table columns for each unique combination of Column Field values ( Here we need to 
+introduce a `EdgeCell` to represent a tree) and via the EdgeCell incorporates these columns in the DataTable's displayedColumns set. 
+ 
+Pivot mode is nothing else than rendering a multi-dimensional data set along two dimensions: rows and columns and this is 
+ultimately a form of **nested grouping** with objects sorted in the order of their left-hand side levels (Row Fields) and then
+their top to bottom levels (Column Fields).  
+
+
+
+ 
+
+
 
 
 
@@ -497,7 +529,6 @@ Composition of above components always starts from Table -> TableWrapper -> Tabl
 In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
-
 
 
 
