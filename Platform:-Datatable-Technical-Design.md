@@ -310,8 +310,7 @@ export interface OutlineNode extends Identity
 
 
 ## 8. Grouping
-Grouping enables DT to aggregate information by selected column(s). The grouping should support nested as well. Not only
-to be able to group by one column but also within the grouped section.
+Grouping enables DT to aggregate information by selected column(s). The grouping should support nesting as well. 
 
 ![Datatable](https://i.imgur.com/g6ArF5s.png)
 
@@ -529,7 +528,6 @@ Composition of above components always starts from Table -> TableWrapper -> Tabl
 In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
-
 
 
 
