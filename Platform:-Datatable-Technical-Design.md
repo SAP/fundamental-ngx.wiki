@@ -368,7 +368,7 @@ on several levels:
   
 #### Content Templating
 
-As I have mentioned above the `<fdp-dt-column>` has two parts the one that renders the header and also body. To be 
+As I have mentioned above the `<fdp-dt-column>` has two parts the one that renders the header and another one for  body. To be 
 able to add custom content to it we need to use `ng-template`.
  
 ```html
