@@ -1,7 +1,7 @@
 # Datatable
 
 ![Datatable](https://i.imgur.com/qGRiXvx.png)
-![Datatable](https://i.imgur.com/g6ArF5s.png)
+
 
 ## Summary
 
