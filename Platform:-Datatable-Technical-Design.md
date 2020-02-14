@@ -239,12 +239,11 @@ any component that requires this outline-like functionality
 </fdp-datatable>
 ```
 
-By adding outline control to the first column we enable table to support tree pretty natural way.  When using outline format TREE, we expect 
-application will provide whole tree structure. When the Tree data contains children it will show collapsible control 
-to dive in.
+By adding outline control to the first column we enable table to support tree.  When using `outline format=tree`, we expect 
+application will provide whole tree structure including children
 
-The other approach works similar way but you dont provide whole structure but its more lazy and free in terms of how you
- provide a data.There is a callback to get children every time you try to expand each level.
+The other approach does this more lazily and its more flexible in terms of how you provide a data.There is a callback to 
+get children every time you try to expand each level.
 
 
 ```html
