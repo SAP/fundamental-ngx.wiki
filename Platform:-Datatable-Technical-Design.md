@@ -219,7 +219,7 @@ pretty generic. There are two ways how to go around it:
 any component that requires this outline-like functionality
 
 
-2) Treat this like single, multi selection column to insert it automatically. 
+2) Treat the same way like we work with single, multi selection column( to insert it automatically). 
 
 
 
