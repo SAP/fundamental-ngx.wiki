@@ -530,16 +530,3 @@ In above fragment we are delegating column rendering to its specific implementat
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
