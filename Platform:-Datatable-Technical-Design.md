@@ -327,7 +327,7 @@ Since Grouping involves more work we need to introduce new Specific GroupingAPI 
 be closer to the `Pivot table` support.
 
 In grouping we compute a set of unique table columns for each unique combination of Column Field values ( Here we need to 
-introduce a `EdgeCell` to represent a tree) and via the EdgeCell incorporates these columns in the DataTable's displayedColumns set. 
+introduce a let's call it:  `EdgeCell` to represent a tree) and via the EdgeCell incorporates these columns in the DataTable's displayedColumns set. 
  
 Pivot mode is nothing else than rendering a multi-dimensional data set along two dimensions: rows and columns and this is 
 **ultimately a form of nested grouping** with objects sorted in the order of their left-hand side levels (Row Fields) and then
