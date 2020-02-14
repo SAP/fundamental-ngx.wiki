@@ -45,7 +45,7 @@ This event is fired on click of "back" button.
 
 ## Content Projection
 
-### `fdp-action-bar-actions`
+### `fdp-action-button-group`
 
 A component placeholder for display of action buttons. Can contain one or more buttons/dropdown buttons.
 
