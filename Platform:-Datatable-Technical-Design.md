@@ -454,11 +454,30 @@ its right edge. To make the D&D support easier we should utilize `@Angular/cdk` 
 
 ```html
 
-<fdp-datatable dndColumnEnabled="true" dndRowEnabled="true">
-    <fdp-dt-column key="ID" > </fdp-dt-column>
+<fdp-datatable [dndColumnEnabled]="true" [dndRowEnabled]="true" 
+               (dndDragRowStart)="onStart($event)"
+               (dndDropRow)="onDrop($event)"
+                [dndAltKeyEnabled]="true"                
+>
+    <fdp-dt-column key="ID" [isDraggable]="true" isDroppable="true"> </fdp-dt-column>
 </fdp-datatable>
 ```
 
+
+
+
+**Bindings:**
+  * _dndColumnEnabled_: Enables or disables column reordering
+  * _dndRowEnabled_: Enables or disables row reordering
+  * _dndDragRowStart_: onDragStartEvent is called to set data for D&D.
+  * _dndDropRow_: D&D onDropEvent is called to persist the reordering of rows.
+  * _dndAltKeyEnabled_: Turn on ALT key for drag and drop. When true only with ALT D&D can be possible
+
+**Column**:
+   * _isDraggable_: Tell the main column header if we allow dragging by showing dragging handle
+   * _isDroppable_: When working with Tree and Pivotal like layout we could have some hidden column (they could be styled 
+   this way) on purpose and we need to make sure not to allow dropping  
+    
 
 
 
