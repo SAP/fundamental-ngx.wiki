@@ -320,7 +320,7 @@ Not like a tree structure grouping is more complex topic and therefore in this s
 point of view and in the **Datatable internal design** we should be able to highlight some ideas how to implement this.
 
 In general this functionality should work in two modes. We need to be able to group data in memory in case we are using
-e.g. `ArrayDataProvide` (Data provider that works with local array and does not communicate with backend) or group data 
+e.g. `ArrayDataProvider` (Data provider that works with local array and does not communicate with backend) or group data 
 on the backend. 
 
 Since Grouping involves more work we need to introduce new Specific GroupingAPI which is going to be first ground work to 
