@@ -359,7 +359,7 @@ their top to bottom levels (Column Fields).
 
 ## 9. Extensibility Support
 
-Since DT does not implement only Read-only data we need to be able to provide a support to extends and modify this table 
+Since DT does not implement only _Read-only_ data we need to be able to provide a support to extends and modify this table 
 on several levels:
  * Content Templating
  * Styling
@@ -368,8 +368,8 @@ on several levels:
   
 #### Content Templating
 
-As I have mentioned above the `<fdp-dt-column>` has two parts the one that renders a header and also a body. To be 
-able to add custom content to it we need to use `ng-template` to provide custom content
+As I have mentioned above the `<fdp-dt-column>` has two parts the one that renders the header and also body. To be 
+able to add custom content to it we need to use `ng-template`.
  
 ```html
 <fdp-dt-column key="ID" >
