@@ -156,8 +156,7 @@ To create expandable detail row you provide one single template `fdp-dt-detail-c
 ## 5. Data based on dataType 
 
 Just like it's mentioned in `DataSource` document above, it should be possible to also initialize data based 
-on the domain class type. On the application level we register different providers based on TYPE (wheather we call data connector or 
-something else)  and datatable internally look up the registery retrieve right DataSource and initialize dataSource internally.
+on the domain class type. On the application level we register different providers based on TYPE  and datatable internally look up the registery retrieve right DataSource and initialize dataSource internally.
 
 
 
