@@ -213,7 +213,7 @@ Both datatable as well as column should allow to pass additional styling classes
 ## 7. Tree table
 
 Three table will let us to display data in hierarchical order (shown above) and to do that the DT needs to be 
-pretty generic in terms. There are two ways how to go around it:
+pretty generic. There are two ways how to go around it:
 
 1)  Use one of the column for tree control. We have also build pretty flexible tree control that can be applied over
 any component that requires this outline-like functionality
