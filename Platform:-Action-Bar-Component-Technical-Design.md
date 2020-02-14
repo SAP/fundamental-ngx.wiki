@@ -14,7 +14,7 @@ The Action Bar is a header which is located at the top of the page and contains 
     (backButtonClick)="onBackButtonClick()">
     <fdp-action-button-group>
         <fdp-button>Save</fdp-button>
-        <fdp=button>Cancel</fdp-button>
+        <fdp-button>Cancel</fdp-button>
     </fdp-action-button-group>
 </fdp-action-bar>
 ```
