@@ -355,7 +355,7 @@ their top to bottom levels (Column Fields).
 
 
 
-## 8. Extensibility Support
+## 9. Extensibility Support
 
 Since DT does not implement only Read-only data we need to be able to provide a support to extends and modify this table 
 on several levels:
@@ -443,6 +443,21 @@ using CSS. Todo this we need to expose also expose styling inputs
     do it. 
     
     
+
+
+## 9. Drag & Drop Support
+
+Support for D&D, means in this context reordering of rows as well as columns, including changing column width by dragging
+its right edge. To make the D&D support easier we should utilize `@Angular/cdk` support. 
+
+
+
+```html
+
+<fdp-datatable dndColumnEnabled="true" dndRowEnabled="true">
+    <fdp-dt-column key="ID" > </fdp-dt-column>
+</fdp-datatable>
+```
 
 
 
