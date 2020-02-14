@@ -19,38 +19,40 @@ The Action Bar is a header which is located at the top of the page and contains 
 </fdp-action-bar>
 ```
 
-## Property Bindings
+## ActionBar
 
-### `title: String`
+### Property Bindings
+
+#### `title: String`
 
 Title for action bar.
 
-### `description: String`
+#### `description: String`
 
 Action bar description. The description field is optional, and will not be displayed if empty.
 
-### `showBackButton: Boolean`
+#### `showBackButton: Boolean`
 
 Show/hide the action bar back button.
 
-### `backButtonLabel: String`
+#### `backButtonLabel: String`
 
 Label for back button which appears as tooltip on hover, and is used in aria-label for accessibility.
 
-## Event Bindings
+### Event Bindings
 
-### `backButtonClick`
+#### `backButtonClick`
 
 This event is fired on click of "back" button.
 
-## Content Projection
+### Content Projection
 
-### `fdp-action-bar-actions`
+#### `fdp-action-bar-actions`
 
 A component placeholder for display of action buttons. Can contain one or more buttons/dropdown buttons.
 
 
-## Component Template
+### Component Template
 
 The template for this component should utilize the Fundamental Styles [example for Action Bar](https://sap.github.io/fundamental-styles/components/action-bar.html).
 
@@ -68,3 +70,7 @@ The template for this component should utilize the Fundamental Styles [example f
     </div>
 </div>
 ```
+
+## ActionBarActions
+
+The ActionBarActions component will need to manage overflow of the action buttons within its content, as well as responsiveness.
