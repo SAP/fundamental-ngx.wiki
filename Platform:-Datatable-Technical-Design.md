@@ -7,7 +7,8 @@
 
 Datatable **(DT)** implements data grid that is used to render tabular-like data. 
 
-Existing `@fundamental-ngx/core` datatable implementation is based on plain HTML `table` with set of directives which is good buliding block to build more advanced structure to support enterprise use-cases but it does not provides enterprise grade functionality.
+Existing `@fundamental-ngx/core` datatable implementation is based on plain HTML `table` with set of directives 
+which is good building block to build more advanced structure to support enterprise use-cases.
 
 This documents focuses not only on the **component signature** but also on the **design principles** centered around this complex component. 
 
