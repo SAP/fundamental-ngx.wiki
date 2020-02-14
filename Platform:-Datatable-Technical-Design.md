@@ -101,7 +101,7 @@ Extends above DT to show selection column
 
 ## 3. Simple table with different column options
 
-Table columns can accept variety of inputs, which align, make the column visible or even sortable. 
+Table columns can accept variety of inputs, to align, make the column visible or even sortable. 
 
 
 ```html
