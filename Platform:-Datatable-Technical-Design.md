@@ -312,7 +312,7 @@ export interface OutlineNode extends Identity
 
 
 ## 8. Grouping
-Grouping enables DT to aggregate information by selected column(s). The grouping should support nesting as well. 
+Grouping enables DT to aggregate information by selected column(s). Grouping should support nesting as well. 
 
 ![Datatable](https://i.imgur.com/g6ArF5s.png)
 
