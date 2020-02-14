@@ -315,7 +315,7 @@ Grouping enables DT to aggregate information by selected column(s). The grouping
 ![Datatable](https://i.imgur.com/g6ArF5s.png)
 
 Not like a tree structure grouping is more complex topic and therefore in this sections we focus  on usage from application 
-point of view and in the **Datatable internal design** I will try to highlight some ideas how to implement this.
+point of view and in the **Datatable internal design** we should be able to highlight some ideas how to implement this.
 
 In general this functionality should work in two modes. We need to be able to group data in memory in case we are using
 e.g. `ArrayDataProvide` (Data provider that works with local array and does not communicate with backend) or group data 
@@ -328,12 +328,32 @@ In grouping we compute a set of unique table columns for each unique combination
 introduce a `EdgeCell` to represent a tree) and via the EdgeCell incorporates these columns in the DataTable's displayedColumns set. 
  
 Pivot mode is nothing else than rendering a multi-dimensional data set along two dimensions: rows and columns and this is 
-ultimately a form of **nested grouping** with objects sorted in the order of their left-hand side levels (Row Fields) and then
+**ultimately a form of nested grouping** with objects sorted in the order of their left-hand side levels (Row Fields) and then
 their top to bottom levels (Column Fields).  
 
 
+```html
+<fdp-datatable  [datasource]="usersTree" [pivotalLayout]="true" 
+    [groupByColumns]="columnFields"
+    [showGroupCounts]="false" >
+    <fdp-dt-column key="ID" > </fdp-dt-column>
+    <fdp-dt-column key="firstName" label="First Name" > </fdp-dt-column>
+    <fdp-dt-column key="lastName" label="Last Name" > </fdp-dt-column>
+    <fdp-dt-column key="department" label="Department" > </fdp-dt-column>
+    <fdp-dt-column key="email" label="Email" > </fdp-dt-column>
+</fdp-datatable>
+```
 
- 
+
+
+
+**Bindings:**
+  * _groupByColumns_: Initialize table with array of fields to group on.
+    * When this bindings is used pivotalLayout should be set to TRUE                           
+  * _showGroupCounts_: Tells if we need to display count aggregation. 
+   
+
+
 
 
 
@@ -528,5 +548,17 @@ Composition of above components always starts from Table -> TableWrapper -> Tabl
 In above fragment we are delegating column rendering to its specific implementation - **col.rendererTemplate;**. DT is not aware what is rendered, this is way we are able to set different column implementations
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
