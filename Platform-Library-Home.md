@@ -30,13 +30,14 @@
 * [Search Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchInput-Technical-Design)
 * [Shellbar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Shellbar-Component-Technical-Design)
 * [Split Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Split-Button-Component-V1.0-Technical-Design)
-* [Table](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Datatable-Technical-Design)
+* [Table*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Datatable-Technical-Design)
 * [Tabs](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tabs-Component-Technical-Design)
 * [Text Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Text-Input-Component-Technical-Design)
 * [Text Area](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Textarea-Component-Technical-Design)
 * [Tile*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tile-Component-Technical-Design)
 * [Tooltip*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tooltip-Component-Technical-Design)
 * [Wizard/Process Indicator*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Wizard-Component-Technical-Design)
+* [FormGroup Layout*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design)
 
 (*) - recently added
 
