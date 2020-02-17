@@ -74,7 +74,7 @@ Providing individual options let us easily localize given values.
  
 **Implementation notes:**
 
-Since we need work with `fdp-options` different than just `ng-content selector='ddd'`, we need to implement fdp-options following way. 
+Since we need work with `fdp-option` differently than just simply calling `ng-content selector='ddd'`, we need to implement fdp-options following way. 
 
 
 * It will be a component with a template and styling
@@ -94,7 +94,9 @@ To get hold of all the bindings and content
 </ng-template>
 ```
 
-This way not only we can easily iterate over `_options` to access each bindings but also easily render a content using `ng-container`
+This way not only we can easily iterate over `_options` inside the `<fdp-checkbox-group>` to 
+access each bindings but also easily render a content using `<ng-container>` when we need to.
+
 
 
    
