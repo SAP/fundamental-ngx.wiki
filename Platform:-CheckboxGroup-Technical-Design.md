@@ -11,8 +11,8 @@ Just like every input control it needs to implement the `FormFieldControl` as de
 </fdp-checkbox-group>
 ```
 
-List should be able to accept both primitive values as well as complex object to do this we need to work with  
-following type definition.
+List should be able to accept both primitive values as well as complex object to do this we 
+need to work with following type definition.
 
 `list: Array<SelectItem | string>;`
 
