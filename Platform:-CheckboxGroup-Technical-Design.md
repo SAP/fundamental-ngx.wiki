@@ -71,6 +71,11 @@ Providing individual options let us easily localize given values.
 * _value_: current value for given optino 
 * _disabled_: Tells if the option should disabled and non-clickable
  
+ ### Events
+* _change_: Fires event when option is selected, passing current selection
+ 
+ 
+ 
  
 **Implementation notes:**
 
