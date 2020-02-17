@@ -74,7 +74,7 @@ Providing individual options let us easily localize given values.
  
 **Implementation notes:**
 
-Since we need work with `fdp-option` differently than just simply calling `ng-content selector='ddd'`,
+Since we need work with `fdp-option` differently than just simply calling `<ng-content selector='ddd'>`,
  we need to implement fdp-options following way in order to get hold of all the bindings and content in it. 
 
 
