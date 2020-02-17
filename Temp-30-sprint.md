@@ -16,7 +16,6 @@
 
 * implementation of fiori3 spec for button [#624](https://github.com/SAP/fundamental-styles/pull/624)
 
-* worked on buttons although it is not merged and is on hold
 
 *Michal*
 
