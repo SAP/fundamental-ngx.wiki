@@ -12,7 +12,7 @@
 * [Card*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Card-Component-Technical-Design)
 * [Carousel](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Carousel-Technical-Design)
 * [Checkbox*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Checkbox-Component-Technical-Design)
-* [CheckboxGrou*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design)
+* [CheckboxGroup*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design)
 * [Combobox*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-ComboBox-Component-Technical-Design)
 * [Contextual Menu*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Contextual-Menu-Component-Technical-Design)
 * [Counter*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Counter-Component-Technical-Design)
