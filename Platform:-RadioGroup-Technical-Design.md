@@ -24,5 +24,5 @@ There will one small different that we need to be able to also specify the **No 
 ### Bindings:
 
 * _hasNoneValue_: Tells the radio group we need to render_ None Value._
-* _ noneValueLabel_: Provides custom label to the _none_ option.
+* _noneValueLabel_: Provides custom label to the _none_ option.
 
