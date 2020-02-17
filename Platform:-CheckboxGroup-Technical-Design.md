@@ -74,7 +74,8 @@ Providing individual options let us easily localize given values.
  
 **Implementation notes:**
 
-Since we need work with `fdp-option` differently than just simply calling `ng-content selector='ddd'`, we need to implement fdp-options following way. 
+Since we need work with `fdp-option` differently than just simply calling `ng-content selector='ddd'`,
+ we need to implement fdp-options following way in order to get hold of all the bindings and content in it. 
 
 
 * It will be a component with a template and styling
@@ -85,7 +86,7 @@ Since we need work with `fdp-option` differently than just simply calling `ng-co
   _options: QueryList<FdpOptionComponent>;
 ```
 
-To get hold of all the bindings and content
+
 * The template should not be implemented with just `<ng-content>` but it should be wrapped with `ng-template` to prevent rendering.
 
 ```html
