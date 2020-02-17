@@ -64,7 +64,16 @@ Providing individual options let us easily localize given values.
 </fdp-checkbox-group>
 ```
 
- label: string;
+```ts
+/**
+ * Interface SelectItem is used to deal with complex object in order to be able to format
+ * custom label that is shown in the options.
+ */
+export interface SelectItem {
+  /**
+   * Item text shown in the popup
+   */
+  label: string;
 
   /**
    * References to the object instance
@@ -76,6 +85,8 @@ Providing individual options let us easily localize given values.
    * Trigger values is a text for selected item
    */
   triggerValue?: string;
+}
+```
   
 ### Binding fdp-option
 
