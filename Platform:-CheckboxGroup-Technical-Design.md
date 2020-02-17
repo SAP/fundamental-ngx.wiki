@@ -48,7 +48,7 @@ export interface SelectItem {
 
 * _list_: List of items to be rendered 
 * _isInline_: Tells how the checkboxes should be rendered: stack or inline format.
- * by default its not Inlined  
+   * by default its not Inlined  
 
 
 ### 2. Selection based on custom option
