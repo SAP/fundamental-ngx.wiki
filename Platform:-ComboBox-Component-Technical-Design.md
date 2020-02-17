@@ -57,6 +57,25 @@ We need also support several `ng-template` to be able to modify rendered items
 </fdp-combobox>
 ```
 
+
+Based on the document  [DataSource](https://github.com/SAP/fundamental-ngx/wiki/Data-Components-Standard-for-Enterprise-scale) 
+we should be able to also bootstrap combox with just passing `entityClass`.
+
+```html
+<fdp-combobox [(ngModel)]="searchTermOne" [entityClass]="'Addresses'"
+    >
+   <ng-template #sugessionItem let-item let-index="index">
+        <div class="fd-template-container-div">
+            <fd-icon [glyph]="item.icon" size="l" class="fd-template-icon"></fd-icon>
+            <span>{{item.name}}</span>
+       </div>
+   </ng-template>
+</fdp-combobox>
+```
+
+Based on the entity it lookup the best DataSource available registered on Application level and initialize DataSource 
+internally. 
+
 Since its form components then it needs to also provide `id`.
 
 ## Design
@@ -90,7 +109,6 @@ Event triggered on selection of item.
 ### Projected Content
 
 The component should allow for an `ng-template` to be inserted for customization of typeahead item display.
-
 
 
 
