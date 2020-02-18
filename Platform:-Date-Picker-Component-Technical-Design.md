@@ -51,11 +51,26 @@ The current date selected when date picker dropdown is displayed.
 #### `selectedDateRange: FdRangeDate`
 The current date range selected when date picker dropdown is displayed.
 
+#### `activeView: FdCalendarView`
+Active view shown; one of 'day', 'month', 'year'.
+
 #### `startingDayOfWeek: DaysOfWeek`
 The day of week which is displayed first in date picker.
 
+#### `useValidation: boolean`
+Toggles validation of date picker input.
 
+#### `dateInputLabel: string`
+Aria label for date picker input.
 
+#### `displayCalendarToggleLabel: string`
+Aria label for calendar toggle button.
+
+#### `allowNull: boolean`
+Whether or not to allow 'null' values for date picker.
+
+#### `placement: Placement`
+The placement of the popover. It can be one of: top, top-start, top-end, bottom, bottom-start, bottom-end, right, right-start, right-end, left, left-start, left-end.
 
 
 
