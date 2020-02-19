@@ -7,7 +7,6 @@ The goal of this page is to document all the breaking changes that take place in
 * Add `[semantic]` input: only used in Toggle component
 * Removed `[size]` input
 * Add `[containerElement]` to Breadcrumb component
-* Add `[rtl]` input to Breadcrumb component
 
 ### [0.13.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#breaking-changes)
 * Introduced [Checkbox](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#checkbox) and [Radio](https://github.com/SAP/fundamental-ngx/wiki/0.13.0--Breaking-Changes-and-Features#radio) as a standalone components
