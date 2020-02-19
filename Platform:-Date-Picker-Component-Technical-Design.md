@@ -24,6 +24,7 @@ See Fundamental NGX:Core implementation of [Date Picker](https://sap.github.io/f
 
 The Platform DatePicker component will more or less be a wrapper around the Core DatePicker component. As such, the bindings for the Platform DatePicker component are the are the same as the bindings for the [Core DatePicker component](https://github.com/SAP/fundamental-ngx/blob/master/libs/core/src/lib/date-picker/date-picker.component.ts).
 
+As this is an input control it needs to implement the `FormFieldControl` as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts).
 
 ### Property Bindings
 
