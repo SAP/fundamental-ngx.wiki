@@ -13,12 +13,12 @@ The StepInput is an input element used for entering numbers. It has a text input
   [minValue]="0"
   [maxValue]="100"
   [precision]="0"
-  [minimumErrorMessage]=""
-  [maximumErrorMessage]=""
   [step]="1"></fdp-step-input>
 ```
 
 ## Design
+
+As this is an input control it needs to implement the `FormFieldControl` as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts).
 
 ### Property Bindings
 
@@ -38,13 +38,12 @@ Numerical precision of numbers allowed in StepInput. This not only sets the disp
 
 The increment the value is increased or decreased when the StepInput increment buttons are clicked.
 
-### Two Way Bindings
 
 ### Notes
 
 * The subtract increment button should be disabled when the value reaches the minimum value; the add increment button should be disabled when the value is at the maximum.
 * The StepInput should show an error when the input is beyond bounds set by minimum and/or maximum values.
 * The StepInput should not allow characters other than numbers and decimals. e.g 3, 1.2 (or 1,2 for localized).
-* The StepInput should not allow user to input numbers which go beyond precision. Example: If the precision is set to "0" only integer values should be allowed, if the precission is set to "2" only numbers to the hundreths decimal are allowed.
+* The StepInput should not allow user to input numbers which go beyond precision. Example: If the precision is set to "0" only integer values should be allowed, if the precision is set to "2" only numbers to the hundredths decimal are allowed.
 
 
