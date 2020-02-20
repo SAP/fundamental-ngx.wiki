@@ -29,6 +29,7 @@
 * [Modal](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Modal-Technical-Design)
 * [Popover](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Popover-Technical-Design)
 * [Search Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchInput-Technical-Design)
+* [Select*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Select-Component-Technical-Design)
 * [Shellbar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Shellbar-Component-Technical-Design)
 * [Split Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Split-Button-Component-V1.0-Technical-Design)
 * [StepInput*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Step-Input-Component-Technical-Design)
