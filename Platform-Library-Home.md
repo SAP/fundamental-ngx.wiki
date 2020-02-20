@@ -37,6 +37,7 @@
 * [Text Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Text-Input-Component-Technical-Design)
 * [Text Area](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Textarea-Component-Technical-Design)
 * [Tile*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tile-Component-Technical-Design)
+* [Token*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Token-Component-Technical-Design)
 * [Tooltip*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tooltip-Component-Technical-Design)
 * [Wizard/Process Indicator*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Wizard-Component-Technical-Design)
 * [FormGroup Layout*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design)
