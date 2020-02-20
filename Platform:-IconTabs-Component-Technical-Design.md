@@ -15,7 +15,7 @@ The IconTabs component is a component used for navigation or for switching parti
     <fdp-tab (click)="onClickPeach()" [id]="peachTab" [disabled]="true">Peach</fdp-tab>
 </fdp-tab-list>
 
-<!-- Tabs with icons -->
+<!-- Tabs with icons and counters -->
 <fdp-tab-list [selectedTabName]="'peachTab'" (tabSelect)="onTabSelect($event)">
     <fdp-tab (click)="onClickApple()" [name]="'apple'" [id]="appleTab">
         <fdp-tab-icon [icon]="apple-icon"></fdp-tab-icon>
