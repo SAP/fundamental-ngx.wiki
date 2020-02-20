@@ -28,7 +28,7 @@ The ObjectStatus component is used to highlight the status of an object by color
 
 #### `status: ObjectStatusValue`
 
-Sets status of component. Limited to valid ObjectStatusValues. The enclosed string and/or icon will be colored according to the status value.
+Sets status of component. Limited to valid ObjectStatusValues. The enclosed string and/or icon will be colored according to the status value. This property cannot be used with the `color` property.
 
 ```ts
 export type ObjectStatusValue = 'negative' | 'critical' | 'positive' | 'informative' | 'neutral';
@@ -40,10 +40,11 @@ Icon class string.
 
 #### `color: ObjectStatusColor`
 
-Sets color of ObjectStatus text and/or icon.
+Sets color of ObjectStatus text and/or icon. This property cannot be used with the `status` property.
 
 ```ts
-export type ObjectStatusColor = 'dark red' | 'red' | 'yellow' | 'green' | 'blue' | 'teal' | 'purple' | 'pink';
+export type ObjectStatusColor = 'dark red' | 'red' | 'yellow' | 'green' |
+    'blue' | 'teal' | 'purple' | 'pink';
 ```
 
 ### Projected Content
