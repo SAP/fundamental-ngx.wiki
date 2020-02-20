@@ -64,4 +64,27 @@ The Tab component is a basic tab element. It displays a label and optionally an 
 
 ### Property Bindings
 
-###
+#### `name: string`
+
+A name for the tab, which will be used as an identifier for selection and as the aria-label if string content is not provided.
+
+#### `id: string`
+
+Element ID for tab element. Used for DOM selection.
+
+#### `icon: string`
+
+Icon class name. If present, the icon class name will be used to add an icon along side the tab label.
+
+
+### Event Bindings
+
+#### `click`
+
+Event emitted on click of tab element.
+
+### Content Projection
+
+The string provided within the Tab component tags will be used as the tab label.
+
+## Notes
