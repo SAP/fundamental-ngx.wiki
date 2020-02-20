@@ -1,6 +1,9 @@
- ## Signature:
-### Dropdown component with various attributes:
+# Select
+## Summary
+Dropdown component with various attributes:
 
+
+## Example
 ```html
 <fdp-select  
         [btnType]='default|noborder|regular'
