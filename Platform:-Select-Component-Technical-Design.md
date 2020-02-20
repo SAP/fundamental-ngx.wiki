@@ -5,15 +5,16 @@ The Select component is an input element, where the user can select a value from
 
 ## Example
 ```html
-<fdp-select  
-        [btnType]='default|noborder|regular'
-        [glyph]='filter' 
-        [compact]='true|false'
-        [(ngModel)]="selectedvalue"
-        [disabled]='true|false'
-        [maxHeight]="'250px'"
-        [placeholder]="'Placeholder'"
-        [list]="options">
+<fdp-select
+    [id]="'myid'"
+    [btnType]='default|noborder|regular'
+    [glyph]='filter' 
+    [compact]='true|false'
+    [(ngModel)]="selectedvalue"
+    [disabled]='true|false'
+    [maxHeight]="'250px'"
+    [placeholder]="'Placeholder'"
+    [list]="options">
 </fdp-select>
 
 <fdp-select>
@@ -28,6 +29,10 @@ The Select component is an input element, where the user can select a value from
 The Select component requires a list of options for the user to choose from. The options can either be provided via property binding to the `list` property, or via content projection using the `fdp-option` component.
 
 ### Property Bindings
+
+#### `id: string`
+
+The ID for the element.
 
 #### `btnType: string`
 
