@@ -12,7 +12,14 @@ The Select component is an input element, where the user can select a value from
         [(ngModel)]="selectedvalue"
         [disabled]='true|false'
         [maxHeight]="'250px'"
-        [dropDownValues]="options">
+        [placeholder]="'Placeholder'"
+        [list]="options">
+</fdp-select>
+
+<fdp-select>
+    <fdp-option [value]="'apple'">Apple</fdp-option>
+    <fdp-option [value]="'banana'">Banana</fdp-option>
+    <fdp-option [value]="'orange'">Orange</fdp-option>
 </fdp-select>
 ```
 
