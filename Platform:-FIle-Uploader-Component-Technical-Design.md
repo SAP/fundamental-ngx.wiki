@@ -9,7 +9,8 @@ The File Uploader is an input element for uploading files to the application.
 <fdp-file-uploader
     [(ngModel)]="newFiles"
     [multiple]="true"
-    [accept]="'.png,.jpg,.gif'">
+    [accept]="'.png,.jpg,.gif'"
+    [maxFileSize]="1048572">
 </fdp-file-uploader>
 ```
 
