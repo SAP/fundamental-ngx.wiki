@@ -26,6 +26,7 @@
 * [Menu/Menu Trigger*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Menu-Trigger-Component-Technical-Design)
 * [Menu Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Button-Component-Technical-Design)
 * [Modal](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Modal-Technical-Design)
+* [MultiCombobox*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-MultiCombobox-Component-Technical-Design)
 * [Popover](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Popover-Technical-Design)
 * [Search Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchInput-Technical-Design)
 * [Select*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Select-Component-Technical-Design)
