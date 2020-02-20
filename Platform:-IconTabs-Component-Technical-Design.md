@@ -17,14 +17,21 @@ The IconTabs component is a component used for navigation or for switching parti
 
 <!-- Tabs with icons -->
 <fdp-tab-list [selectedTabName]="'peachTab'" (tabSelect)="onTabSelect($event)">
-    <fdp-tab (click)="onClickApple()" [icon]="apple-icon"
-        [name]="'apple'" [id]="appleTab">Apple</fdp-tab>
-    <fdp-tab (click)="onClickBanana()" [icon]="banana-icon"
-        [name]="'banana'" [id]="bananaTab">Banana</fdp-tab>
-    <fdp-tab (click)="onClickOrange()" [icon]="orange-icon"
-        [name]="'orange'" [id]="orangeTab">Orange</fdp-tab>
-    <fdp-tab (click)="onClickPeach()" [icon]="peach-icon"
-        [name]="'peach'" [id]="peachTab">Peach</fdp-tab>
+    <fdp-tab (click)="onClickApple()" [name]="'apple'" [id]="appleTab">
+        <fdp-tab-icon [icon]="apple-icon"></fdp-tab-icon>
+        <fdp-tab-counter>4</fdp-tab-counter>
+        Apple
+    </fdp-tab>
+    <fdp-tab (click)="onClickBanana()" [name]="'banana'" [id]="bananaTab">
+        <fdp-tab-icon [icon]="banana-icon"></fdp-tab-icon>
+        <fdp-tab-counter>7</fdp-tab-counter>
+        Banana
+    </fdp-tab>
+    <fdp-tab (click)="onClickOrange()" [name]="'orange'" [id]="orangeTab">
+        <fdp-tab-icon [icon]="orange-icon"></fdp-tab-icon>
+        <fdp-tab-counter>2</fdp-tab-counter>
+        Orange
+    </fdp-tab>
 </fdp-tab-list>
 ```
 
@@ -76,9 +83,6 @@ A name for the tab, which will be used as an identifier for selection and as the
 
 Element ID for tab element. Used for DOM selection.
 
-#### `icon: string`
-
-Icon class name. If present, the icon class name will be used to add an icon along side the tab label.
 
 
 ### Event Bindings
@@ -91,4 +95,18 @@ Event emitted on click of tab element.
 
 The string provided within the Tab component tags will be used as the tab label.
 
-## Notes
+## TabIcon Component
+
+### Property Bindings
+
+#### `icon: string`
+
+Icon class name.
+
+## TabCounter Component
+
+### Content Projection
+
+The string provided within the TabCounter component will be displayed as a "counter" element.
+
+
