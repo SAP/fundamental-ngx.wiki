@@ -17,10 +17,14 @@ The IconTabs component is a component used for navigation or for switching parti
 
 <!-- Tabs with icons -->
 <fdp-tab-list [selectedTabName]="'peachTab'" (tabSelect)="onTabSelect($event)">
-    <fdp-tab (click)="onClickApple()" [icon]="apple-icon" [name]="'apple'" [id]="appleTab">Apple</fdp-tab>
-    <fdp-tab (click)="onClickBanana()" [icon]="banana-icon" [name]="'banana'" [id]="bananaTab">Banana</fdp-tab>
-    <fdp-tab (click)="onClickOrange()" [icon]="orange-icon" [name]="'orange'" [id]="orangeTab">Orange</fdp-tab>
-    <fdp-tab (click)="onClickPeach()" [icon]="peach-icon" [name]="'peach'" [id]="peachTab">Peach</fdp-tab>
+    <fdp-tab (click)="onClickApple()" [icon]="apple-icon"
+        [name]="'apple'" [id]="appleTab">Apple</fdp-tab>
+    <fdp-tab (click)="onClickBanana()" [icon]="banana-icon"
+        [name]="'banana'" [id]="bananaTab">Banana</fdp-tab>
+    <fdp-tab (click)="onClickOrange()" [icon]="orange-icon"
+        [name]="'orange'" [id]="orangeTab">Orange</fdp-tab>
+    <fdp-tab (click)="onClickPeach()" [icon]="peach-icon"
+        [name]="'peach'" [id]="peachTab">Peach</fdp-tab>
 </fdp-tab-list>
 ```
 
