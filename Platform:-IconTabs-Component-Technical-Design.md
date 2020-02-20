@@ -9,18 +9,18 @@ The IconTabs component is a component used for navigation or for switching parti
 ```html
 <!-- Basic Tabs -->
 <fdp-tab-list [selectedTabIndex]="0" (tabSelect)="onTabSelect($event)">
-    <fdp-tab (click)="onClickApple()">Apple</fdp-tab>
-    <fdp-tab (click)="onClickBanana()">Banana</fdp-tab>
-    <fdp-tab (click)="onClickOrange()">Orange</fdp-tab>
-    <fdp-tab (click)="onClickPeach()" [disabled]="true">Peach</fdp-tab>
+    <fdp-tab (click)="onClickApple()" [id]="appleTab">Apple</fdp-tab>
+    <fdp-tab (click)="onClickBanana()" [id]="bananaTab">Banana</fdp-tab>
+    <fdp-tab (click)="onClickOrange()" [id]="orangeTab">Orange</fdp-tab>
+    <fdp-tab (click)="onClickPeach()" [id]="peachTab" [disabled]="true">Peach</fdp-tab>
 </fdp-tab-list>
 
 <!-- Tabs with icons -->
-<fdp-tab-list [selectedTab]="0" (tabSelect)="onTabSelect($event)">
-    <fdp-tab (click)="onClickApple()" [icon]="apple-icon">Apple</fdp-tab>
-    <fdp-tab (click)="onClickBanana()" [icon]="banana-icon">Banana</fdp-tab>
-    <fdp-tab (click)="onClickOrange()" [icon]="orange-icon">Orange</fdp-tab>
-    <fdp-tab (click)="onClickPeach()" [icon]="peach-icon">Peach</fdp-tab>
+<fdp-tab-list [selectedTabName]="'peachTab'" (tabSelect)="onTabSelect($event)">
+    <fdp-tab (click)="onClickApple()" [icon]="apple-icon" [name]="'apple'" [id]="appleTab">Apple</fdp-tab>
+    <fdp-tab (click)="onClickBanana()" [icon]="banana-icon" [name]="'banana'" [id]="bananaTab">Banana</fdp-tab>
+    <fdp-tab (click)="onClickOrange()" [icon]="orange-icon" [name]="'orange'" [id]="orangeTab">Orange</fdp-tab>
+    <fdp-tab (click)="onClickPeach()" [icon]="peach-icon" [name]="'peach'" [id]="peachTab">Peach</fdp-tab>
 </fdp-tab-list>
 ```
 
@@ -28,10 +28,40 @@ The IconTabs component is a component used for navigation or for switching parti
 
 The TabList component is a container for a set of Tab components. It manages which tab is currently selected, and also manages tab "overflow".
 
+The developer should be able to set the currently selected tab either by index or tab name if tab names exist.
+
+The TabList component needs to be able to keep track of its width in relation to the sum of widths of its child tabs and create a "overflow" menu button if there are too many tabs to fit in the available horizontal space. 
+
 ### Property Bindings
 
 #### `selectedTabIndex: number`
 
 Sets the current tab selection to the index number provided.
 
-##
+#### `selectedTabName: string`
+
+Sets the current tab selection to the tab with provided name.
+
+### Event Bindings
+
+#### `tabSelect`
+
+Event emitted when tab is selected. Returns a SelectTab object which contains the index and ID of the selected tab.
+
+```ts
+export interface SelectTab {
+    // name of tab, if available
+    name: string;
+
+    // index of tab
+    index: number;
+}
+```
+
+## Tab Component
+
+The Tab component is a basic tab element. It displays a label and optionally an associated icon.
+
+### Property Bindings
+
+###
