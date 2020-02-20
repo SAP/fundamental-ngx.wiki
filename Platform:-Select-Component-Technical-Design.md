@@ -74,12 +74,14 @@ The "isOpenChangeHandle" event binding emits an event with a Select payload, whe
 
 Options for the Select component can be provided by inserting a series of `fdp-option` components. See https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design#2-selection-based-on-custom-option
 
-### Additional Notes
+### Notes
+
+As this is an input control it needs to implement the `FormFieldControl` as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts)
 
 ---
 
 
-# Comments
+## Comments
 
 **Frank**:
 
