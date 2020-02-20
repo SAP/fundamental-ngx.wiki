@@ -25,6 +25,8 @@ The Select component is an input element, where the user can select a value from
 
 ## Design
 
+The Select component requires a list of options for the user to choose from. The options can either be provided via property binding to the `list` property, or via content projection using the `fdp-option` component.
+
 ### Property Bindings
 
 #### `btnType: string`
@@ -39,6 +41,9 @@ The "glyph" property accepts a strings as input, and uses these values to popula
 
 The "compact" property accepts a boolean as input, property set the select box to compact size.
 
+#### `list: SelectItem[] | string[]`
+
+List of strings or SelectItem objects to populate the options displayed for select. See https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design#1-render-selection-based-on-data-list
 
 #### `maxHeight: string`
 
@@ -57,6 +62,12 @@ If the "disabled" property is set, then the select button and dropdown menu will
 #### `isOpenChangeHandle(isOpen: boolean): void`
 
 The "isOpenChangeHandle" event binding emits an event with a Select payload, whenever the user clicks on the select dropwon isopen value is changed to true and reset the value after the option is clicked.
+
+### Content Projection
+
+#### `fdp-option`
+
+Options for the Select component can be provided by inserting a series of `fdp-option` components. See https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design#2-selection-based-on-custom-option
 
 ### Additional Notes
 
