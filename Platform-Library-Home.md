@@ -6,6 +6,7 @@
 * [Alert](https://github.com/SAP/fundamental-ngx/wiki/Platform:-AlertComponent-Technical-Design)
 * [Avatar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Avatar-Component-Technical-Design)
 * [Badge*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Badge-Component-Technical-Design)
+* [Breadcrumb*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Breadcrumb-Component-Technical-Design)
 * [Busy Indicator/Loading Indicator*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Busy-Indicator-Component-Technical-Design)
 * [Button](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Button-Component-V1.0-Technical-Design)
 * [Button Group*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Button-Group-Component-Technical-Design)
