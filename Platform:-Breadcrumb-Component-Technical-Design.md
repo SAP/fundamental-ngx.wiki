@@ -8,9 +8,9 @@ The Breadcrumb component is a navigational element. It reveals the hierarchical 
 
 ```html
 <fdp-breadcrumb>
-    <fdp-breadcrumb-item [id]="'animalsId'" href="/animals">Animals</fdp-breadcrumb-item>
-    <fdp-breadcrumb-item [id]="'catsId'" href="/animals/cats">Cats</fdp-breadcrumb-item>
-    <fdp-breadcrumb-item [id]="'tigersId'" href="/animals/cats/tigers">Tigers</fdp-breadcrumb-item>
+    <fdp-breadcrumb-item [id]="'animalsId'" [href]="'/animals'">Animals</fdp-breadcrumb-item>
+    <fdp-breadcrumb-item [id]="'catsId'" [href]="'/animals/cats'">Cats</fdp-breadcrumb-item>
+    <fdp-breadcrumb-item [id]="'tigersId'" [href]="'/animals/cats/tigers'">Tigers</fdp-breadcrumb-item>
     <fdp-breadcrumb-item [id]="'tiggerId'">Tigger</fdp-breadcrumb-item>
 </fdp-breadcrumb>
 ```
@@ -22,3 +22,11 @@ The Breadcrumb component is a container which manages its child BreadcrumbItems.
 ## BredcrumbItem Component
 
 ### Property Bindings
+
+#### `id: string`
+
+The ID of the breadcrumb item.
+
+#### `href: string`
+
+The hyperlink reference of the breadcrumb item. Clicking on the breadcrumb item will direct the user to the URL of the 'href'. If no 'href' is specified, then the breadcrumb item will not be a link - this is used if the user wants to display the "current" item.
