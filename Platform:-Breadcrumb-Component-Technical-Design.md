@@ -30,3 +30,8 @@ The ID of the breadcrumb item.
 #### `href: string`
 
 The hyperlink reference of the breadcrumb item. Clicking on the breadcrumb item will direct the user to the URL of the 'href'. If no 'href' is specified, then the breadcrumb item will not be a link - this is used if the user wants to display the "current" item.
+
+## Notes
+
+* The Breadcrumb component will need to keep track of its children, and be able to calculate the sum of the child widths and spacing.
+* The Breadcrumb will need to be able to track any changes to its own width and compare against sum of child widths, in case it needs to condense its breadcrumb items into a "overflow" menu.
