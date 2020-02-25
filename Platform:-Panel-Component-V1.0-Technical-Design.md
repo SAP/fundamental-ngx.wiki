@@ -1,56 +1,62 @@
-# Grouped Button Component
-
 ## Summary
 
-The button lets users trigger an action by clicking or tapping it, or by pressing certain keys, such as Enter or the space bar.
+The panel is a container for grouping and displaying information. It(act as accordion) can be expanded and collapsed to save space on the screen.
 
 
 ## Design
 
 ```html
- <fdp-button 
-         [options]="options"
-         [compact]="true|false"
-         [glyph]="glyph"
-         [disabled]="disabled" 
-         (click)="onBtnClick($event)"
-         [type]="type">Button Content</fdp-button>
+ <fdp-panel 
+         [id]="panelID"
+         [height]="auto"
+         [width]="100%"
+         [expanded]="true|false" 
+         [expandable]="true|false"
+         [background]="Solid"|"Translucent"|"Transparent"
+         (click)="onPanelClick($event)">
+<ng-content></ng-content>
+</fdp-panel>
 ```
 
 ### Property Bindings
 
-#### `compact: boolean`
+#### `[id]="panelID"`
 
-The "compact" property allows the user to compress it. It will act as compact button.
-compressed=> button height will be 28px.
-non compressed==> height will be 36px.
+The unique panel Item id.
 
-#### `glyph: string`
+#### `[height]="auto"`
 
-The icon to include in the button
+The Panel height.
+By setting the height of the content area will automatically be adjusted to match the height of its content.
+When the height of the panel is set to a fixed size, the content area can be scrolled through.
 
-#### `disabled: boolean`
+#### `[width]="100%"`
 
-For making button disabled.
-Default value:false ==>Button will be enabled
-true==> button will be disabled.
+The Panel width.
 
-#### `type: ButtonType`
+#### `[expanded]="true|false"`
 
-The type of the button. 
-*Types include 'standard', 'positive', 'medium', and 'negative'.
-*Empty for default (button)
+Indicates whether the Panel is expanded or not. 
+If expanded="true", panel body content can be rendered.
+If expanded="false", then onlyheaderText is rendered body won't be.
 
-#### `options: ButtonOptions | ButtonOptions[]`
-ButtonOptions include 'light' | 'emphasized' | ''
+#### `[expandable]="true|false"`
+Indicates whether the control is expandable. This allows for collapsing or expanding the content of the Panel. 
+If expandable is set to false, the Panel will always be rendered expanded.
 
+There are 2 types of panels: fixed and expandable.
+* Fixed(not an accordion) panels are useful for grouping custom content. which include panel details.
+* Expandable(accordion) panels are much like fixed panels, except their content can be expanded and collapsed.
+
+#### `[background]="Solid"|"Translucent"|"Transparent"`
+By default the background of the panel content is transparent, but it could be set to solid/Translucent as well.
 ---
 
 ### Event Bindings
 
 #### `buttonClicked = new EventEmitter();`
 
-* The "buttonClicked" event binding emits an event whenever user clicks on button.
+* The "button Clicked" event binding emits an event whenever the user clicks on button.
 ---
 
 ### Two-Way Bindings
