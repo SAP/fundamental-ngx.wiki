@@ -14,7 +14,7 @@ The panel is a container for grouping and displaying information. It(act as acco
          [expandable]="true|false"
          [background]="Solid"|"Translucent"|"Transparent"
          (click)="onPanelClick($event)">
-<ng-content></ng-content>
+<!--user details-->
 </fdp-panel>
 ```
 
