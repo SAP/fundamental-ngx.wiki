@@ -1,8 +1,8 @@
-# Search Input Component
+# Search Field Component
 
 ## Summary
 
-The Search Input component provides a user interface for keyword searching. It consists of an "input field", where the user can input her search term, a "search button", to allow the user to initate a search action, and a "dropdown menu", which allows selection of suggested search terms. Optionaly, there can be a "category dropdown menu", to allow the user to add category context to their search.
+The Search Field component provides a user interface for keyword searching. It consists of an "input field", where the user can input her search term, a "search button", to allow the user to initiate a search action, and a "dropdown menu", which allows selection of suggested search terms. Optionally, there can be a "category dropdown menu", to allow the user to add category context to their search.
 
 The input field will have "clear" input button, represented by a cancel ("X") icon.
 
@@ -10,7 +10,7 @@ The input field will have "clear" input button, represented by a cancel ("X") ic
 ## Design
 
 ```html
-<fdp-search-input
+<fdp-search-field
     [placeholder]="'Search'"
     [suggestions]="suggestions"
     [inputText]="inputText"
@@ -22,7 +22,7 @@ The input field will have "clear" input button, represented by a cancel ("X") ic
     (inputChange)="onInputChange($event)"
     (searchSubmit)="onSearchSubmit($event)"
     (cancelSearch)="onCancelSearch()">
-</fdp-search-input>
+</fdp-search-field>
 ```
 
 ### Property Bindings
@@ -39,7 +39,7 @@ The "suggestions" property accepts an array of SuggestionItems (or Observable of
 
 The "inputText" property sets the value of the input field.
 
-#### `size: SearchInputSize`
+#### `size: SearchFieldSize`
 
 The "size" property sets the vertical height of the search input component. There are two sizes allowed: "medium" (height: 36px) and "small" (height: 28px).
 
@@ -51,7 +51,7 @@ Default value: "medium"
 
 The "categories" property is an array of ValueLabelItems which are used to populate the dropdown menu for category selection.
 
-If the "categories" property is set, then the category button and dropdown menu will be displayed next to the input text field. If the "categoryValues" property is null, undefined or the length of the array is zero then the category button will not be displayed.
+If the "categories" property is set, then the category button and dropdown menu will be displayed next to the input text field. If the "categoryValues" property is null, undefined or the length of the array is zero, then the category button will not be displayed.
 
 #### `categoryLabel: string`
 
@@ -75,13 +75,13 @@ The "hideButtonBorder" when set to true will remove the border between the input
 
 ### Event Bindings
 
-#### `inputChange: EventEmitter<SearchInput>`
+#### `inputChange: EventEmitter<SearchField>`
 
 The "inputChange" event binding emits an event with a SearchInput payload, whenever the user types (or deletes) a character in the input field.
 
 A "inputChange" event is also emitted when the category selector is changed, and when the user "clears" the input field.
 
-#### `searchSubmit: EventEmitter<SearchInput>`
+#### `searchSubmit: EventEmitter<SearchField>`
 
 The "searchSubmit" event binding emits an event with a SearchInput payload whenever the user clicks on the search button, or when the user hits enter in the input field.
 
@@ -135,20 +135,13 @@ export interface ValueLabelItem {
 }
 ```
 
-#### `SearchInputSize`
+#### `SearchFieldSize`
 
 ```ts
-export type SearchInputSize = 'small' | 'medium';
+export type SearchFieldSize = 'small' | 'medium';
 ```
 ---
 
-### Related Modules
-
-The following components and/or directives from `@fundamental-ngx/core` will be used:
-
-* [ComboboxComponent](https://sap.github.io/fundamental-ngx/combobox)
-* [PopoverComponent](https://sap.github.io/fundamental-ngx/popover)
-* [MenuComponent](https://sap.github.io/fundamental-ngx/menu)
 
 ### Additional Notes
 
