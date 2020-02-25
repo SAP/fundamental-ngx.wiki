@@ -91,7 +91,8 @@ N/A
 
 ---
 
-## Questions
+## Note
 
 * Fundamental-ngx core has panel component which does not act as accordion as per Fiori 3
-During development need confirmation from Deno and Team can we override the existing panel component in core as per Fori3 or we will create a new component in the platform
+* During development need confirmation from Deno and Team can we override the existing panel component in core as per Fori3 or we will create a new component in the platform
+* Inside fdp-panel placeholder user can use panel-body, description,footer, header components provided by fundamental-ngx/core
