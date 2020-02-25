@@ -34,7 +34,7 @@
 * [MultiCombobox*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-MultiCombobox-Component-Technical-Design)
 * [Object Status*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Status-Component-Technical-Design)
 * [Popover](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Popover-Technical-Design)
-* [Search Input](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchInput-Technical-Design)
+* [SearchField](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchField-Technical-Design)
 * [Select*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Select-Component-Technical-Design)
 * [Shellbar*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Shellbar-Component-Technical-Design)
 * [Split Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Split-Button-Component-V1.0-Technical-Design)
