@@ -12,10 +12,13 @@ The panel is a container for grouping and displaying information. It(act as acco
          [width]="100%"
          [expanded]="true|false" 
          [expandable]="true|false"
-         [background]="Solid"|"Translucent"|"Transparent"
-         (onCollapsed)="onPanelCollpased($event)"
-         (onExpand)="onPanelExpanded($event)"
-         (onClick)="onPanelClick($event)">
+         [type]="solid"|"translucent"|"transparent"
+         (collapsed)="onPanelCollpased($event)"
+         (expanded)="onPanelExpanded($event)"
+         (clicked)="onPanelClick($event)">
+       <fd-panel-actions>
+            Panel Actions
+        </fd-panel-actions>
 <!--user details-->
 </fdp-panel>
 ```
@@ -50,7 +53,7 @@ There are 2 types of panels: fixed and expandable.
 * Fixed(not an accordion) panels are useful for grouping custom content. which include panel details.
 * Expandable(accordion) panels are much like fixed panels, except their content can be expanded and collapsed.
 
-#### `[background]="Solid"|"Translucent"|"Transparent"`
+#### `[type]="solid"|"translucent"|"transparent"`
 By default the background of the panel content is transparent, but it could be set to solid/Translucent as well.
 
 
@@ -59,13 +62,13 @@ By default the background of the panel content is transparent, but it could be s
 
 ### Event Bindings
 
-#### `onExpand = new EventEmitter();`
+#### `expanded = new EventEmitter();`
 * An event emitted after the body's expand animation happens.
 
-#### `onCollapse = new EventEmitter();`
+#### `collapsed = new EventEmitter();`
 * An event emitted after the body's collapse animation happens.
 
-#### `onClick = new EventEmitter();`
+#### `clicked = new EventEmitter();`
 * An event emitted on click of panel header.
 ---
 
@@ -95,4 +98,4 @@ N/A
 
 * Fundamental-ngx core has panel component which does not act as accordion as per Fiori 3
 * During development need confirmation from Deno and Team can we override the existing panel component in core as per Fori3 or we will create a new component in the platform
-* Inside fdp-panel placeholder user can use panel-body, description,footer, header components provided by fundamental-ngx/core
+* Inside fdp-panel placeholder user can use panel-body,actions,description, footer, header components provided by fundamental-ngx/core
