@@ -16,10 +16,18 @@ The panel is a container for grouping and displaying information. It(act as acco
          (collapsed)="onPanelCollpased($event)"
          (expanded)="onPanelExpanded($event)"
          (clicked)="onPanelClick($event)">
-       <fd-panel-actions>
+         <fd-panel-header>
+        <fd-panel-head>
+            <h2 fd-panel-title>Panel Title</h2>
+            <fd-panel-description>Panel Description</fd-panel-description>
+        </fd-panel-head>
+        <fd-panel-actions>
             Panel Actions
         </fd-panel-actions>
-<!--user details-->
+    </fd-panel-header>
+    <fd-panel-body>
+        Panel Body
+    </fd-panel-body>
 </fdp-panel>
 ```
 ## PanelComponent
