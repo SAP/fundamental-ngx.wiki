@@ -1,4 +1,4 @@
-# Split Button Component
+# Split Menu Button Component
 
 ## Summary
 
@@ -9,7 +9,7 @@
 ## Design
 
 ```html
-<fdp-split-button
+<fdp-split-menu-button
     [id]="splitbuttonID"
     [menu]="menuList"
     [(isOpen)]="true|false"
@@ -24,7 +24,7 @@
     (primaryButtonClicked)="primaryButtonClicked()"
     (secondaryButtonClicked)="secondaryButtonClicked()"
     (isOpenChange)="onPopoverChange()">
-</fdp-split-button>
+</fdp-split-menu-button>
 ```
 
 ### Property Bindings
