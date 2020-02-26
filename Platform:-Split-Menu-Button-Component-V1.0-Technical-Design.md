@@ -71,7 +71,7 @@ N/A
 
 ```html
   <button class="fd-button">{{primaryButtonLabel}}</button>
-  <button class="fd-button"
+  <button class="fd-button" [type]="menu" 
     [menuTriggerFor]="menu"
     (click)="onButtonClick()"></button>
 ```
@@ -104,5 +104,5 @@ query: Will a split button exist without menu option? because FRD says both are 
 Template:
 ```html
 <button (click)="onMainClick()"></button>
-<button [type]="menu" [menuTriggerFor]="menu"></button>
+<button [menuTriggerFor]="menu"></button>
 ```
