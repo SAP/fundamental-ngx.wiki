@@ -106,3 +106,6 @@ Template:
 <button (click)="onMainClick()"></button>
 <button [menuTriggerFor]="menu"></button>
 ```
+
+
+Updated the design as per review comments
