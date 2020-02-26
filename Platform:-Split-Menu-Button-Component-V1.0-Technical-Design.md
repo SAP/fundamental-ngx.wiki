@@ -12,18 +12,12 @@
 <fdp-split-menu-button
     [id]="splitbuttonID"
     [menu]="menuList"
-    [(isOpen)]="true|false"
     [compact]="true|false"
-    [glyph]="'sap-icon--slim-arrow-down'"// any image icon
     [disabled]="true|false"// by default false
     [fdType]="standard|positive|medium|negative"
     [options]="emphasized|light|default"
-    [groupLabel]="button group"
-    [primaryButtonLabel]="first button"
-    [secondaryButtonLabel]="second button"
-    (primaryButtonClicked)="primaryButtonClicked()"
-    (secondaryButtonClicked)="secondaryButtonClicked()"
-    (isOpenChange)="onPopoverChange()">
+    [buttonLabel]="first button"
+    (buttonClicked)="onButtonClick()">
 </fdp-split-menu-button>
 ```
 
@@ -37,9 +31,6 @@ ID of the split button.
 
 Is button in compact mode or not.
 
-#### `glyph: string`
-
-The name of icon to display for secondary button. Default is 'sap-icon--slim-arrow-down'.
 
 #### `disabled :boolean`
 To disable the split button.
@@ -50,11 +41,8 @@ Decides the type of split button. Applies to both first and second button/button
 #### `options: string`
 Decides the options for split button. Applies to both first and second button/button with icon.
 
-#### `primaryButtonLabel: string`
+#### `buttonLabel: string`
 Label of the first button.
-
-#### `secondaryButtonLabel: string`
-Label of second button.
 
 #### `menu: string`
 Reference to menu which will be controlled by the split button.
@@ -63,22 +51,12 @@ Reference to menu which will be controlled by the split button.
 
 ### Event Bindings
 
-#### `primaryButtonClicked``
-Event triggered on click of first button.
-
-#### `secondaryButtonClicked`
-Event triggered on click of second button.
-
-#### `isOpenChange`
-Event triggered when is open popover changed.
-
+#### `buttonClicked``
+Event triggered on click of button.
 
 ---
 
 ### Two-Way Bindings
-
-#### `isOpen: boolean`
-The popover is open or closed.
 
 ---
 
@@ -92,14 +70,10 @@ N/A
 ### Template
 
 ```html
-<div class="fd-button-split fd-has-margin-right-small" role="group" aria-label="{{groupLabel}}">
-  <button class="fd-button"
-    (click)="onPrimaryButtonClick()">{{primaryButtonLabel}}</button>
+  <button class="fd-button">{{primaryButtonLabel}}</button>
   <button class="fd-button"
     [menuTriggerFor]="menu"
-    (click)="onSecondaryButtonClick()"
-    aria-label="{{secondaryButtonLabel}}"></button>
-</div>
+    (click)="onButtonClick()"></button>
 ```
 
 ## Notes
@@ -117,7 +91,7 @@ Update it that means we don't need to have right?
   [triggers]="['']"
   [closeOnOutsideClick]="true|false"
 
-query: Will a split button exists without menu option? because FRD says both are buttons in split.
+query: Will a split button exist without menu option? because FRD says both are buttons in split.
 
 
 
