@@ -1,13 +1,19 @@
 ## Angular Version Support
-We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions (7 and 8 at the moment). This is achieved by supporting multiple `@fundamental-ngx` minor versions:
+We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions (7 and 8 at the moment and soon Angular 9). This is achieved by supporting multiple `@fundamental-ngx` minor versions:
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7
 - npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 
 - npm package **`@fundamental-ngx/core`** version **`0.11.x`** compiled with Angular 7
 - npm package **`@fundamental-ngx/core`** version **`0.12.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.13.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.14.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.15.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.16.y`** compiled with Angular 9
 
-The last minor version of fundamental-ngx that will be supported by angular 7 is `0.11.*`. Only fixes and patches will be pushed to this version (e.g. `0.11.1`, `0.11.2`, etc.). It can be used by applications using Angular 7 and up.
+The last minor version of fundamental-ngx that will be compiled with angular 7 is `0.11.*`. Only fixes and patches will be pushed to this version (e.g. `0.11.1`, `0.11.2`, etc.). It can be used by applications using Angular 7 and up.
 
 Version `0.12.*` is compiled with Angular 8 and with IVY opted in. It can only be used by applications running on Angular 8 or higher.
+
+The last minor version of fundamental-ngx that will be compiled with angular 8 will be `0.15.*`. Only fixes and patches will be pushed to that version (e.g. `0.12.1`, `0.12.2`, etc.). It can be used by applications using Angular 8 and up.
 
 ## Package name changes
 Starting version `0.10.1` [`fundamental-ngx`](https://www.npmjs.com/package/fundamental-ngx) is supporting 2 npm packages - `core` and `platform`.
