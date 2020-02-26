@@ -104,5 +104,5 @@ query: Will a split button exist without menu option? because FRD says both are 
 Template:
 ```html
 <button (click)="onMainClick()"></button>
-<button [menuTriggerFor]="menu"></button>
+<button [type]="menu" [menuTriggerFor]="menu"></button>
 ```
