@@ -186,3 +186,16 @@ This component will display its text content as a group header.
 ## ListFooter Component
 
 This component will display its text content as the list footer.
+
+
+
+From Sushma:
+Fiori3 defines below components under list types.
+Object List Item
+Standard List Item
+Display List Item
+Grid List
+List
+Feed List Item
+Input List Item
+Action List Item
