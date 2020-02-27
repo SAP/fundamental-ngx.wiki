@@ -190,12 +190,12 @@ This component will display its text content as the list footer.
 
 
 From Sushma:
-Fiori3 defines below components under list types.
-Object List Item
-Standard List Item
-Display List Item
-Grid List
-List
-Feed List Item
-Input List Item
-Action List Item
+1. Fiori3 defines below components under list types.
+1. Object List Item
+1. Standard List Item
+1. Display List Item
+1. Grid List
+1. List
+1. Feed List Item
+1. Input List Item
+1. Action List Item
