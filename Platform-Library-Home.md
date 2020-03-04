@@ -41,8 +41,8 @@
 * [Step Input*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Step-Input-Component-Technical-Design)
 * [Table*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Datatable-Technical-Design)
 * [Tabs](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tabs-Component-Technical-Design)
-* [Text Input^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Text-Input-Component-Technical-Design)
-* [Text Area^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Textarea-Component-Technical-Design)
+* [Text Input^?](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Text-Input-Component-Technical-Design)
+* [Text Area^?](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Textarea-Component-Technical-Design)
 * [Tile*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tile-Component-Technical-Design)
 * [Token*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Token-Component-Technical-Design)
 * [Tooltip*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Tooltip-Component-Technical-Design)
@@ -51,7 +51,7 @@
 
 (*) - recently added
 (^) - input Control
-(?) - do we need this
+(?) - do we need this or needs to be revisited
 
 
 ### Misc
