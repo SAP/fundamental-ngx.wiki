@@ -76,17 +76,17 @@ It is applicable for an existing Angular application. In case you want to create
 
     To include an individual Angular Fundamental component in your application, you only need to import the relevant module.
 
-    For example, to use Toggles, add the following import to your main application module.
+    For example, to use Checkboxes, add the following import to your main application module.
 
     ```javascript
-    import { ToggleModule } from '@fundamental-ngx/core';
+    import { CheckboxModule } from '@fundamental-ngx/core';
 
     //For versions prior to 0.10 use fundamental-ngx package
 
     
     @NgModule({
         ...
-        imports: [ToggleModule],
+        imports: [CheckboxModule],
     })
      export class DemoModule { }
     ```
@@ -94,5 +94,5 @@ It is applicable for an existing Angular application. In case you want to create
 4. **Add the component to your HTML.**
 
     ```html
-    <fd-toggle [size]="'l'" [(checked)]="checked">Large Toggle</fd-toggle>
+    <fd-checkbox label="Fundamental Ngx Checkbox"></fd-checkbox>
     ```
