@@ -6,6 +6,8 @@ The combobox is a selection input for selecting a value from a very large set of
 
 Autocomplete-like component that provides Typeahead functionality needs to support variety of input types such as Array, Observable or DataSource. 
 
+As this is an `input control` it needs to implement the `FormFieldControl` as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts).
+
 **Arrays**
 
 Array is pretty much clear as `core` component already works with `[]` but what we want to support is a new type which represent readonly array `ReadonlyArray`. When working with array and this component can work with larger dataserver we need to use `differ` to make sure we are not re-rendering list of suggestion if nothing is changed. 
