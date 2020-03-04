@@ -673,3 +673,9 @@ In above fragment we are delegating column rendering to its specific implementat
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
 
 
+### Notes
+
+Should this be also input control and implement FormControlField interface? 
+
+The `FormFieldControl` as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts).
+
