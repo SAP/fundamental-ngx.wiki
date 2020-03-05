@@ -113,3 +113,15 @@ N/A
 
 ##
 ### Questions:
+
+
+
+### Frank
+
+ * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? 
+ * Is this headerText or Title / label? Let's be more specific
+ * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType 
+ * You should think of to support both imperative as well as declarative way so most of the bindings here first more to list item and some to its parent container. 
+ * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ? 
+ * is mode more selectionMode
+ * could this be also part of Form? Like showing some list of items? 
