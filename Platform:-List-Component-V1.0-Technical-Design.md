@@ -16,12 +16,12 @@ List and table usually contain homogeneous data, but lists generally have rather
 <fdp-list
     [id]="list Id"
     *ngFor="let item of listItems"
-    [headerText]="header text"
+    [headerTitle]="header title"
     [footerText]="footer text"
     [noDataText]="no data present"
-    [isBorder]="all|none|inner"
+    [borderType]="all|none|inner"
     [grouping]="true|false"
-    [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
+    [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [background]="solid|translucent|transparent"
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
@@ -38,7 +38,7 @@ id of the list component it is optional.
 #### `*ngFor="let item of listItems"`
 To loop the list of items contained within this control.
 
-#### `[headerText]="header text"` 
+#### `[headerTitle]="header text"` 
  Header text that appears in the List header.
 
 #### `[footerText]="footer text"` 
@@ -47,14 +47,14 @@ To loop the list of items contained within this control.
 #### `[noDataText]="no data present"` 
 When the list contains no items then this message will be displayed.
 
-#### ` [isBorder]="all|none|inner"` 
+#### ` [borderType]="all|none|inner"` 
        The property Show Separators (All, Inner, None) allows only the outer lines (Inner) or all the lines (None) 
   to be hidden when the list is used as a more structural element within a content area.
 
 #### `[grouping]="true|false"`
 List items can be grouped. If it set to true <fdp-(list item type)-item> will have group header attribute value.
 
-#### `[mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"`
+#### `[selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"`
 
      The list can have several modes. The respective property (Mode) allows the following selection methods:
 
@@ -120,8 +120,10 @@ N/A
 
  * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? 
  * Is this headerText or Title / label? Let's be more specific
- * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType 
+ * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType _-Changes Done_
  * You should think of to support both imperative as well as declarative way so most of the bindings here first more to list item and some to its parent container. 
- * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ? 
- * is mode more selectionMode
- * could this be also part of Form? Like showing some list of items? 
+ * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ?-_Added above _
+ * is mode more selectionMode-_Changes Done_
+ * could this be also part of Form? Like showing some list of items? - As per Fiori3 Lists are mostly used in the master list for a master-detail scenario using the flexible column layout, as well as in popovers or dialogs. For certain use cases, lists can also be used in the dynamic page layout.
+
+  And as per my understanding in general, form does not shows huge list of data. We can use select, combobox,menu etc for it. Please let me know in case my understanding is correct.
