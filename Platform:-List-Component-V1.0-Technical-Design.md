@@ -18,7 +18,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     [headerText]="Products"
     [footerText]="footer text"
     [grouping]="true|false"
-    [mode]="Delete|multiSelect|none|singleSelect"
+    [mode]="Delete|multiSelect|none|singleSelect|itemSelection"
     (delete)="handleDelete"
     [enableBusyIndicator]="true|false"
     [growing]="true|false"
