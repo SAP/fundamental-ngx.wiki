@@ -23,6 +23,8 @@ List and table usually contain homogeneous data, but lists generally have rather
     (delete)="handleDelete"
     [enableBusyIndicator]="true|false"
     [growing]="true|false"
+    [background]="solid|translucent|transparent"
+
 
     [type]="standard|emphasized"
     [inverted]="true|false"
