@@ -33,16 +33,16 @@ List and table usually contain homogeneous data, but lists generally have rather
 ### Property Bindings
 
 #### `id: string` 
-optional field to get id from user.
+id of the list component it is optional.
 
-#### `href: string`
-navigational url relative or external.
+#### `*ngFor="let item of listItems"`
+To loop the list of items contained within this control.
 
-#### `type: standard|emphasized` 
-this value of type as emphasized will make the link bold text, if type is standard then link will be regular.
+#### `[headerText]="header text"` 
+ Header text that appears in the List header.
 
-#### `inverted:true|false` 
-if value is true, link colour will be inverted else not.
+#### `[footerText]="footer text"` 
+ footer text that appears in the List footer.
 
 #### `target: _blank | _self | _parent | _top | framename` 
 specify target where navigation window will open.
