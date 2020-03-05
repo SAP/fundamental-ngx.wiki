@@ -15,7 +15,6 @@ List and table usually contain homogeneous data, but lists generally have rather
 
 <fdp-list
     [id]="list Id"
-    *ngFor="let item of listItems"
     [headerTitle]="header title"
     [footerText]="footer text"
     [noDataText]="no data present"
@@ -26,7 +25,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
     >
-    <fdp-(object/standard/action/feed/display/input)list-item ............./>
+    <fdp-(object/standard/action/feed/display/input)list-item *ngFor="let item of listItems"............./>
 </fdp-list>
 ```
 
@@ -34,9 +33,6 @@ List and table usually contain homogeneous data, but lists generally have rather
 
 #### `id: string` 
 id of the list component it is optional.
-
-#### `*ngFor="let item of listItems"`
-To loop the list of items contained within this control.
 
 #### `[headerTitle]="header text"` 
  Header text that appears in the List header.
@@ -111,6 +107,9 @@ N/A
 
 ### Additional Notes
 
+#### `*ngFor="let item of listItems"`
+To loop the list of items contained within this control.
+
 ##
 ### Questions:
 
@@ -118,7 +117,7 @@ N/A
 
 ### Frank
 
- * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? 
+ * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? -         _ Yes you right, sorry, I misplaced, did that change now._
 
  * Is this headerText or Title / label? Let's be more specific            _Changes Done_
 
