@@ -133,7 +133,10 @@ To loop the list of items contained within this control.
 
 
  * You should think of to support both imperative as well as declarative way so most of the bindings here first more to list item and some to its parent container. 
-
+     > Yes Frank, I am considering it and trying to adjust as much as after understanding fiori docs, angular material and primeNg, 
+> As of now the properties which are declared in list container as per understanding has to be set on the container level. 
+> whereas iterating a list and getting items should not be in list-item. 
+> I will try to submit at least 1 list item in couple of days with separation.
 
  * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ? 
                       
