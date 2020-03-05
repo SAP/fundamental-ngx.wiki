@@ -19,7 +19,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     [footerText]="footer text"
     [noDataText]="no data present"
     [grouping]="true|false"
-    [mode]="Delete|multiSelect|none|singleSelect|itemSelection"
+    [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     (delete)="handleDelete"
     [enableBusyIndicator]="true|false"
     [growing]="true|false"
