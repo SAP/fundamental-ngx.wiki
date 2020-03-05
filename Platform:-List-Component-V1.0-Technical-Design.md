@@ -7,9 +7,18 @@ Link will have a distinct visual cue to represent navigational action.
 ## Design
 
 ```
-<fdp-link
+
+<fdp-list
     [id]="string"
-    [href]="string"
+    [headerText]="Products"
+    [footerText]="footer text"
+    [grouping]="true|false"
+    [growing]="true|false"
+    [mode]="Delete"
+    (delete)="handleDelete"
+    [enableBusyIndicator]="true|false"
+    [growing]="true|false"
+
     [type]="standard|emphasized"
     [inverted]="true|false"
     [target]="_blank | _self | _parent | _top | framename"
@@ -18,7 +27,7 @@ Link will have a distinct visual cue to represent navigational action.
     (click)="gotoUserDefinedFuncion($event)" 
     >
     <ng-content></ng-content>
-</fdp-link>
+</fdp-list>
 ```
 
 ### Property Bindings
