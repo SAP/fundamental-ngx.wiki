@@ -18,21 +18,14 @@ List and table usually contain homogeneous data, but lists generally have rather
     [headerText]="Products"
     [footerText]="footer text"
     [grouping]="true|false"
-    [mode]="Delete"
+    [mode]="Delete|multiSelect|none|singleSelect"
     (delete)="handleDelete"
     [enableBusyIndicator]="true|false"
     [growing]="true|false"
     [background]="solid|translucent|transparent"
-
-
-    [type]="standard|emphasized"
-    [inverted]="true|false"
-    [target]="_blank | _self | _parent | _top | framename"
-    [disabled]="true|false"
-    [title]="string"
     (click)="gotoUserDefinedFuncion($event)" 
     >
-    <ng-content></ng-content>
+    <fdp-(object/standard/action/feed/display/input)list-item/>
 </fdp-list>
 ```
 
