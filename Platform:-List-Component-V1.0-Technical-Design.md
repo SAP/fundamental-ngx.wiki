@@ -18,7 +18,6 @@ List and table usually contain homogeneous data, but lists generally have rather
     [headerText]="Products"
     [footerText]="footer text"
     [grouping]="true|false"
-    [growing]="true|false"
     [mode]="Delete"
     (delete)="handleDelete"
     [enableBusyIndicator]="true|false"
