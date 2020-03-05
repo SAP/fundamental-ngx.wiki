@@ -19,6 +19,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     [headerText]="header text"
     [footerText]="footer text"
     [noDataText]="no data present"
+    [isBorderless]="true"
     [grouping]="true|false"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [background]="solid|translucent|transparent"
