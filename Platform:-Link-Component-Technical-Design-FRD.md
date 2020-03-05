@@ -1,4 +1,4 @@
-# List Component
+# Link Component
 
 ## Summary
 Link is a navigational component and is represented through a meaningful text having distinct visual properties. Navigation is to an application defined location – a page or a resource within the application or a webpage or a resource which is outside the application, etc.
