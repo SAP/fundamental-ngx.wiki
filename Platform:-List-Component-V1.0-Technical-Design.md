@@ -20,6 +20,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     [noDataText]="no data present"
     [unread]="true|false"
     [grouping]="true|false"
+    [contextMenu]="menulist"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [swipeTo]="LeftToRight|RightToLeft|Both"
     (delete)="handleDelete"
