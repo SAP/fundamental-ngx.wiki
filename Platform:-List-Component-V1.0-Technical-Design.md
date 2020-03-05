@@ -25,7 +25,10 @@ List and table usually contain homogeneous data, but lists generally have rather
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
     >
-    <fdp-(object/standard/action/feed/display/input)list-item *ngFor="let item of listItems"............./>
+    <fdp-(object/standard/action/feed/display/input)list-item 
+           *ngFor="let item of listItems"
+	   [title]="{{item.Name}}"
+	   [description]="{{item.description}}" />............./>
 </fdp-list>
 ```
 
@@ -64,7 +67,7 @@ List items can be grouped. If it set to true <fdp-(list item type)-item> will ha
 
 #### `[background]="solid|translucent|transparent"`
       Sets the background style for the controller. 
-      Depending on the theme, we can change the state of the background from Solid/to Translucent/to Transparent.
+      Depending on the theme, we can change the state of the background from Solid/ to Translucent/ to Transparent.
 
 ### Event Bindings
 
@@ -117,12 +120,12 @@ To loop the list of items contained within this control.
 
 ### Frank
 
- * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? -         _ Yes you right, sorry, I misplaced, did that change now._
+ * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? -  >        _ Yes you are right, sorry I misplaced, did that change now._
 
- * Is this headerText or Title / label? Let's be more specific            _Changes Done_
+ * Is this headerText or Title / label? Let's be more specific  >           _Changes Done_
 
 
- * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType _                         -Changes Done_
+ * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType _                >          -Changes Done_
 
 
 
@@ -130,11 +133,22 @@ To loop the list of items contained within this control.
 
 
  * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ? 
-                         -_Added above _
+                        > _ -_Added above _  _
 
- * is mode more selectionMode-            _Changes Done_
+
+
+
+
+
+> 1.  _                 As per fiori list contains 6 list items. These items can be of various types depending on the use case and on the content they have.. _
+>   _       for example:_
+>  _                   The standard list item: it is used for less complex entries, such as when the user selects an item in a dialog._
+>  _                   The object list item: it consists of a title, key figure, attributes, and a status, it contains the most important information about an object.etc_
+
+
+ * is mode more selectionMode-     >        _Changes Done_
 
  * could this be also part of Form? Like showing some list of items?      
-                  - As per Fiori3 Lists are mostly used in the master list for a master-detail scenario using the flexible column layout, as well as in popovers or dialogs. For certain use cases, lists can also be used in the dynamic page layout.
+                 >  - As per Fiori3 Lists are mostly used in the master list for a master-detail scenario using the flexible column layout, as well as in popovers or dialogs. For certain use cases, lists can also be used in the dynamic page layout.
 
-  And as per my understanding in general, form does not shows huge list of data. We can use select, combobox,menu etc for it. Please let me know in case my understanding is correct.
+>   And as per my understanding in general, form does not shows huge list of data. We can use select, combobox,menu etc for it. Please let me know in case my understanding is correct.
