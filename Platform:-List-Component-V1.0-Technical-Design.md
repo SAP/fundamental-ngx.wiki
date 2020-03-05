@@ -48,8 +48,8 @@ To loop the list of items contained within this control.
 #### `[noDataText]="no data present"` 
 When the list contains no items then this message will be displayed.
 
-#### `disabled: Boolean` 
-link can be in enabled or disabled status.
+#### `[isBorderless]="true|false"` 
+Sets whether or not to show item borders.
 
 #### `title: string`
 A tooltip text will be displayed on long mouse-hover.
