@@ -51,10 +51,24 @@ When the list contains no items then this message will be displayed.
 #### `[isBorderless]="true|false"` 
 Sets whether or not to show item borders.
 
-#### `title: string`
-A tooltip text will be displayed on long mouse-hover.
+#### `[grouping]="true|false"`
+List items can be grouped. If it set to true <fdp-(list item type)-item> will have group header attribute value.
+
+#### `[mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"`
+
+     The list can have several modes. The respective property (Mode) allows the following selection methods:
+
+      * None
+*       SingleSelectMaster (used to pick one item with no additional indicator, as in the master list for a master- 
+*       detail scenario with the flexible column layout)
+*       SingleSelectLeft (used to pick one item using a radio button on the far left)
+*       MultiSelect (used to pick several items from the list using checkboxes on the far left). The Shift key can be used to select a range.
+*       Delete (used to delete items from the list using a delete indicator on the far right)
 
 
+#### `[background]="solid|translucent|transparent"`
+      Sets the background style for the controller. 
+      Depending on the theme, we can change the state of the background from Solid/to Translucent/to Transparent.
 ##
 Template:
 
