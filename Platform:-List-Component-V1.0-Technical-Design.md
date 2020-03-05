@@ -120,12 +120,15 @@ To loop the list of items contained within this control.
 
 ### Frank
 
- * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? -  >        _ Yes you are right, sorry I misplaced, did that change now._
+ * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? -
+  > Yes you are right, sorry I misplaced, did that change now.
 
- * Is this headerText or Title / label? Let's be more specific  >           _Changes Done_
+ * Is this headerText or Title / label? Let's be more specific
+  >           _Changes Done_
 
 
- * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType _                >          -Changes Done_
+ * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType _  
+   >          -Changes Done_
 
 
 
@@ -133,7 +136,8 @@ To loop the list of items contained within this control.
 
 
  * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ? 
-                        > _ -_Added above _  _
+                      
+  > _ -_Added above _  _
 
 
 
@@ -146,9 +150,11 @@ To loop the list of items contained within this control.
 >  _                   The object list item: it consists of a title, key figure, attributes, and a status, it contains the most important information about an object.etc_
 
 
- * is mode more selectionMode-     >        _Changes Done_
+ * is mode more selectionMode- 
+ >        _Changes Done_
 
  * could this be also part of Form? Like showing some list of items?      
-                 >  - As per Fiori3 Lists are mostly used in the master list for a master-detail scenario using the flexible column layout, as well as in popovers or dialogs. For certain use cases, lists can also be used in the dynamic page layout.
 
->   And as per my understanding in general, form does not shows huge list of data. We can use select, combobox,menu etc for it. Please let me know in case my understanding is correct.
+>  - As per Fiori3 Lists are mostly used in the master list for a master-detail scenario using the flexible column layout, as well as in popovers or dialogs. For certain use cases, lists can also be used in the dynamic page layout.
+
+>   And as per my understanding in general, form does not shows huge list of data. We can use select, combobox,menu etc for it. Please let me know in case my understanding is correct. I will get it confimed with Manju as well.
