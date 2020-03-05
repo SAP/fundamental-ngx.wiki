@@ -19,7 +19,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     [headerText]="header text"
     [footerText]="footer text"
     [noDataText]="no data present"
-    [isBorderless]="true"
+    [isBorder]="all|none|inner"
     [grouping]="true|false"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [background]="solid|translucent|transparent"
@@ -48,8 +48,9 @@ To loop the list of items contained within this control.
 #### `[noDataText]="no data present"` 
 When the list contains no items then this message will be displayed.
 
-#### `[isBorderless]="true|false"` 
-Sets whether or not to show item borders.
+#### ` [isBorder]="all|none|inner"` 
+       The property Show Separators (All, Inner, None) allows only the outer lines (Inner) or all the lines (None) 
+  to be hidden when the list is used as a more structural element within a content area.
 
 #### `[grouping]="true|false"`
 List items can be grouped. If it set to true <fdp-(list item type)-item> will have group header attribute value.
