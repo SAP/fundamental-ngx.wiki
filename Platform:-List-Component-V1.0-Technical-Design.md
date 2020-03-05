@@ -21,11 +21,10 @@ List and table usually contain homogeneous data, but lists generally have rather
     [unread]="true|false"
     [grouping]="true|false"
     [contextMenu]="menulist"
+    [listType]="active|detail|detailAndActive|inactive|navigation"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [swipeTo]="LeftToRight|RightToLeft|Both"
     (delete)="handleDelete"
-    [enableBusyIndicator]="true|false"
-    [growing]="true|false"
     [background]="solid|translucent|transparent"
     (click)="gotoUserDefinedFuncion($event)" 
     >
