@@ -18,7 +18,6 @@ List and table usually contain homogeneous data, but lists generally have rather
     [headerText]="Products"
     [footerText]="footer text"
     [noDataText]="no data present"
-    [unread]="true|false"
     [grouping]="true|false"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [swipeTo]="LeftToRight|RightToLeft|Both"
