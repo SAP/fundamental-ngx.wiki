@@ -25,8 +25,9 @@ List and table usually contain homogeneous data, but lists generally have rather
     [listType]="active|detail|detailAndActive|inactive|navigation"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [swipeTo]="LeftToRight|RightToLeft|Both"
-    (delete)="handleDelete"
     [background]="solid|translucent|transparent"
+    (delete)="handleDelete"
+    (selectionChange)="onSelectionChange"
     (click)="gotoUserDefinedFuncion($event)" 
     >
     <fdp-(object/standard/action/feed/display/input)list-item/>
