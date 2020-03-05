@@ -12,17 +12,9 @@ List and table usually contain homogeneous data, but lists generally have rather
 ## Design
 
 ```
-<fdp-list
+<fdp-link
     [id]="string"
-    [headerText]="Products"
-    [footerText]="footer text"
-    [grouping]="true|false"
-    [growing]="true|false"
-    [mode]="Delete"
-    (delete)="handleDelete"
-    [enableBusyIndicator]="true|false"
-    [growing]="true|false"
-
+    [href]="string"
     [type]="standard|emphasized"
     [inverted]="true|false"
     [target]="_blank | _self | _parent | _top | framename"
@@ -31,7 +23,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     (click)="gotoUserDefinedFuncion($event)" 
     >
     <ng-content></ng-content>
-</fdp-list>
+</fdp-link>
 ```
 
 ### Property Bindings
