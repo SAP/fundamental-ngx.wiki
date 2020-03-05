@@ -20,11 +20,10 @@ List and table usually contain homogeneous data, but lists generally have rather
     [noDataText]="no data present"
     [grouping]="true|false"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
-    [swipeTo]="LeftToRight|RightToLeft|Both"
     [background]="solid|translucent|transparent"
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
-    (click)="gotoUserDefinedFuncion($event)" 
+    (click)="customFuncion($event)" 
     >
     <fdp-(object/standard/action/feed/display/input)list-item/>
 </fdp-list>
