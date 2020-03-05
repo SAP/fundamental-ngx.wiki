@@ -1,13 +1,8 @@
 # List Component
 
 ## Summary
-List and table usually contain homogeneous data, but lists generally have rather basic data, whereas the data in tables tends to be more complex. 
-
-    Lists are mostly used
-        * The master list for a master-detail scenario using the flexible column layout,
-        * In popovers or dialogs.
-
-
+Link is a navigational component and is represented through a meaningful text having distinct visual properties. Navigation is to an application defined location – a page or a resource within the application or a webpage or a resource which is outside the application, etc.
+Link will have a distinct visual cue to represent navigational action.
 
 ## Design
 
