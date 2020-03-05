@@ -21,8 +21,6 @@ List and table usually contain homogeneous data, but lists generally have rather
     [unread]="true|false"
     [grouping]="true|false"
     [contextMenu]="menulist"
-    [navigated]="true|false"
-    [listType]="active|detail|detailAndActive|inactive|navigation"
     [mode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [swipeTo]="LeftToRight|RightToLeft|Both"
     [background]="solid|translucent|transparent"
