@@ -1,4 +1,4 @@
-# Link Component
+# List Component
 
 ## Summary
 List and table usually contain homogeneous data, but lists generally have rather basic data, whereas the data in tables tends to be more complex. 
@@ -14,7 +14,7 @@ List and table usually contain homogeneous data, but lists generally have rather
 ```
 
 <fdp-list
-    [id]="string"
+    [id]="list Id"
     *ngFor="let item of listItems"
     [headerText]="Products"
     [footerText]="footer text"
