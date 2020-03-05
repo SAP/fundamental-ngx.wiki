@@ -16,7 +16,7 @@ List and table usually contain homogeneous data, but lists generally have rather
 <fdp-list
     [id]="list Id"
     *ngFor="let item of listItems"
-    [headerText]="Products"
+    [headerText]="header text"
     [footerText]="footer text"
     [noDataText]="no data present"
     [grouping]="true|false"
@@ -24,7 +24,7 @@ List and table usually contain homogeneous data, but lists generally have rather
     [background]="solid|translucent|transparent"
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
-    (click)="customFuncion($event)" 
+    (click)="customFunction($event)" 
     >
     <fdp-(object/standard/action/feed/display/input)list-item ............./>
 </fdp-list>
