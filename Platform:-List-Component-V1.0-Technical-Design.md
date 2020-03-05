@@ -45,8 +45,8 @@ To loop the list of items contained within this control.
 #### `[footerText]="footer text"` 
  footer text that appears in the List footer.
 
-#### `target: _blank | _self | _parent | _top | framename` 
-specify target where navigation window will open.
+#### `[noDataText]="no data present"` 
+When the list contains no items then this message will be displayed.
 
 #### `disabled: Boolean` 
 link can be in enabled or disabled status.
