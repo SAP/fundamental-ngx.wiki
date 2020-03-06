@@ -226,5 +226,26 @@ what we can do is to expose a `ng-template` or have bindings to be passed to the
 * _ng-template #i18n let-errros_: Pushes the error error object to the application
 
 
+## Notes
+
+* Common properties:
+  * value: T | null
+  * placeholder: string
+  * size: 'cozy' | 'compact'
+  * disabled: boolean
+  * status: 'error' | 'warning' | void
+  * name
+  * id
+  * focused: boolean
+  * ngControl: NgControl | null
+
+* Events
+  * stateChanges
+
+* Method
+  * focus()
+  
+
+
 
  
