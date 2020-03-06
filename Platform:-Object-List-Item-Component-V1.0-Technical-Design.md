@@ -22,6 +22,7 @@ The object list item is mainly used in the master list of apps, where it primari
 			[title]="{{item.name}}"
                         [titleDirection]="ltr|rtl|default"
                         [number]="{{item.number}}"
+                        [numberState]="error| information| none| success| warning"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
