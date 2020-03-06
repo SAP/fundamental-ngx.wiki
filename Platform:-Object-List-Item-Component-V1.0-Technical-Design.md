@@ -24,6 +24,7 @@ The object list item is mainly used in the master list of apps, where it primari
                         [number]="{{item.number}}"
                         [numberStatus]="error| information| none| success| warning"
                         [numberTextDirection]="ltr|rtl|default"
+                        [numberUnit]="{{item.unit}}"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
@@ -72,16 +73,8 @@ Defines number and number unit value status.
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
-#### `[selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"`
-
-     The list can have several modes. The respective property (Mode) allows the following selection methods:
-
-      * None
-*       SingleSelectMaster (used to pick one item with no additional indicator, as in the master list for a master- 
-*       detail scenario with the flexible column layout)
-*       SingleSelectLeft (used to pick one item using a radio button on the far left)
-*       MultiSelect (used to pick several items from the list using checkboxes on the far left). The Shift key can be used to select a range.
-*       Delete (used to delete items from the list using a delete indicator on the far right)
+#### `[numberUnit]="{{item.unit}}"`
+     Defines units for the item number.
 
 
 #### `[background]="solid|translucent|transparent"`
