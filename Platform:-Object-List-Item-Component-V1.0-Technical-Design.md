@@ -1,11 +1,9 @@
 # Object List Item Component
 
 ## Summary
-List and table usually contain homogeneous data, but lists generally have rather basic data, whereas the data in tables tends to be more complex. 
-
-    Lists are mostly used
-        * The master list for a master-detail scenario using the flexible column layout,
-        * In popovers or dialogs.
+The object list item is mainly used in the master list of apps, where it primarily offers a quick overview of an object within a list. 
+ The text sizes are limited (before the text truncates) and object list items usually allow the user to navigate to the details of an object.
+ Therefore, the object list item should only contain essential information that is necessary for the user to identify which object to work on first. Long descriptive texts should be avoided.
 
 
 
