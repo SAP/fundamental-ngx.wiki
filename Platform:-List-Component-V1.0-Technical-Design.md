@@ -113,6 +113,9 @@ N/A
 #### `*ngFor="let item of listItems"`
 To loop the list of items contained within this control.
 
+Item types:
+
+[ObjectListItem](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-List-Item-Component-V1.0-Technical-Design)
 ##
 ### Questions:
 
