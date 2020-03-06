@@ -28,6 +28,7 @@ The object list item is mainly used in the master list of apps, where it primari
                         [numberUnit]="{{item.unit}}"
                         [introductionText]=="{{item.introduction}}"
                         [introTextDirection]="ltr|rtl|default"
+                        [markItem]="Flagged|Favorite|Draft|Locked|LockedBy|Unsaved|UnsavedBy"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
@@ -90,6 +91,9 @@ Defines number and number unit value status.
 
 #### `[icon]="{{item.icon}}"`
     Icon that identifies the item 
+
+#### `[markItem]="Flagged|Favorite|Draft|Locked|LockedBy|Unsaved|UnsavedBy"`
+   mark the  state for the item
 
 ### Event Bindings
 
