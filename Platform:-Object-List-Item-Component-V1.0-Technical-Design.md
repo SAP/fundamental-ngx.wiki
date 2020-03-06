@@ -30,23 +30,8 @@ The object list item is mainly used in the master list of apps, where it primari
                         [introTextDirection]="ltr|rtl|default"
                         [markItem]="Flagged|Favorite|Draft|Locked|LockedBy|Unsaved|UnsavedBy"
 			[type]="{{item.active}}"
-			(press)="onListItemPress"
-			[number]="{{
-				parts:[{path:'Price'},{path:'CurrencyCode'}],
-				type: 'type.Currency',
-				formatOptions: {showMeasure: false}
-			}}"
-			[numberUnit]="{{item.currencyCode}}">
-			<fdp-first-status>
-				<fd-object-status
-					[text]="{{item.status}}"
-					[state]="{
-						path: '{{item.status}}',
-						formatter: 'ObjectListItem.Formatter.status'
-					}" />
-			</fdp-first-status>
-			<fdp-object-attribute [text]="{{item.weightMeasure}} {{item.weightUnit}}" />
-			<fdp-object-attribute [text]="{{item.width} x {{item.depth}} x {{item.Height}} {{item.dimUnit}" />
+			(click)="onitemPress">
+                         <ng-content></ng-content>
 		</fdp-object-list-item>
 </fdp-list>
 ```
@@ -97,17 +82,8 @@ Defines number and number unit value status.
 
 ### Event Bindings
 
-#### `(delete)="handleDelete"` 
- Fires when item is deleted by user interaction inside the List.
-
-#### ` (selectionChange)="onSelectionChange"` 
- Fires when selection is changed by user interaction inside the List.
-
-
-
-
-
-
+#### `(click)="onitemPress"` 
+ Fires when item is clicked.
 
 ##
 Template:
@@ -136,54 +112,6 @@ N/A
 
 ### Additional Notes
 
-#### `*ngFor="let item of listItems"`
-To loop the list of items contained within this control.
-
 ##
 ### Questions:
 
-
-
-### Frank
-
- * I am confused with the ngFor thign in there. Usually you have a list as container and list-items. so ngFor here is not the right thing what do you think? -
-  > Yes you are right, sorry I misplaced, did that change now.
-
- * Is this headerText or Title / label? Let's be more specific
-  >           _Changes Done_
-
-
- * isBorder is more like a boolean hasboarder yes no, but when you have more options it does not fit in. more like borderType _  
-   >          -Changes Done_
-
-
-
- * You should think of to support both imperative as well as declarative way so most of the bindings here first more to list item and some to its parent container. 
-     > Yes Frank, I am considering it by exploring fiori docs, angular material and primeNg to achieve the same, 
-> As of now the properties which are declared in list container as per understanding has to be set on the container level. 
-> whereas iterating a list and getting items should be in list-item. 
-> I will try to submit at least 1 list item in a couple of days with separation.
-
- * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ? 
-                      
-  > _ -_Added above _  _
-
-
-
-
-
-
-> 1.  _                 As per fiori list contains 6 list items. These items can be of various types depending on the use case and on the content they have.. _
->   _       for example:_
->  _                   The standard list item: it is used for less complex entries, such as when the user selects an item in a dialog._
->  _                   The object list item: it consists of a title, key figure, attributes, and a status, it contains the most important information about an object.etc_
-
-
- * is mode more selectionMode- 
- >        _Changes Done_
-
- * could this be also part of Form? Like showing some list of items?      
-
->  - As per Fiori3 Lists are mostly used in the master list for a master-detail scenario using the flexible column layout, as well as in popovers or dialogs. For certain use cases, lists can also be used in the dynamic page layout.
-
->   And as per my understanding in general, form does not shows huge list of data. We can use select, combobox,menu etc for it. Please let me know in case my understanding is correct. I will get it confimed with Manju as well.
