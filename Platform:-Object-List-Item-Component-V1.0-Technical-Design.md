@@ -17,15 +17,10 @@ List and table usually contain homogeneous data, but lists generally have rather
     [id]="list Id"
     [headerTitle]="header title"
     [footerText]="footer text"
-    [noDataText]="no data present"
-    [borderType]="all|none|inner"
-    [grouping]="true|false"
-    [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
-    [background]="solid|translucent|transparent"
-    (delete)="handleDelete"
-    (selectionChange)="onSelectionChange"
+     --------
     >
-    <fdp-object-list-item
+    <fdp-object-list-item *ngFor="let item of listItems"
+                        [id]="{{item.id}}"
 			[title]="{{item.name}}"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
