@@ -47,8 +47,8 @@ The object list item is mainly used in the master list of apps, where it primari
 #### `id: string` 
 id of the object list item it is optional.
 
-#### `[headerTitle]="header text"` 
- Header text that appears in the List header.
+#### `title: string` 
+ title of the of item
 
 #### `[footerText]="footer text"` 
  footer text that appears in the List footer.
