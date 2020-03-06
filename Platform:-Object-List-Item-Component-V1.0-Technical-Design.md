@@ -25,10 +25,27 @@ List and table usually contain homogeneous data, but lists generally have rather
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
     >
-    <fdp-(object/standard/action/feed/display/input)list-item 
-           *ngFor="let item of listItems"
-	   [title]="{{item.Name}}"
-	   [description]="{{item.description}}" />............./>
+    <fdp-object-list-item
+			[title]="{{item.name}}"
+			[type]="{{item.active}}"
+			(press)="onListItemPress"
+			[number]="{{
+				parts:[{path:'Price'},{path:'CurrencyCode'}],
+				type: 'type.Currency',
+				formatOptions: {showMeasure: false}
+			}}"
+			[numberUnit]="{{item.currencyCode}}">
+			<fdp-first-status>
+				<fd-object-status
+					[text]="{{item.status}}"
+					[state]="{
+						path: '{{item.status}}',
+						formatter: 'ObjectListItem.Formatter.status'
+					}" />
+			</fdp-first-status>
+			<fdp-object-attribute [text]="{{item.weightMeasure}} {{item.weightUnit}}" />
+			<fdp-object-attribute [text]="{{item.width} x {{item.depth}} x {{item.Height}} {{item.dimUnit}" />
+		</fdp-object-list-item>
 </fdp-list>
 ```
 
