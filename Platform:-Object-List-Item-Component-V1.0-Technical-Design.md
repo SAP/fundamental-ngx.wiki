@@ -21,6 +21,7 @@ The object list item is mainly used in the master list of apps, where it primari
                         [id]="{{item.id}}"
 			[title]="{{item.name}}"
                         [titleDirection]="ltr|rtl|default"
+                        [icon]="{{item.icon}}"
                         [number]="{{item.number}}"
                         [numberStatus]="error| information| none| success| warning"
                         [numberTextDirection]="ltr|rtl|default"
@@ -87,9 +88,8 @@ Defines number and number unit value status.
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
-#### `[background]="solid|translucent|transparent"`
-      Sets the background style for the controller. 
-      Depending on the theme, we can change the state of the background from Solid/ to Translucent/ to Transparent.
+#### `[icon]="{{item.icon}}"`
+    Icon that identifies the item 
 
 ### Event Bindings
 
