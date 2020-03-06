@@ -23,6 +23,7 @@ The object list item is mainly used in the master list of apps, where it primari
                         [titleDirection]="ltr|rtl|default"
                         [number]="{{item.number}}"
                         [numberStatus]="error| information| none| success| warning"
+                        [numberTextDirection]="ltr|rtl|default"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
@@ -65,8 +66,11 @@ Attribute used to hold item number. displayed on screen unlike id.
 #### ` [numberStatus]="error| information| none| success| warning"` 
 Defines number and number unit value status.
 
-#### `[grouping]="true|false"`
-List items can be grouped. If it set to true <fdp-(list item type)-item> will have group header attribute value.
+#### `[numberTextDirection]="ltr|rtl|default"`
+ Position text of the item number in below directions.
+1. LTR (left-to-right): left-to-right text direction
+1. RTL (right-to-left): right-to-left text direction
+1. default: the item title inherits the text direction from its parent controller.
 
 #### `[selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"`
 
