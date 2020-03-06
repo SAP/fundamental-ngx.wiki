@@ -25,6 +25,8 @@ The object list item is mainly used in the master list of apps, where it primari
                         [numberStatus]="error| information| none| success| warning"
                         [numberTextDirection]="ltr|rtl|default"
                         [numberUnit]="{{item.unit}}"
+                        [introductionText]=="{{item.introduction}}"
+                        [introTextDirection]="ltr|rtl|default"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
@@ -76,6 +78,14 @@ Defines number and number unit value status.
 #### `[numberUnit]="{{item.unit}}"`
      Defines units for the item number.
 
+#### `[introductionText]=="{{item.introduction}}"`
+     consists of introductory text for the item.
+
+#### `[introTextDirection]="ltr|rtl|default"`
+ Position text of the item introduction in below directions.
+1. LTR (left-to-right): left-to-right text direction
+1. RTL (right-to-left): right-to-left text direction
+1. default: the item title inherits the text direction from its parent controller.
 
 #### `[background]="solid|translucent|transparent"`
       Sets the background style for the controller. 
