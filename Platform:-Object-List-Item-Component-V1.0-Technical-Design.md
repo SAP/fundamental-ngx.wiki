@@ -28,7 +28,7 @@ The object list item is mainly used in the master list of apps, where it primari
                         [numberUnit]="{{item.unit}}"
                         [introductionText]=="{{item.introduction}}"
                         [introTextDirection]="ltr|rtl|default"
-                        [markItem]="Flagged|Favorite|Draft|Locked|LockedBy|Unsaved|UnsavedBy"
+                        [markItem]="Flagged|& Favorite |&Draft |& Locked |& LockedBy |& Unsaved |& UnsavedBy"
 			[type]="{{item.active}}"
 			(click)="onitemPress">
                          <ng-content></ng-content>
@@ -77,8 +77,9 @@ Defines number and number unit value status.
 #### `[icon]="{{item.icon}}"`
     Icon that identifies the item 
 
-#### `[markItem]="Flagged|Favorite|Draft|Locked|LockedBy|Unsaved|UnsavedBy"`
-   mark the  state for the item
+#### `[markItem]="Flagged|&Favorite|&Draft|&Locked|&LockedBy|&Unsaved|&UnsavedBy":any`
+   Item can be marked using any of the above mentioned types. 
+    Item can have more than 1 mark type as well.
 
 ### Event Bindings
 
