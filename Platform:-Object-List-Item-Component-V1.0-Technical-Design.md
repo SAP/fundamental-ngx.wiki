@@ -21,6 +21,7 @@ The object list item is mainly used in the master list of apps, where it primari
                         [id]="{{item.id}}"
 			[title]="{{item.name}}"
                         [titleDirection]="ltr|rtl|default"
+                        [number]="{{item.number}}"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
@@ -57,8 +58,8 @@ id of the object list item it is optional.
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
-#### `[noDataText]="no data present"` 
-When the list contains no items then this message will be displayed.
+#### `[number]="{{item.number}}:string"` 
+attribute used to hold item number. displayed on screen unlike id.
 
 #### ` [borderType]="all|none|inner"` 
        The property Show Separators (All, Inner, None) allows only the outer lines (Inner) or all the lines (None) 
