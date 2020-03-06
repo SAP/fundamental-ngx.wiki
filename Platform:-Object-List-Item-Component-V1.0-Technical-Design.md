@@ -47,7 +47,7 @@ List and table usually contain homogeneous data, but lists generally have rather
 ### Property Bindings
 
 #### `id: string` 
-id of the list component it is optional.
+id of the object list item it is optional.
 
 #### `[headerTitle]="header text"` 
  Header text that appears in the List header.
