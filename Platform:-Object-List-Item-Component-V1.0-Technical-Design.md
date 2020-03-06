@@ -22,7 +22,7 @@ The object list item is mainly used in the master list of apps, where it primari
 			[title]="{{item.name}}"
                         [titleDirection]="ltr|rtl|default"
                         [number]="{{item.number}}"
-                        [numberState]="error| information| none| success| warning"
+                        [numberStatus]="error| information| none| success| warning"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
@@ -62,9 +62,8 @@ id of the object list item it is optional.
 #### `[number]="{{item.number}}:string"` 
 attribute used to hold item number. displayed on screen unlike id.
 
-#### ` [borderType]="all|none|inner"` 
-       The property Show Separators (All, Inner, None) allows only the outer lines (Inner) or all the lines (None) 
-  to be hidden when the list is used as a more structural element within a content area.
+#### ` [numberStatus]="error| information| none| success| warning"` 
+defines number and number unit value status.
 
 #### `[grouping]="true|false"`
 List items can be grouped. If it set to true <fdp-(list item type)-item> will have group header attribute value.
