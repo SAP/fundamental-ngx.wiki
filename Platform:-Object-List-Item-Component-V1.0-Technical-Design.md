@@ -112,7 +112,7 @@ N/A
 ### Related Modules
 
 ### Additional Notes
-
+[List signature](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
 ##
 ### Questions:
 
