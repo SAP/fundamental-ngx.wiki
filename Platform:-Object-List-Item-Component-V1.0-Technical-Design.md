@@ -53,9 +53,9 @@ id of the object list item it is optional.
 
 #### `[titleDirection]="ltr|rtl|default"` 
  Position text of the item title in below positions.
-1. LTR (left-to-right)
-1. RTL (right-to-left).
-1. default: the item title inherits the text direction from its parent.
+1. LTR (left-to-right): left-to-right text direction
+1. RTL (right-to-left): right-to-left text direction
+1. default: the item title inherits the text direction from its parent controller.
 
 #### `[noDataText]="no data present"` 
 When the list contains no items then this message will be displayed.
