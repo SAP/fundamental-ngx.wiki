@@ -60,10 +60,10 @@ id of the object list item it is optional.
 1. default: the item title inherits the text direction from its parent controller.
 
 #### `[number]="{{item.number}}:string"` 
-attribute used to hold item number. displayed on screen unlike id.
+Attribute used to hold item number. displayed on screen unlike id.
 
 #### ` [numberStatus]="error| information| none| success| warning"` 
-defines number and number unit value status.
+Defines number and number unit value status.
 
 #### `[grouping]="true|false"`
 List items can be grouped. If it set to true <fdp-(list item type)-item> will have group header attribute value.
