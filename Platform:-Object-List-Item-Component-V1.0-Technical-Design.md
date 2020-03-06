@@ -20,6 +20,7 @@ The object list item is mainly used in the master list of apps, where it primari
     <fdp-object-list-item *ngFor="let item of listItems"
                         [id]="{{item.id}}"
 			[title]="{{item.name}}"
+                        [titleDirection]="ltr|rtl|default"
 			[type]="{{item.active}}"
 			(press)="onListItemPress"
 			[number]="{{
@@ -50,8 +51,11 @@ id of the object list item it is optional.
 #### `title: string` 
  title of the of item
 
-#### `[footerText]="footer text"` 
- footer text that appears in the List footer.
+#### `[titleDirection]="ltr|rtl|default"` 
+ Position text of the item title in below positions.
+1. LTR (left-to-right)
+1. RTL (right-to-left).
+1. default: the item title inherits the text direction from its parent.
 
 #### `[noDataText]="no data present"` 
 When the list contains no items then this message will be displayed.
