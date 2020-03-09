@@ -3,68 +3,36 @@
 ## Summary
 The text input is used to enter single of text. When empty, it can hold a placeholder similar to a select component. You can define the height and width of the text input and also determine specific behaviour when handling texts.
 
-## Design:
+## Example
 
 ```html
 <fdp-input
-[size]="cozy|compact"
-[labelIcon]="icon-name"
-[isMandatory]="false | true"
-[placeholderText]="Start writing something"
-[state]="disabled|warning|valid|invalid|readonly"
-[maxLength]="35"
-[disabled]="true | false"
->
+  [id]="inputID"
+  [size]="cozy|compact"
+  [placeholder]="Start writing something"
+  [maxLength]="35"
+  [disabled]="true | false">
 </fdp-input>
 ```
-## Usage with Forms:
-```html
-<fdp-form-field #ff9 
-[id]="'Detailed description'" 
-[placeholder]="'Start entering detailed description'" 
-hint="This is the inline help that comes as a tooltip" 
-zone="zLeft" 
-required="true" 
-[validators]="inputValidator">
-   <fdp-input [formControl]="ff9.formControl" [size]="'cozy'"></fdp-input>
-</fdp-form-field>
-```
+
+## Design
+
+The Input has the same features and functionality as the [Input](https://sap.github.io/fundamental-ngx/#/core/input) component in Fundamental NGX: Core. As such, the Platform Input component will be a wrapper around the Core Input component and will provide identical bindings as Input. Additionally, since this is an input element, it needs to implement the FormFieldControl as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts).
 
 ### Property Bindings
 
 #### `size: string`
 can be `cozy` or `compact` type of input form factors
 
-#### `labelIcon: string`
-An icon alongside the label to indicate that inline help is available. Part of Label Component(?).
-
-#### `isMandatory: boolean`
-Whether the input is required(asterisk) to be filled. Part of Label Component.
-
-#### `state: string`
-Can be one of `disabled|warning|valid|invalid|readonly`. The `helpMessage` will take the appropriate state's colour.
-
 #### `maxlength: number`
 maxlength variable is used to restrict the length of the input values.
 
-### Property Bindings in `fdp-form-field`
 #### `id: string`
 The label for this form field.
-
-#### `hint: string`
-The text part of inline help that appears as a tooltip. Handled by `form-field`.
 
 #### `placeholder: string`
 The prompt text that is displayed when the input field is empty. Handled by `form-field`.
 
-#### `validators: ValidatorsFn[]`
-array of validations that will be applied to this input.
-eg in the above html snippet, `[validators]="inputValidator"`, `inputValidator` will be something like this: 
-```ts
-this.inputValidator = [
-      Validators.maxLength(5), //allows max length of 5 characters
-      Validators.pattern('[a-zA-Z ]*')   //allows only text as input
-    ];
 ```
 
 ---
