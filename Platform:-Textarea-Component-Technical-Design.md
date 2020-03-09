@@ -3,7 +3,7 @@
 ## Summary
 The text area is used to enter multiple lines of text. When empty, it can hold a placeholder similar to an input. You can define the height and width of the text area and also determine specific behavior when handling long texts.
 
-## Design:
+## Example
 
 ```html
 <fdp-textarea
@@ -15,22 +15,15 @@ The text area is used to enter multiple lines of text. When empty, it can hold a
 [rows]="7"
 [height]="200px|16rem"
 [cols]="25"
-[showExceededText]="true"
 >
 </fdp-textarea>
 ```
-## Usage with Forms:
-```html
-<fdp-form-field #ff9 
-[id]="'Detailed description'" 
-[placeholder]="'Start entering detailed description'" 
-hint="This is the inline help that comes as a tooltip" 
-zone="zLeft" 
-required="true" 
-[validators]="textareaValidator">
-   <fdp-textarea [formControl]="ff9.formControl" [size]="'cozy'"></fdp-textarea>
-</fdp-form-field>
-```
+
+
+## Design
+
+The Input has the same features and functionality as the [Textarea](https://sap.github.io/fundamental-ngx/#/core/textarea) component in Fundamental NGX: Core. As such, the Platform Textarea component will be a wrapper around the Core Textarea component and will provide identical bindings as Textarea. Additionally, since this is an input element, it needs to implement the FormFieldControl as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts).
+
 ### Property Bindings in `fdp-textarea`
 
 #### `size: string`
@@ -54,42 +47,12 @@ Height of the textarea. If both `rows` and `height` are specified, `height` over
 #### `cols: string`
 Specifies the visible width of a text area in characters. 
 
-#### `showExceededText: boolean`
-Turns on the counter, which shows the remaining or exceeded number of characters.
-
-### Property Bindings in `fdp-form-field`
 #### `id: string`
 The label for this form field.
-
-#### `hint: string`
-The text part of inline help that appears as a tooltip. Handled by `form-field`.
 
 #### `placeholder: string`
 The prompt text that is displayed when the input field is empty. Handled by `form-field`.
 
-#### `validators: ValidatorsFn[]`
-array of validations that will be applied to this textarea.
-eg in the above html snippet, `[validators]="textareaValidator"`, `textareaValidator` will be something like this: 
-```ts
-this.textareaValidator = [
-      Validators.maxLength(5), //allows max length of 5 characters
-      Validators.pattern('[a-zA-Z ]*')   //allows only text as input
-    ];
-```
-
-
-### Removed:
-#### `required: boolean`
-Whether the textarea is required(asterisk) to be filled. Handled by `form-field`.
-
-#### `state: string`
-Can be one of `disabled|warning|valid|invalid|readonly`. The `helpMessage` will take the appropriate state's color.
-
-#### `helpMessage: string`
-A short message to provide feedback to users.  
-
-#### `maxLength: string`
-The maximum number of characters that can be entered in this textarea.
 
 ---
 
