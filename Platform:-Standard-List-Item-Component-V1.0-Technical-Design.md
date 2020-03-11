@@ -120,3 +120,5 @@ Are used along with this component.
 ##
 ### Questions:
 
+**Kevin:**
+* Remove `titleDirection` and `introTextDirection`, 'RTL' should be handled internally by the component, ideally by CSS rules or alternatively using the [RtlService](https://github.com/SAP/fundamental-ngx/blob/master/libs/core/src/lib/utils/services/rtl.service.ts)
