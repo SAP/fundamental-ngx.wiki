@@ -105,9 +105,9 @@ N/A
 ### Interfaces and Types
  
 ### Related Modules
-ObjectAttribute
-ObjectStatus
-ObjectMarker
+1. ObjectAttribute
+1. [Object Status](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Status-Component-Technical-Design)
+1. ObjectMarker
 
 
 ### Additional Notes
