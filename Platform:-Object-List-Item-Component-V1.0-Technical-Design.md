@@ -53,18 +53,26 @@ id of the object list item it is optional.
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
+```ts
+export type directions = 'ltr'|'rtl'|'default';
+```
 #### `[number]="{{item.number}}:string"` 
 Attribute used to hold item number. displayed on screen unlike id.
 
 #### ` [numberStatus]="error| information| none| success| warning"` 
 Defines number and number unit value status.
-
+```ts
+export type status = 'error| information| none| success| warning';
+```
 #### `[numberTextDirection]="ltr|rtl|default"`
  Position text of the item number in below directions.
 1. LTR (left-to-right): left-to-right text direction
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
+```ts
+export type directions = 'ltr'|'rtl'|'default';
+```
 #### `[numberUnit]="{{item.unit}}"`
      Defines units for the item number.
 
@@ -77,6 +85,9 @@ Defines number and number unit value status.
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
+```ts
+export type directions = 'ltr'|'rtl'|'default';
+```
 #### `[icon]="{{item.icon}}"`
     Icon that identifies the item 
 
