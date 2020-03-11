@@ -36,4 +36,4 @@ export type Direction = 'ltr'|'rtl'|'default';
 ### Eventbinding
 
 #### `[click]="onAttributeclick()'"`
-Event fired on click of attributee.
+Event fired on click of attribute.
