@@ -115,7 +115,8 @@ To loop the list of items contained within this control.
 
 Item types:
 
-[ObjectListItem](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-List-Item-Component-V1.0-Technical-Design)
+1. [Object List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-List-Item-Component-V1.0-Technical-Design)
+1. [Standard List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Standard-List-Item-Component-V1.0-Technical-Design)
 ##
 ### Questions:
 
