@@ -16,29 +16,28 @@
 ## Example
 
 ```html
-<fdp-object-attribute [active]="true|false'"
-                      [textDirection]="ltr|rtl|default"
-                      [title]="title"
+<fdp-object-marker    [type]="markerType"
+                      [visibleMarker]="textOnly|iconOnly|......"
                       (click)="onpress()">
-                       attribute text</fdp-object-attribute>
+                       {{marker text}}</fdp-object-attribute>
 ```
 
 ## Design
 
 ### Property Bindings
 
-#### `[active]="true|false'":boolean`
+#### `[type]="true|false'":boolean`
 
 Defines Object Attribute text is selectable for the user.
 once value of the text property becomes active and acts like a link. 
 
 on text presence, active property will be set to true.
 
-#### `[textDirection]:Direction`
+#### `[textDirection]: MarkerType `
 
-By default object attributes inherits the text direction from its parent component.
+
 ```ts
-export type Direction = 'ltr'|'rtl'|'default';
+export type MarkerType = 'Favorite'|'flagged'|'Locked'|'LockedBy'|'Unsaved'|'UnsavedBy'|'Draft';
 ```
 
 #### `[title]="attribute title'":string`
