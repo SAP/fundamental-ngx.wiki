@@ -33,6 +33,10 @@ The ObjectStatus component is used to highlight the status of an object by color
 <!-- Status with Large style -->
 <fd-object-status [large]="true" [status]="'negative'" [glyph]="'status-negative'">Negative</fd-object-status>
 
+<!-- Status with clickable style -->
+<fd-object-status [clickable]="true" [status]="'informative'" >informative</fd-object-status>
+  <fd-object-status [large]="true" [clickable]="true" [inverted]="true" [color]="item">Inverted Informative</fd-object-status>
+
 ```
 
 ## Design
