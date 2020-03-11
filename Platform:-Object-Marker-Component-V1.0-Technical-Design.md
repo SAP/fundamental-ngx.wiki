@@ -16,7 +16,9 @@
 ## Example
 
 ```html
-<fdp-object-marker    [type]="markerType"
+<fdp-object-marker    
+                      [id]="id of the element'"
+                      [type]="markerType"
                       [show]="iconOnly|textOnly|iconAndText"
                       (click)="onpress()">
                        {{marker text}}</fdp-object-attribute>
