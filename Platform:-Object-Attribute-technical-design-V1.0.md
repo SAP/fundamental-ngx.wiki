@@ -1,42 +1,34 @@
 # Object Attribute
 
 ## Summary
-The ObjectStatus component is used to highlight the status of an object by coloring the text.
+This component displays normal or active text and fires a press event when the user chooses the active text.
 
 ## Example
 
 ```html
-<!-- Basic statuses -->
-<fdp-object-status [status]="'negative'">Negative Status</fdp-object-status>
-<fdp-object-status [status]="'critical'">Critical Status</fdp-object-status>
-<fdp-object-status [status]="'positive'">Positive Status</fdp-object-status>
-<fdp-object-status [status]="'informative'">Informative Status</fdp-object-status>
-<fdp-object-status [status]="'neutral'">Neutral Status</fdp-object-status>
-
-<!-- Status with icon -->
-<fdp-object-status [status]="'positive'" [icon]="'thumbs-up-icon'">Positive Status</fdp-object-status>
-
-<!-- Status with predefined colors -->
-<fdp-object-status [color]="'dark red'">Dark Red Status</fdp-object-status>
-<fdp-object-status [color]="'red'">Red Status</fdp-object-status>
-<fdp-object-status [color]="'yellow'">Yellow Status</fdp-object-status>
+<fdp-object-attribute [active]="true|false'"
+                      [textDirection]="ltr|rtl|default"
+                      [title]="title"
+                      (press)="onpress()">
+                       attribute text</fdp-object-attribute>
 ```
 
 ## Design
 
 ### Property Bindings
 
-#### `status: ObjectStatusValue`
+#### `[active]="true|false'":boolean`
 
-Sets status of component. Limited to valid ObjectStatusValues. The enclosed string and/or icon will be colored according to the status value. This property cannot be used with the `color` property.
+Defines Object Attribute text is selectable for the user.
+once value of the text property becomes active and acts like a link. 
+when we have some text then this property will be set to true.
 
+#### `[textDirection]:Directions`
+
+By default object attributes inherits the text direction from its parent component.
 ```ts
-export type ObjectStatusValue = 'negative' | 'critical' | 'positive' | 'informative' | 'neutral';
+export type Directions = 'ltr'|'rtl'|'default';
 ```
-
-#### `icon: string`
-
-Icon class string.
 
 #### `color: ObjectStatusColor`
 
