@@ -92,6 +92,7 @@ Template:
 
 ```
 <li fd-list-item id="listitem”………………….>
+<fd-object-status [inverted]="true|false" [clickable]="true|false"......
  <ng-content></ng-content>
 </li>
 ```
