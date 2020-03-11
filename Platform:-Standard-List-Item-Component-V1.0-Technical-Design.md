@@ -74,10 +74,10 @@ Attribute used to hold item number. displayed on screen unlike id.
 
 
 #### `[infoTextDirection]:Direction` 
- Position text of the item title in below positions.
+ Position text of the item information in below positions.
 1. LTR (left-to-right): left-to-right text direction
 1. RTL (right-to-left): right-to-left text direction
-1. default: the item title inherits the text direction from its parent controller.
+1. default: the item information inherits the text direction from its parent controller.
 
 ```ts
 export type Direction = 'ltr'|'rtl'|'default';
