@@ -22,10 +22,10 @@ The standard list item is used for less complex datasets (for example, when the 
                         [adaptTitleSize]="{{item.(true|false)}}"
                         [description]=="{{item. description}}"
 			[wrapping]="{{item.(true|false)}}"
-                        [additionInformation]="{{item.information}}"
-                        [state]="{{item.informationState}}"
-                        [stateInverted]="{{item.(true|false)}}"
-                        [infoDirection]="{{item.(ltr|rtl|default)}}"
+                        [infoText]="{{item.information}}"
+                        [infoTextState]="{{item.informationState}}"
+                        [infoTextStateInverted]="{{item.(true|false)}}"
+                        [infoTextDirection]="{{item.(ltr|rtl|default)}}"
 			(click)="onitemPress">
 		</fdp-standard-list-item>
 </fdp-list>
@@ -48,40 +48,29 @@ id of the standard list item it is optional.
 ```ts
 export type Direction = 'ltr'|'rtl'|'default';
 ```
-#### `[number]="{{item.number}}:string"` 
-Attribute used to hold item number. displayed on screen unlike id.
 
-#### ` [numberStatus]:Status` 
-Defines number and number unit value status.
+#### `[icon]="{{item.icon}}"`
+    Icon that identifies the item
+
+#### `[adaptTitleSize]="{{item.(true|false)}}"`
+    By default, the title font is larger if the description is empty. If you have list items with and without a description, this results in differently sized titles that are harder to read. In this case, switch off the title size adaptation (AdaptTitleSize).
+
+#### `[wrapping]="{{item.(true|false)}}""`
+The title and description can wrap, the semantic info text does not wrap or truncate.
+
+#### `[description]=="{{item. description}}"`
+A short description (left-aligned below the title)
+
+#### `[additionInformation]="{{item.information}}"`
+Additional Information
+                    
+#### `[state]:Status`
+Defines information status.
 ```ts
 export type Status = 'error| information| none| success| warning';
-```
-#### `[numberTextDirection]:Direction`
- Position text of the item number in below directions.
-1. LTR (left-to-right): left-to-right text direction
-1. RTL (right-to-left): right-to-left text direction
-1. default: the item title inherits the text direction from its parent controller.
 
-```ts
-export type Direction = 'ltr'|'rtl'|'default';
-```
-#### `[numberUnit]="{{item.unit}}"`
-     Defines units for the item number.
-
-#### `[introductionText]=="{{item.introduction}}"`
-     consists of introductory text for the item.
-
-#### `[introTextDirection]:Directions"`
- Position text of the item introduction in below directions.
-1. LTR (left-to-right): left-to-right text direction
-1. RTL (right-to-left): right-to-left text direction
-1. default: the item title inherits the text direction from its parent controller.
-
-```ts
-export type Direction = 'ltr'|'rtl'|'default';
-```
-#### `[icon]="{{item.icon}}"`
-    Icon that identifies the item 
+#### `[stateInverted]="{{item.(true|false)}}"` 
+Attribute used to hold item number. displayed on screen unlike id.
 
 ### Event Bindings
 
@@ -108,17 +97,13 @@ N/A
 ### Interfaces and Types
  
 ### Related Modules
-1. [Object Attribute](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Attribute-technical-design-V1.0)
 1. [Object Status](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Status-Component-Technical-Design)
-1. [Object Marker](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Marker-Component-V1.0-Technical-Design)
 1. [List signature](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
 
 
 ### Additional Notes
 1. List signature
-1. ObjectAttribute
 1. ObjectStatus
-1. ObjectMarker
 
 Are used along with this component.
 ##
