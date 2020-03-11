@@ -21,9 +21,10 @@ The standard list item is used for less complex datasets (for example, when the 
                         [iconClickable]="{{item.(true|false)}}"
                         [adaptTitleSize]="{{item.(true|false)}}"
                         [description]=="{{item. description}}"
-                        [introTextDirection]="{{item.(ltr|rtl|default)}}"
 			[wrapping]="{{item.(true|false)}}"
                         [additionInformation]="{{item.information}}"
+                        [state]="{{item.informationState}}"
+                        [stateInverted]="{{item.(true|false)}}"
                         [infoDirection]="{{item.(ltr|rtl|default)}}"
 			(click)="onitemPress">
 		</fdp-standard-list-item>
@@ -33,7 +34,7 @@ The standard list item is used for less complex datasets (for example, when the 
 ### Property Bindings
 
 #### `id: string` 
-id of the object list item it is optional.
+id of the standard list item it is optional.
 
 #### `title: string` 
  title of the of item
