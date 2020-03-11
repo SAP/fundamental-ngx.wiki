@@ -108,13 +108,16 @@ N/A
 1. ObjectAttribute
 1. [Object Status](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Status-Component-Technical-Design)
 1. ObjectMarker
+1. [List signature](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
 
 
 ### Additional Notes
-[List signature](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
-ObjectAttribute
-ObjectStatus
-ObjectMarker
+1. List signature
+1. ObjectAttribute
+1. ObjectStatus
+1. ObjectMarker
+
+Are used along with this component.
 ##
 ### Questions:
 
