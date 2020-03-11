@@ -118,7 +118,7 @@ N/A
 ### Related Modules
 1. [Object Attribute](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Attribute-technical-design-V1.0)
 1. [Object Status](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Status-Component-Technical-Design)
-1. ObjectMarker
+1. [Object Marker](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Marker-Component-V1.0-Technical-Design)
 1. [List signature](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
 
 
