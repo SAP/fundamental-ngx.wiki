@@ -1,7 +1,7 @@
 # Object Attribute
 
 ## Summary
-This component displays normal or active text and fires a press event when the user chooses the active text.
+This component displays normal or active text and fires a onclick event when the user chooses the active text.
 
 ## Example
 
@@ -9,7 +9,7 @@ This component displays normal or active text and fires a press event when the u
 <fdp-object-attribute [active]="true|false'"
                       [textDirection]="ltr|rtl|default"
                       [title]="title"
-                      (press)="onpress()">
+                      (click)="onpress()">
                        attribute text</fdp-object-attribute>
 ```
 
@@ -21,7 +21,8 @@ This component displays normal or active text and fires a press event when the u
 
 Defines Object Attribute text is selectable for the user.
 once value of the text property becomes active and acts like a link. 
-when we have some text then this property will be set to true.
+
+on text presence, active property will be set to true.
 
 #### `[textDirection]:Direction`
 
@@ -30,15 +31,9 @@ By default object attributes inherits the text direction from its parent compone
 export type Direction = 'ltr'|'rtl'|'default';
 ```
 
-#### `color: ObjectStatusColor`
+#### `[title]="attribute title'":string`
 
-Sets color of ObjectStatus text and/or icon. This property cannot be used with the `status` property.
+### Eventbinding
 
-```ts
-export type ObjectStatusColor = 'dark red' | 'red' | 'yellow' | 'green' |
-    'blue' | 'teal' | 'purple' | 'pink';
-```
-
-### Projected Content
-
-The string content of the ObjectStatus component will be displayed.
+#### `[click]="onAttributeclick()'"`
+Event fired on click of attributee.
