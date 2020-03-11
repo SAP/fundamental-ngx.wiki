@@ -31,7 +31,7 @@ The object list item is mainly used in the master list of apps, where it primari
 			[type]="{{item.active}}"
 			(click)="onitemPress">
                          <fdp-object-attribute [textActive]="{{item.(true|false)}}"....../>
-                         <fd-object-status [objectStatus]=“{{item.(critical..)}}” [message]=“{{item.(critical..)}}”/> 
+                         <fd-object-status [objectStatus]=“{{item.(critical..)}}” [message]=“{{item.(critical..)}}”>{{item.text}}</fd-object-status> 
                         <fdp-object-marker [marker]="{{item.Flagged}}" [visibleItem]=“{{item.(icons)}}”..../>
 
                          <ng-content></ng-content>
