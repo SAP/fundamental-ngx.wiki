@@ -17,7 +17,7 @@
 
 ```html
 <fdp-object-marker    [type]="markerType"
-                      [visibleMarker]="textOnly|iconOnly|......"
+                      [show]="iconOnly|textOnly|iconAndText"
                       (click)="onpress()">
                        {{marker text}}</fdp-object-attribute>
 ```
@@ -26,23 +26,23 @@
 
 ### Property Bindings
 
-#### `[type]="true|false'":boolean`
-
-Defines Object Attribute text is selectable for the user.
-once value of the text property becomes active and acts like a link. 
-
-on text presence, active property will be set to true.
-
-#### `[textDirection]: MarkerType `
-
+#### `[type]: MarkerType `
+Type of markers.
 
 ```ts
-export type MarkerType = 'Favorite'|'flagged'|'Locked'|'LockedBy'|'Unsaved'|'UnsavedBy'|'Draft';
+export type MarkerType = 'favorite'|'flagged'|'locked'|'lockedBy'|'unsaved'|'unsavedBy'|'draft';
 ```
 
-#### `[title]="attribute title'":string`
+
+#### `[show]: ShowInMarker `
+what to be visible in marker
+
+```ts
+export type ShowInMarker = iconOnly|textOnly|iconAndText;
+```
+
 
 ### Eventbinding
 
-#### `[click]="onAttributeclick()'"`
-Event fired on click of attribute.
+#### `[click]="onMarkerclick()'"`
+Event fired on click of Marker.
