@@ -22,7 +22,7 @@ The ObjectStatus component is used to highlight the status of an object by color
 <fdp-object-status [color]="'3'">Yellow Status</fdp-object-status>
 
 <!-- Status with Inverted style -->
-<fd-object-status [inverted]="true" [status]="'negative'"  [message]="'Inverted Negative'">negative</fd-object-status>
+<fd-object-status [inverted]="true" [status]="'negative'" >negative</fd-object-status>
 
 <!-- Status with Inverted style with Icon -->
 <fd-object-status [inverted]="true" [status]="'informative'" [glyph]="'hint'">Inverted Informative</fd-object-status>
