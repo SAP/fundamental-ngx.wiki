@@ -17,9 +17,22 @@ The ObjectStatus component is used to highlight the status of an object by color
 <fdp-object-status [status]="'positive'" [icon]="'thumbs-up-icon'">Positive Status</fdp-object-status>
 
 <!-- Status with predefined colors -->
-<fdp-object-status [color]="'dark red'">Dark Red Status</fdp-object-status>
-<fdp-object-status [color]="'red'">Red Status</fdp-object-status>
-<fdp-object-status [color]="'yellow'">Yellow Status</fdp-object-status>
+<fdp-object-status [color]="'1'">Dark Red Status</fdp-object-status>
+<fdp-object-status [color]="'2'">Red Status</fdp-object-status>
+<fdp-object-status [color]="'3'">Yellow Status</fdp-object-status>
+
+<!-- Status with Inverted style -->
+<fd-object-status [inverted]="true" [status]="'negative'"  [message]="'Inverted Negative'">negative</fd-object-status>
+
+<!-- Status with Inverted style with Icon -->
+<fd-object-status [inverted]="true" [status]="'informative'" [glyph]="'hint'">Inverted Informative</fd-object-status>
+
+<!-- Status with Inverted Large style -->
+<fd-object-status [large]="true" [inverted]="true" [status]="'negative'" [glyph]="'status-negative'">Inverted Large</fd-object-status>
+
+<!-- Status with Large style -->
+<fd-object-status [large]="true" [status]="'negative'" [glyph]="'status-negative'">Negative</fd-object-status>
+
 ```
 
 ## Design
