@@ -16,7 +16,6 @@ The standard list item is used for less complex datasets (for example, when the 
     <fdp-standard-list-item *ngFor="let item of listItems"
                         [id]="{{item.id}}"
 			[title]="{{item.name}}"
-                        [titleDirection]="{{item.(ltr|rtl|default)}}"
                         [icon]="{{item.icon}}"
                         [iconClickable]="{{item.(true|false)}}"
                         [adaptTitleSize]="{{item.(true|false)}}"
@@ -25,7 +24,6 @@ The standard list item is used for less complex datasets (for example, when the 
                         [infoText]="{{item.information}}"
                         [infoTextState]="{{item.informationState}}"
                         [infoTextStateInverted]="{{item.(true|false)}}"
-                        [infoTextDirection]="{{item.(ltr|rtl|default)}}"
 			(click)="onitemPress">
 		</fdp-standard-list-item>
 </fdp-list>
@@ -38,16 +36,6 @@ id of the standard list item it is optional.
 
 #### `title: string` 
  title of the of item
-
-#### `[titleDirection]:Direction` 
- Position text of the item title in below positions.
-1. LTR (left-to-right): left-to-right text direction
-1. RTL (right-to-left): right-to-left text direction
-1. default: the item title inherits the text direction from its parent controller.
-
-```ts
-export type Direction = 'ltr'|'rtl'|'default';
-```
 
 #### `[icon]="{{item.icon}}"`
     Icon that identifies the item
@@ -72,16 +60,6 @@ export type Status = 'error| information| none| success| warning';
 #### `[infoTextStateInverted]="{{item.(true|false)}}"` 
 Attribute used to hold item number. displayed on screen unlike id.
 
-
-#### `[infoTextDirection]:Direction` 
- Position text of the item information in below positions.
-1. LTR (left-to-right): left-to-right text direction
-1. RTL (right-to-left): right-to-left text direction
-1. default: the item information inherits the text direction from its parent controller.
-
-```ts
-export type Direction = 'ltr'|'rtl'|'default';
-```
 ### Event Bindings
 
 #### `(click)="onitemPress"` 
@@ -121,4 +99,4 @@ Are used along with this component.
 ### Questions:
 
 **Kevin:**
-* Remove `titleDirection` and `introTextDirection`, 'RTL' should be handled internally by the component, ideally by CSS rules or alternatively using the [RtlService](https://github.com/SAP/fundamental-ngx/blob/master/libs/core/src/lib/utils/services/rtl.service.ts)
+* Remove `titleDirection` and `introTextDirection`, 'RTL' should be handled internally by the component, ideally by CSS rules or alternatively using the [RtlService](https://github.com/SAP/fundamental-ngx/blob/master/libs/core/src/lib/utils/services/rtl.service.ts)-> Done
