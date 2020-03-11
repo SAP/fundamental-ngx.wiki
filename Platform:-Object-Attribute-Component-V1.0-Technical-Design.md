@@ -1,7 +1,7 @@
 # Object Attribute
 
 ## Summary
-This component displays normal or active text and fires a onclick event when the user chooses the active text.
+This component displays normal or active text and fires a onclick event when the user chooses the active/clickable text.
 
 ## Example
 
