@@ -28,9 +28,12 @@ The object list item is mainly used in the master list of apps, where it primari
                         [numberUnit]="{{item.unit}}"
                         [introductionText]=="{{item.introduction}}"
                         [introTextDirection]="{{item.(ltr|rtl|default)}}"
-                        [markItem]="{{item.(Flagged|& Favorite |&Draft |& Locked |& LockedBy |& Unsaved |& UnsavedBy)}}"
 			[type]="{{item.active}}"
 			(click)="onitemPress">
+                         <fdp-object-attribute [textActive]="{{item.(true|false)}}"....../>
+                         <fd-object-status [objectStatus]=“{{item.(critical..)}}” [message]=“{{item.(critical..)}}”/> 
+                        <fdp-object-marker [marker]="{{item.Flagged}}" [visibleItem]=“{{item.(icons)}}”..../>
+
                          <ng-content></ng-content>
 		</fdp-object-list-item>
 </fdp-list>
@@ -90,13 +93,9 @@ Defines number and number unit value status.
 Template:
 
 ```
-<div id=“header”……../>
-<div id=“body”>
-<ul fd-list id="list”………………….>
+<li fd-list-item id="listitem”………………….>
  <ng-content></ng-content>
-</ul>
-</div>
-<div id=“footer” …../>
+</li>
 ```
 
 ## 
@@ -110,9 +109,16 @@ N/A
 ### Interfaces and Types
  
 ### Related Modules
+ObjectAttribute
+ObjectStatus
+ObjectMarker
+
 
 ### Additional Notes
 [List signature](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
+ObjectAttribute
+ObjectStatus
+ObjectMarker
 ##
 ### Questions:
 
