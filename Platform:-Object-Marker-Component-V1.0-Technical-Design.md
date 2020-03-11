@@ -1,7 +1,17 @@
-# Object Attribute
+# Object Marker
 
 ## Summary
-This component displays normal or active text and fires a onclick event when the user chooses the active text.
+     *  This indicates the technical status of an object.
+*       It is enabled for the dynamic page layout, snapping header, object page header, upload collection, and object list item.
+
+*       The technical status can be represented as and icon, with an icon and text, or as text only, depending on the screen size. 
+
+* Currently, the following technical statuses can be visualized by the object marker:
+1.         Flag
+1.         Favorite
+1.         Editing Status (Draft, Locked, Unsaved Changes)
+1.         The editing status is part of the draft handling concept.
+
 
 ## Example
 
