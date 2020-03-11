@@ -6,7 +6,8 @@ This component displays normal or active text and fires a onclick event when the
 ## Example
 
 ```html
-<fdp-object-attribute [active]="true|false'"
+<fdp-object-attribute [id]="id of the element'"
+                      [active]="true|false'"
                       [textDirection]="ltr|rtl|default"
                       [title]="title"
                       (click)="onpress()">
