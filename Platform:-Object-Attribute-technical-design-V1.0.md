@@ -23,11 +23,11 @@ Defines Object Attribute text is selectable for the user.
 once value of the text property becomes active and acts like a link. 
 when we have some text then this property will be set to true.
 
-#### `[textDirection]:Directions`
+#### `[textDirection]:Direction`
 
 By default object attributes inherits the text direction from its parent component.
 ```ts
-export type Directions = 'ltr'|'rtl'|'default';
+export type Direction = 'ltr'|'rtl'|'default';
 ```
 
 #### `color: ObjectStatusColor`
