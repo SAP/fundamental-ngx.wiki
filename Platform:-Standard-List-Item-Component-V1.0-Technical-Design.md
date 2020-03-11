@@ -1,11 +1,7 @@
 # Standard List Item Component
 
 ## Summary
-The object list item is mainly used in the master list of apps, where it primarily offers a quick overview of an object within a list. 
- The text sizes are limited (before the text truncates) and object list items usually allow the user to navigate to the details of an object.
- Therefore, the object list item should only contain essential information that is necessary for the user to identify which object to work on first. Long descriptive texts should be avoided.
-
-
+The standard list item is used for less complex datasets (for example, when the user selects an item in a dialog). It consists of an optional image, a title, description, and a single info text, which can contain semantic information.
 
 ## Design
 
@@ -17,25 +13,20 @@ The object list item is mainly used in the master list of apps, where it primari
     [footerText]="footer text"
      --------
     >
-    <fdp-object-list-item *ngFor="let item of listItems"
+    <fdp-standard-list-item *ngFor="let item of listItems"
                         [id]="{{item.id}}"
 			[title]="{{item.name}}"
                         [titleDirection]="{{item.(ltr|rtl|default)}}"
                         [icon]="{{item.icon}}"
-                        [number]="{{item.number}}"
-                        [numberStatus]="{{item.(error| information| none| success| warning)}}"
-                        [numberTextDirection]="{{item.(ltr|rtl|default)}}"
-                        [numberUnit]="{{item.unit}}"
-                        [introductionText]=="{{item.introduction}}"
+                        [iconClickable]="{{item.(true|false)}}"
+                        [adaptTitleSize]="{{item.(true|false)}}"
+                        [description]=="{{item. description}}"
                         [introTextDirection]="{{item.(ltr|rtl|default)}}"
-			[type]="{{item.active}}"
+			[wrapping]="{{item.(true|false)}}"
+                        [additionInformation]="{{item.information}}"
+                        [infoDirection]="{{item.(ltr|rtl|default)}}"
 			(click)="onitemPress">
-                         <fdp-object-attribute [textActive]="{{item.(true|false)}}"....../>
-                         <fd-object-status [objectStatus]=“{{item.(critical..)}}” [message]=“{{item.(critical..)}}”>{{item.text}}</fd-object-status> 
-                        <fdp-object-marker [marker]="{{item.Flagged}}" [visibleItem]=“{{item.(icons)}}”..../>
-
-                         <ng-content></ng-content>
-		</fdp-object-list-item>
+		</fdp-standard-list-item>
 </fdp-list>
 ```
 
