@@ -47,14 +47,14 @@ id of the object list item it is optional.
 #### `title: string` 
  title of the of item
 
-#### `[titleDirection]:Directions` 
+#### `[titleDirection]:Direction` 
  Position text of the item title in below positions.
 1. LTR (left-to-right): left-to-right text direction
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
 ```ts
-export type Directions = 'ltr'|'rtl'|'default';
+export type Direction = 'ltr'|'rtl'|'default';
 ```
 #### `[number]="{{item.number}}:string"` 
 Attribute used to hold item number. displayed on screen unlike id.
@@ -64,14 +64,14 @@ Defines number and number unit value status.
 ```ts
 export type Status = 'error| information| none| success| warning';
 ```
-#### `[numberTextDirection]:Directions`
+#### `[numberTextDirection]:Direction`
  Position text of the item number in below directions.
 1. LTR (left-to-right): left-to-right text direction
 1. RTL (right-to-left): right-to-left text direction
 1. default: the item title inherits the text direction from its parent controller.
 
 ```ts
-export type Directions = 'ltr'|'rtl'|'default';
+export type Direction = 'ltr'|'rtl'|'default';
 ```
 #### `[numberUnit]="{{item.unit}}"`
      Defines units for the item number.
@@ -86,7 +86,7 @@ export type Directions = 'ltr'|'rtl'|'default';
 1. default: the item title inherits the text direction from its parent controller.
 
 ```ts
-export type Directions = 'ltr'|'rtl'|'default';
+export type Direction = 'ltr'|'rtl'|'default';
 ```
 #### `[icon]="{{item.icon}}"`
     Icon that identifies the item 
