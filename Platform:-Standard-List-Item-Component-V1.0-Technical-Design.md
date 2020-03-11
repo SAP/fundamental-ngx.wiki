@@ -61,17 +61,27 @@ The title and description can wrap, the semantic info text does not wrap or trun
 #### `[description]=="{{item. description}}"`
 A short description (left-aligned below the title)
 
-#### `[additionInformation]="{{item.information}}"`
+#### `[infoText]="{{item.information}}"`
 Additional Information
                     
-#### `[state]:Status`
+#### `[infoTextState]:Status`
 Defines information status.
 ```ts
 export type Status = 'error| information| none| success| warning';
-
-#### `[stateInverted]="{{item.(true|false)}}"` 
+```
+#### `[infoTextStateInverted]="{{item.(true|false)}}"` 
 Attribute used to hold item number. displayed on screen unlike id.
 
+
+#### `[infoTextDirection]:Direction` 
+ Position text of the item title in below positions.
+1. LTR (left-to-right): left-to-right text direction
+1. RTL (right-to-left): right-to-left text direction
+1. default: the item title inherits the text direction from its parent controller.
+
+```ts
+export type Direction = 'ltr'|'rtl'|'default';
+```
 ### Event Bindings
 
 #### `(click)="onitemPress"` 
