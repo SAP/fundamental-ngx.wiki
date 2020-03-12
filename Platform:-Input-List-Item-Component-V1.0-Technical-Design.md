@@ -13,12 +13,12 @@ The input list item contains a label and any sort of input UI element.
     [footerText]="footer text"
      --------
     >
-    <fdp-action-list-item *ngFor="let item of listItems"
+    <fdp-input-list-item *ngFor="let item of listItems"
                         [id]="{{item.id}}"
 			[label]="{{item.label}}"
 			(click)="onitemPress">
                 <ng-content></ng-content>
-		</fdp-action-list-item>
+		</fdp-input-list-item>
 </fdp-list>
 ```
 
