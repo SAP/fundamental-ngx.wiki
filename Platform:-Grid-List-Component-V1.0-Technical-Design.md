@@ -1,11 +1,11 @@
 # Grid List Component
 
 ## Summary
-List and table usually contain homogeneous data, but lists generally have rather basic data, whereas the data in tables tends to be more complex. 
+As with the list and the responsive table, the grid list displays a set of items. In contrast to both controls, the grid list displays the items not in rows, but in a grid.
 
-    Lists are mostly used
-        * The master list for a master-detail scenario using the flexible column layout,
-        * In popovers or dialogs.
+The grid list is usually used as an alternative view for a list or table. It is ideal for displaying images, charts, object cards, and other content, which profit from more height (but less width).
+
+
 
 
 
@@ -13,7 +13,7 @@ List and table usually contain homogeneous data, but lists generally have rather
 
 ```
 
-<fdp-list
+<fdp-grid-list
     [id]="list Id"
     [headerTitle]="header title"
     [footerText]="footer text"
@@ -25,11 +25,11 @@ List and table usually contain homogeneous data, but lists generally have rather
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
     >
-    <fdp-(object/standard/action/feed/display/input)list-item 
+    <fdp-grid-list-item 
            *ngFor="let item of listItems"
 	   [title]="{{item.Name}}"
 	   [description]="{{item.description}}" />............./>
-</fdp-list>
+</fdp-grid-list>
 ```
 
 ### Property Bindings
