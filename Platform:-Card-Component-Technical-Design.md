@@ -73,6 +73,7 @@ Content for card counter.
 
 @From Sushma to Manju:
  Fiori 3 Design Guidelines lists Stack and Quick view cards on a page. Could you please confirm on this.
+
 @Manju: Quick view card is basically an object card(single object). This has actions at the footer of the card. And stack card is basically collection of object quick view cards.
 So, the design should have provision to accommodate these types of cards.
 We need to have footer section in the card that could enable app developer to host actions.
