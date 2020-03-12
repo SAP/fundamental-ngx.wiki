@@ -59,5 +59,5 @@ type StatusType = 'default' | 'success' | 'warning' | 'error';
 
 
 ##Notes:
-@Manju:
+@Manju/Sushma:
 Fiori3 notifications has following types - badge/icon, banner, groups. Need to relook the design
