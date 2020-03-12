@@ -152,3 +152,7 @@ Button Component.
 3). Rename compress to compact, the core has the same, it makes the user to understand it in better way.--> By Frank and Kevin.
 4). We will be having only disabled properties do not add state, it will be used while grouping button==> by Kevin
 5). Create properties for [truncate] the text when it is long, share the approach in wikki==>By Frank and Kevin
+
+##Notes:
+@Manju
+1) Button design should have provision for configuring buttons as segmented buttons(basically action button group should be merged with button) or toggle button. 
