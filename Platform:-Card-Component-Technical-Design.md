@@ -65,3 +65,11 @@ Subtitle of the card.
 #### `fdp-card-counter`
 
 Content for card counter.
+
+
+
+
+#####Questions:
+
+@From Sushma to Manju:
+ Fiori 3 Design Guidelines lists Stack and Quick view cards on a page. Could you please confirm on this.
