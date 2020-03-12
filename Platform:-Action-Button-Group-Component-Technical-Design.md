@@ -32,4 +32,12 @@ Whether or not to display overflow button in compact mode.
 The content of the ActionButtonGroup can contain any number of buttons.
 
 ### Notes
+@Manju:
+1) As per Fiori3, developers should be able to configure group of buttons(more than one) as segmented buttons where they act as radio button group.
+This is waht Fiori states:
+"A segmented button shows a group of options. Only one of the options can be active, the others remain or become inactive. Pressing an option activates it. By default, the control for segmented buttons calculates the button width and applies it to all buttons within the group. You can change this by setting the width for individual buttons.
 
+The segmented button is comparable to a radio button group control."
+[https://ux.wdf.sap.corp/fiori-design-web/button/](https://ux.wdf.sap.corp/fiori-design-web/button/)
+
+2) this should be part of button design and should no more be a separate component.
