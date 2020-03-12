@@ -73,3 +73,7 @@ If the 'icon' property is set, the avatar will be an icon avatar and the 'icon' 
 
 * If the avatar is a text type avatar, the component needs to create a one or two character abbreviation of the 'name' property. Usually take the first initials of the first and last name.
 * If the avatar is a text type avatar and there is no 'color' specified, the component needs to choose a color based on the 'name' property via some algorithm. Which ever algorithm is chosen, it needs to be consistent such that the same 'name' value results in the same color choice.
+
+## Notes
+@Manju
+1) As per Fiori3, avatar(icon type) should have an action.
