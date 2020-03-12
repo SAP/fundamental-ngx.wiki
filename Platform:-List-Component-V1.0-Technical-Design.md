@@ -119,6 +119,7 @@ Item types:
 1. [Standard List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Standard-List-Item-Component-V1.0-Technical-Design)
 1. [Action List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-List-Item-Component-V1.0-Technical-Design)
 1. [Input List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Input-List-Item-Component-V1.0-Technical-Design)
+1. [Display List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Display-List-Item-Component-V1.0-Technical-Design)
 ##
 ### Questions:
 
