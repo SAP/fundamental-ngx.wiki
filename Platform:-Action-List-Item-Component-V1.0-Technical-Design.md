@@ -52,6 +52,7 @@ N/A
 ### Additional Notes
 1. List signature
 
-Are used along with this component.
+Is used along with this component.
+In ng-content area user can insert custom data.
 ##
 ### Questions:
