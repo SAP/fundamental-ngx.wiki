@@ -35,3 +35,13 @@ The hyperlink reference of the breadcrumb item. Clicking on the breadcrumb item 
 
 * The Breadcrumb component will need to keep track of its children, and be able to calculate the sum of the child widths and spacing.
 * The Breadcrumb will need to be able to track any changes to its own width and compare against sum of child widths, in case it needs to condense its breadcrumb items into a "overflow" menu.
+
+##Notes
+@Manju/Sushma:
+1) Breadcurmb can take following types of separators:
+Slash
+Backslash
+Double slash
+Double backslash
+Greater than
+Double greater than
