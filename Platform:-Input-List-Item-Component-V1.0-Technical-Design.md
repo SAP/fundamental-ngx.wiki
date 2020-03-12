@@ -54,5 +54,12 @@ N/A
 
 Is used along with this component.
 In ng-content area user can insert custom data.
+example : input box, textarea, button, checkbox etc.
 ##
 ### Questions:
+
+from Sushma#
+Input and display list item functionality have the same features but styles and responsive behaviors are different. 
+During style, gap analysis need to enhance the signature such that only 1 component can use in both cases if possible.
+
+can we have an attribute called [componenttype]="display|input" based on which styles will change to the component? though it is deviating for Fori guideline as having them as an independent components.
