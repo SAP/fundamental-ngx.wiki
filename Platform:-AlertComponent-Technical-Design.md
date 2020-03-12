@@ -113,3 +113,14 @@ This method hides the alert component.
 Can render an alert from the code? Just pasing text adn type? (From Service)
 
 ## Comments
+@Manju
+1) This should be renamed to "Message Strip" as per Fiori.
+2) This should be reworked to match Fiori
+
+[As per fiori3 (properties)](https://ux.wdf.sap.corp/fiori-design-web/message-strip/)
+Property:showIcon – Allows you to display an icon before the text
+Property:customIcon – Allows you to display an icon from the icon library
+Property:type – Changes the semantic color and the icon in front of the message strip
+Property:text – Adds text to the control
+Property:link – Adds a link
+Property:showCloseButton – Adds a Close button
