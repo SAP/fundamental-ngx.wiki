@@ -27,8 +27,8 @@ The input list item contains a label and any sort of input UI element.
 #### `id: string` 
 id of the action list item it is optional.
 
-#### `text: string` 
- text of the of item
+#### `label: string` 
+ label of the of item
 
 ### Event Bindings
 
