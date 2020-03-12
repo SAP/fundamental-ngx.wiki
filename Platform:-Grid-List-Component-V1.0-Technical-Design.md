@@ -15,20 +15,21 @@ The grid list is usually used as an alternative view for a list or table. It is 
 
 <fdp-grid-list
     [id]="list Id"
-    [headerTitle]="header title"
-    [footerText]="footer text"
     [noDataText]="no data present"
     [borderType]="all|none|inner"
     [grouping]="true|false"
-    [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
+    
+ [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [background]="solid|translucent|transparent"
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
     >
+<fdp-header 
     <fdp-grid-list-item 
            *ngFor="let item of listItems"
 	   [title]="{{item.Name}}"
 	   [description]="{{item.description}}" />............./>
+<fdp-footer>{{item.footerText}}</fdp-footer>
 </fdp-grid-list>
 ```
 
@@ -36,12 +37,6 @@ The grid list is usually used as an alternative view for a list or table. It is 
 
 #### `id: string` 
 id of the list component it is optional.
-
-#### `[headerTitle]="header text"` 
- Header text that appears in the List header.
-
-#### `[footerText]="footer text"` 
- footer text that appears in the List footer.
 
 #### `[noDataText]="no data present"` 
 When the list contains no items then this message will be displayed.
