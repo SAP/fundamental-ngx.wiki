@@ -31,3 +31,14 @@ Aria-label for button group.
 ## Notes
 
 We may be able to use the Fundamental NGX:Core implementation of [Button Group](https://sap.github.io/fundamental-ngx/#/core/buttonGroup), but we may need to check whether the Core version works with our Platform Button.
+
+
+### From Sushma
+   Need information:
+     We have a segmented button type in Fiori3. But no action button group and button group.
+ 
+    In design we have
+
+  1.  [ActionButtonGroup](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Button-Group-Component-Technical-Design). 
+1.     Button group.
+    which one we have to consider while developing it.
