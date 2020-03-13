@@ -1,47 +1,35 @@
 # Object Identifier
 
 ## Summary
-     *  This indicates the technical status of an object.
-*       It is enabled for the dynamic page layout, snapping header, object page header, upload collection, and object list item.
-
-*       The technical status can be represented as and icon, with an icon and text, or as text only, depending on the screen size. 
-
-* Currently, the following technical statuses can be visualized by the object marker:
-1.         Flag
-1.         Favorite
-1.         Editing Status (Draft, Locked, Unsaved Changes)
-1.         The editing status is part of the draft handling concept.
+ 
+ The object identifier is a short text that represents the key identifier of an object.
+ You can find the object identifier in a table as an identifier of the line item.
 
 
 ## Example
 
 ```html
-<fdp-object-marker    
+<fdp-object-identifier    
                       [id]="id of the element'"
-                      [type]="markerType"
-                      [show]="iconOnly|textOnly|iconAndText"
+                      [title]="identifierTitle"
+                      [display]="true|false"
+                      [clicable]="true|false"
                       (click)="onpress()">
-                       {{marker text}}</fdp-object-attribute>
+                      {{text}}</fdp-object-identifier>
 ```
 
 ## Design
 
 ### Property Bindings
 
-#### `[type]: MarkerType `
-Type of markers.
+#### `[title]="identifierTitle"`
+Title of the Object
 
-```ts
-export type MarkerType = 'favorite'|'flagged'|'locked'|'lockedBy'|'unsaved'|'unsavedBy'|'draft';
-```
+#### `[display]="true|false" `
+show or hide the object identifier component.
 
-
-#### `[show]: ShowInMarker `
-what to be visible in marker
-
-```ts
-export type ShowInMarker = iconOnly|textOnly|iconAndText;
-```
+#### `[clicable]="true|false" `
+dislays link on title which shows it is active and clickable.
 
 
 ### Eventbinding
