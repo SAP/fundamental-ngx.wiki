@@ -34,3 +34,7 @@ Toggles whether to display counter in "notification" mode.
 ```
 
 `counterFormatter` is a pipe function which formats thes display of count. Depending on size of number, the display may need to be altered. For example a count of "12,000" may need to be shortend to "999+" or "12k".
+
+#Notes:
+Manju:
+Fiori3, under notifications, has following components - badge, icon, iconandbadge,banner, group(expand/collapse). Event binding is required.
