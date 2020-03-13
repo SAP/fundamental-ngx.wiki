@@ -100,6 +100,7 @@ N/A
 1. ObjectStatus
 1. Object Number
 1. ObjectMarker
+1. ObjectIdentifier
 
 Are used along with this component.
 ##
