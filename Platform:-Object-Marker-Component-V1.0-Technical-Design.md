@@ -21,7 +21,7 @@
                       [type]="markerType"
                       [show]="iconOnly|textOnly|iconAndText"
                       (click)="onpress()">
-                       {{marker text}}</fdp-object-attribute>
+                       {{marker text}}</fdp-object-marker>
 ```
 
 ## Design
