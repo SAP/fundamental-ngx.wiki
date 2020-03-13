@@ -35,4 +35,4 @@ dislays link on title which shows it is active and clickable.
 ### Eventbinding
 
 #### `[click]="onMarkerclick()'"`
-Event fired on click of Marker.
+Event fired on click of Object.
