@@ -13,7 +13,7 @@
                       [id]="id of the element'"
                       [title]="identifierTitle"
                       [display]="true|false"
-                      [clicable]="true|false"
+                      [clickable]="true|false"
                       (click)="onTitlepress()">
                       {{text}}</fdp-object-identifier>
 ```
@@ -28,7 +28,7 @@ Title of the Object
 #### `[display]="true|false" `
 show or hide the object identifier component.
 
-#### `[clicable]="true|false" `
+#### `[clickable]="true|false" `
 dislays link on title which shows it is active and clickable.
 
 
