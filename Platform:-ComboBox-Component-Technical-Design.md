@@ -114,3 +114,5 @@ The component should allow for an `ng-template` to be inserted for customization
 
 
 
+#Note:
+Manju: Event binding for selection change is not present.
