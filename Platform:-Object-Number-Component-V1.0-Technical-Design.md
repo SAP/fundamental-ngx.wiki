@@ -29,8 +29,10 @@ number unit ex: $, rs, mm etc.
 #### `[focused]="true|false" `
 Number should appear emphasized or not.
 
-#### `[type]="Error| information| none| sucess|warning" `
-State specific colors for number.
-
+#### ` [type]:Status` 
+Defines number and number unit value status colors.
+```ts
+export type Status = 'error| information| none| success| warning';
+```
 
 ### Eventbinding
