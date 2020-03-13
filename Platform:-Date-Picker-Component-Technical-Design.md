@@ -28,3 +28,5 @@ As this is an input control it needs to implement the `FormFieldControl` as desc
 
 
 ### Notes
+Manju: 
+1) Detailed documentation required, like we have it for other components
