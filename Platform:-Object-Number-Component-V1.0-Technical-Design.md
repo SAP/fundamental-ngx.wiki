@@ -14,7 +14,7 @@ The object number is typically used to indicate the key attribute of an object i
                       [id]="id of the element'"
                       [unit]="numberUnit"
                       [focused]="true|false"
-                      [type]="Error| information| none| 
+                      [status]="Error| information| none| 
                        sucess|warning">
                       {{number}}</fdp-object-number>
 ```
@@ -29,7 +29,7 @@ number unit ex: $, rs, mm etc.
 #### `[focused]="true|false" `
 Number should appear emphasized or not.
 
-#### ` [type]:Status` 
+#### ` [status]:Status` 
 Defines number and number unit value status colors.
 ```ts
 export type Status = 'error| information| none| success| warning';
