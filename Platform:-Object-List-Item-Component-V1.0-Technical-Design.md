@@ -98,6 +98,7 @@ N/A
 1. List signature
 1. ObjectAttribute
 1. ObjectStatus
+1. Object Number
 1. ObjectMarker
 
 Are used along with this component.
