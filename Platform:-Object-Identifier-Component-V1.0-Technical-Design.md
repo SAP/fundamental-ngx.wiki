@@ -14,7 +14,7 @@
                       [title]="identifierTitle"
                       [display]="true|false"
                       [clicable]="true|false"
-                      (click)="onpress()">
+                      (click)="onTitlepress()">
                       {{text}}</fdp-object-identifier>
 ```
 
@@ -34,5 +34,5 @@ dislays link on title which shows it is active and clickable.
 
 ### Eventbinding
 
-#### `[click]="onMarkerclick()'"`
-Event fired on click of Object.
+#### `[click]="onTitlepress()'"`
+Event fired on click of title.
