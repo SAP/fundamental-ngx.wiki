@@ -154,5 +154,6 @@ Button Component.
 5). Create properties for [truncate] the text when it is long, share the approach in wikki==>By Frank and Kevin
 
 ##Notes:
-@Manju
+Manju
 1) Button design should have provision for configuring buttons as segmented buttons(basically action button group should be merged with button) or toggle button. 
+2) Based on Mar-11-2020 update for Fiori3 button, we need to have provision for 'badge on button'.
