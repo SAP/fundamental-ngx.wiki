@@ -104,5 +104,9 @@ This way not only we can easily iterate over `_options` inside the `<fdp-checkbo
 access each bindings but also easily render a content using `<ng-container>` when we need to.
 
 
-
+#Notes:
+Manju:
+1) Where is the support for 'tristate'? 
+2) Where is the attribute for list of checkboxes inside the group?
+3) Property binding of individual checkboxes to reflect tristate of the group is missing.
    
