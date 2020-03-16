@@ -140,9 +140,14 @@ Item types:
 
 
  * You should think of to support both imperative as well as declarative way so most of the bindings here first more to list item and some to its parent container. 
-     > Yes Frank, I am considering it by exploring fiori docs, angular material and primeNg to achieve the same, 
-> As of now the properties which are declared in list container as per understanding has to be set on the container level. 
-> whereas iterating a list and getting items should be in list-item. 
+     > Yes Frank, I am considering it by exploring fiori docs, angular material and primeNg to achieve the same
+         
+      thought of having a model for list properties and have singature like
+ `<fdp-list [model]="model"><fdp-list-item.../> `
+in this user has to set more data which will be complex and chances of missing the information to share.
+
+> As of now the properties which are declared in list container as per understanding has to be set on the container level. -Done
+> whereas iterating a list and getting items should be in list-item. -Done
 > I will try to submit at least 1 list item in a couple of days with separation.
 
  * I am not sure if I am clear about this <fd-object/// - Can you give some examples how it is going to be used ? 
