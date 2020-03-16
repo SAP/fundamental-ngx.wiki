@@ -18,12 +18,12 @@ The grid list is usually used as an alternative view for a list or table. It is 
     [noDataText]="no data present"
     [borderType]="all|none|inner"
     [grouping]="true|false"
-    
- [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
+    [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [background]="solid|translucent|transparent"
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
     >
+<fdp-title-bar
 <fdp-header 
     <fdp-grid-list-item 
            *ngFor="let item of listItems"
