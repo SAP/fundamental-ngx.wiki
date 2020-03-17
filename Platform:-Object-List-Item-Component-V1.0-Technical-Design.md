@@ -18,18 +18,18 @@ The object list item is mainly used in the master list of apps, where it primari
      --------
     >
     <fdp-object-list-item *ngFor="let item of listItems"
-                        [id]="{{item.id}}"
-			[title]="{{item.name}}"
-                        [icon]="{{item.icon}}"
-                        [number]="{{item.number}}"
-                        [numberStatus]="{{item.(error| information| none| success| warning)}}"
-                        [numberUnit]="{{item.unit}}"
-                        [introductionText]=="{{item.introduction}}"
-			[type]="{{item.active}}"
+                        [id]="{{item?.id}}"
+			[title]="{{item?.name}}"
+                        [icon]="{{item?.icon}}"
+                        [number]="{{item?.number}}"
+                        [numberStatus]="{{item?.(error| information| none| success| warning)}}"
+                        [numberUnit]="{{item?.unit}}"
+                        [introductionText]=="{{item?.introduction}}"
+			[type]="{{item?.active}}"
 			(click)="onitemPress">
-                         <fdp-object-attribute [textActive]="{{item.(true|false)}}"....../>
-                         <fd-object-status [objectStatus]=“{{item.(critical..)}}” [message]=“{{item.(critical..)}}”>{{item.text}}</fd-object-status> 
-                        <fdp-object-marker [marker]="{{item.Flagged}}" [visibleItem]=“{{item.(icons)}}”..../>
+                         <fdp-object-attribute [textActive]="{{item?.(true|false)}}"....../>
+                         <fd-object-status [objectStatus]=“{{item?.(critical..)}}” [message]=“{{item?.(critical..)}}”>{{item?.text}}</fd-object-status> 
+                        <fdp-object-marker [marker]="{{item?.Flagged}}" [visibleItem]=“{{item?.(icons)}}”..../>
 
                          <ng-content></ng-content>
 		</fdp-object-list-item>
