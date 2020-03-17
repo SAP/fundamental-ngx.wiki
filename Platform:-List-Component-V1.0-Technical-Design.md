@@ -27,8 +27,8 @@ List and table usually contain homogeneous data, but lists generally have rather
     >
     <fdp-(object/standard/action/feed/display/input)list-item 
            *ngFor="let item of listItems"
-	   [title]="{{item.Name}}"
-	   [description]="{{item.description}}" />............./>
+	   [title]="{{item?.Name}}"
+	   [description]="{{item?.description}}" />............./>
 </fdp-list>
 ```
 
