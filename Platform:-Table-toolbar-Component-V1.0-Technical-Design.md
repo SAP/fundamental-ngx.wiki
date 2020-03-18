@@ -8,9 +8,11 @@ The table toolbar always appears above the table and has a transparent backgroun
 ```html
 <fdp-table-toolbar    [id]="id of the element'"
                       [clickable]="true|false'"
-                      [title]="title"
+                      [width]="12rem"
+                      [disabled]="true|false"
+                      [type]="auto|info|solid|transparent"
                       (click)="onpress()">
-                       attribute text</fdp-table-toolbar>
+                       toolbar title</fdp-table-toolbar>
 ```
 
 ## Design
@@ -19,13 +21,24 @@ The table toolbar always appears above the table and has a transparent backgroun
 
 #### `[clickable]="true|false'":boolean`
 
-Defines Object Attribute text is selectable for the user.
+Defines toolbar text is selectable for the user.
 once value of the text property becomes active and acts like a link. 
 
 on text presence, active property will be set to true.
-#### `[title]="attribute title'":string`
+#### `[width]="12rem"`
+Width of the toolbar
+
+#### `[disabled]="true|false"`
+toolbar is disabled or not
+
+#### `[type]: Tooltype `
+design type of toolbar
+
+```ts
+export type Tooltype="auto|info|solid|transparent";
+```
 
 ### Eventbinding
 
-#### `[click]="onAttributeclick()'"`
-Event fired on click of attribute.
+#### `[click]="onToolBarclick()'"`
+Event fired on click of toolBar.
