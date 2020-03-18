@@ -15,14 +15,14 @@ Use the grid list only, if your content profits from the format. This can apply 
     [footerText]="footer text"
      --------
     >
-    <fdp-object-list-item *ngFor="let item of listItems"
+    <fdp-grid-list-item *ngFor="let item of listItems"
                         [id]="{{item?.id}}"
 			[disabled]="{{item?.(true|false)}}"
                         [counter]="{{item?.count}}"
                         [type]="{{item?.(active| detail| detailsAndactive| inactive| navigatio)}}"
 			(click)="onitemPress">
                         <ng-content></ng-content>
-		</fdp-object-list-item>
+		</fdp-grid-list-item>
 </fdp-grid-list>
 ```
 
