@@ -114,7 +114,7 @@ N/A
 
 **A filter info bar:** should appear when the grid list is filtered and shows information on the filter settings.
 
-**Grid list items:** layouted on a grid, occupies the main part of the grid list.
+**[Grid List Items](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Grid-List-Item-Component-V1.0-Technical-Design):** layouted on a grid, occupies the main part of the grid list.
 A More button can be shown if you do not want all items to be loaded at the start (known as “lazy loading”). Ideally, you should use scrolling to load more items instead of choosing the More button. Use More only, if content is shown below the grid list.
 
 **The footer:** can contain additional static text information.
