@@ -18,18 +18,24 @@ The grid list is usually used as an alternative view for a list or table. It is 
     [noDataText]="no data present"
     [borderType]="all|none|inner"
     [grouping]="true|false"
-    [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
+    [showGrid]="true|false"
+    [headerText]="text on header"
+    [footerText]="text on footer"
+    [unread]="true|false"  
+    [width]="12rem"
+ [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [background]="solid|translucent|transparent"
     (delete)="handleDelete"
     (selectionChange)="onSelectionChange"
     >
-<fdp-title-bar
-<fdp-header 
+<fdp-title-bar..../>
+<fdp-filter-bar..../>
     <fdp-grid-list-item 
            *ngFor="let item of listItems"
 	   [title]="{{item.Name}}"
 	   [description]="{{item.description}}" />............./>
-<fdp-footer>{{item.footerText}}</fdp-footer>
+<ng-content><--button on click display list items(lazy loading)</ng-content>
+<fdp-footer.../>
 </fdp-grid-list>
 ```
 
