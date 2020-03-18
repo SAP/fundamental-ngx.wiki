@@ -110,7 +110,7 @@ N/A
  
 ### Related Modules
 
-**Title bar:** holds the title and, an item counter. Instead of a title bar you can use a toolbar, including title, counter, variant management and actions.
+**[Title bar](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Table-toolbar-Component-V1.0-Technical-Design):** holds the title and, an item counter. Instead of a title bar you can use a toolbar, including title, counter, variant management and actions.
 
 **A filter info bar:** should appear when the grid list is filtered and shows information on the filter settings.
 
