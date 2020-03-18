@@ -18,10 +18,7 @@ The grid list is usually used as an alternative view for a list or table. It is 
     [noDataText]="no data present"
     [borderType]="all|none|inner"
     [grouping]="true|false"
-    [showGrid]="true|false"
-    [headerText]="text on header"
-    [footerText]="text on footer"
-    [unread]="true|false"  
+    [showGrid]="true|false" 
     [width]="12rem"
  [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
     [background]="solid|translucent|transparent"
@@ -70,6 +67,12 @@ List items can be grouped. If it set to true <fdp-(list item type)-item> will ha
       Sets the background style for the controller. 
       Depending on the theme, we can change the state of the background from Solid/ to Translucent/ to Transparent.
 
+#### `[showGrid]="true|false"`
+       visible shows the grid list (“true”) or hides it (“false”)
+
+#### `[width]="12rem"`
+      width defines the width of the whole grid list
+
 ### Event Bindings
 
 #### `(delete)="handleDelete"` 
@@ -88,13 +91,11 @@ List items can be grouped. If it set to true <fdp-(list item type)-item> will ha
 Template:
 
 ```
-<div id=“header”……../>
 <div id=“body”>
-<ul fd-list id="list”………………….>
+<ul fd-grid-list id="list”………………….>
  <ng-content></ng-content>
 </ul>
 </div>
-<div id=“footer” …../>
 ```
 
 ## 
@@ -109,17 +110,20 @@ N/A
  
 ### Related Modules
 
+**Title bar:** holds the title and, an item counter. Instead of a title bar you can use a toolbar, including title, counter, variant management and actions.
+
+**A filter info bar:** should appear when the grid list is filtered and shows information on the filter settings.
+
+**Grid list items:** layouted on a grid, occupies the main part of the grid list.
+A More button can be shown if you do not want all items to be loaded at the start (known as “lazy loading”). Ideally, you should use scrolling to load more items instead of choosing the More button. Use More only, if content is shown below the grid list.
+
+**The footer:** can contain additional static text information.
+
 ### Additional Notes
 
 #### `*ngFor="let item of listItems"`
 To loop the list of items contained within this control.
 
-Item types:
 
-1. [Object List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-List-Item-Component-V1.0-Technical-Design)
-1. [Standard List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Standard-List-Item-Component-V1.0-Technical-Design)
-1. [Action List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-List-Item-Component-V1.0-Technical-Design)
-1. [Input List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Input-List-Item-Component-V1.0-Technical-Design)
-1. [Display List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Display-List-Item-Component-V1.0-Technical-Design)
 ##
 ### Questions:
