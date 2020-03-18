@@ -1,17 +1,15 @@
 # Grid List Item Component
 
 ## Summary
-The object list item is mainly used in the master list of apps, where it primarily offers a quick overview of an object within a list. 
- The text sizes are limited (before the text truncates) and object list items usually allow the user to navigate to the details of an object.
- Therefore, the object list item should only contain essential information that is necessary for the user to identify which object to work on first. Long descriptive texts should be avoided.
+The items are placed on a grid. To specify the design of items. Be aware that the item itself is responsible for its own responsiveness.
 
-
+Use the grid list only, if your content profits from the format. This can apply to images, charts, but also to object cards or quick views. Another option is to mimick the format (but not the visual) of existing objects (e.g. business cards).
 
 ## Design
 
 ```
 
-<fdp-list
+<fdp-grid-list
     [id]="list Id"
     [headerTitle]="header title"
     [footerText]="footer text"
@@ -19,21 +17,13 @@ The object list item is mainly used in the master list of apps, where it primari
     >
     <fdp-object-list-item *ngFor="let item of listItems"
                         [id]="{{item?.id}}"
-			[title]="{{item?.name}}"
-                        [icon]="{{item?.icon}}"
-                        [number]="{{item?.number}}"
-                        [numberStatus]="{{item?.(error| information| none| success| warning)}}"
-                        [numberUnit]="{{item?.unit}}"
-                        [introductionText]=="{{item?.introduction}}"
-			[type]="{{item?.active}}"
+			[disabled]="{{item?.(true|false)}}"
+                        [counter]="{{item?.count}}"
+                        [type]="{{item?.(active| detail| detailsAndactive| inactive| navigatio)}}"
 			(click)="onitemPress">
-                         <fdp-object-attribute [textActive]="{{item?.(true|false)}}"....../>
-                         <fd-object-status [objectStatus]=“{{item?.(critical..)}}” [message]=“{{item?.(critical..)}}”>{{item?.text}}</fd-object-status> 
-                        <fdp-object-marker [marker]="{{item?.Flagged}}" [visibleItem]=“{{item?.(icons)}}”..../>
-
-                         <ng-content></ng-content>
+                        <ng-content></ng-content>
 		</fdp-object-list-item>
-</fdp-list>
+</fdp-grid-list>
 ```
 
 ### Property Bindings
@@ -41,25 +31,16 @@ The object list item is mainly used in the master list of apps, where it primari
 #### `id: string` 
 id of the object list item it is optional.
 
-#### `title: string` 
- title of the of item
-```
-#### `[number]="{{item.number}}:string"` 
-Attribute used to hold item number. displayed on screen unlike id.
+#### `[counter]="{{item?.count}}:string"` 
+counter of the item
 
-#### ` [numberStatus]:Status` 
-Defines number and number unit value status.
+#### ` [type]:listType` 
+Defines behavoiur of item.
 ```ts
-export type Status = 'error| information| none| success| warning';
+export type listType = 'active| detail| detailsAndactive| inactive| navigation';
 ```
-#### `[numberUnit]="{{item.unit}}"`
-     Defines units for the item number.
-
-#### `[introductionText]=="{{item.introduction}}"`
-     consists of introductory text for the item.
-
-#### `[icon]="{{item.icon}}"`
-    Icon that identifies the item 
+#### `[disabled]="{{item?.(true|false)}}"`
+    item is disabled or not.
 
 ### Event Bindings
 
@@ -84,23 +65,7 @@ N/A
 N/A
  
 ### Interfaces and Types
- 
-### Related Modules
-1. [Object Attribute](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Attribute-technical-design-V1.0)
-1. [Object Number](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Number-Component-V1.0-Technical-Design)
-1. [Object Identifier](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Identifier-Component-V1.0-Technical-Design)
-1. [Object Status](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Status-Component-Technical-Design)
-1. [Object Marker](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Marker-Component-V1.0-Technical-Design)
-1. [List signature](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
 
-
-### Additional Notes
-1. List signature
-1. ObjectAttribute
-1. ObjectStatus
-1. Object Number
-1. ObjectMarker
-1. ObjectIdentifier
 
 Are used along with this component.
 ##
