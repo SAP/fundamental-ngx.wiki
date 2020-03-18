@@ -70,7 +70,7 @@ N/A
 Are used along with this component.
 ##
 ### Questions:
-
+**Sushma:** During development need to explore if we can create a style for Grid list item and reuse any of list items of List. Then separate component creation can be avoided.
 **Kevin:**
 * Remove `titleDirection`, `numberTextDirection`, and `introTextDirection`, 'RTL' should be handled internally by the component, ideally by CSS rules or alternatively using the [RtlService](https://github.com/SAP/fundamental-ngx/blob/master/libs/core/src/lib/utils/services/rtl.service.ts)-Done
 
