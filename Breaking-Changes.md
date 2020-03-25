@@ -3,6 +3,7 @@ The goal of this page is to document all the breaking changes that take place in
 ### [0.16.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes-and-Features)
 * Add `[groupFn]` input to combobox component
 * Add example of two-column combobox using item template
+* Refactor Modal component into Dialog to match Fiori3 specification and features.
 
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
 * Add `[noText]` input: only used in Toggle component
