@@ -4,6 +4,7 @@ The goal of this page is to document all the breaking changes that take place in
 * Add `[groupFn]` input to combobox component
 * Add example of two-column combobox using item template
 * Refactor Modal component into Dialog to match Fiori3 specification and features.
+* Changed name of SearchInput (`fdp-search-input`) component to SearchField (`fdp-search-field`) in compliance with Fiori 3 naming conventions.
 
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
 * Add `[noText]` input: only used in Toggle component
