@@ -28,32 +28,32 @@ example:
 export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuilder {
     // public @Input() component properties
     @Input()
-    public inp1: string;
+    inp1: string;
 
     @Input()
-    public inp2: string;
+    inp2: string;
 
     @Input()
-    public inp3: string;
+    inp3: string;
 
     // public @Output() component properties
     @Output()
-    public inp1: string;
+    inp1: string;
 
     @Output()
-    public inp2: string;
+    inp2: string;
 
     @Output()
-    public inp3: string;
+    inp3: string;
 
     // public other decorated component properties
     @ViewChild()
-    public viewChild: type
+    viewChild: type
 
     // public component properties
-    public prop1: string;
-    public prop2: string;
-    public prop3: string;
+    prop1: string;
+    prop2: string;
+    prop3: string;
 
     // private other decorated component properties
     @ViewChild()
@@ -66,21 +66,21 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
 
     constructor() {}
     // lifecycle hooks methods
-    public ngOnInit(): void {}
+    ngOnInit(): void {}
 
-    public ngOnChanges(): void {}
+    ngOnChanges(): void {}
 
-    public ngDestroy(): void {}
+    ngDestroy(): void {}
 
     // interfaces methods
-    public buildComponentCssClass(): string {
+    buildComponentCssClass(): string {
         return '';
     }
 
     // public component methods
-    public method1(): void {}
-    public method2(): void {}
-    public method3(): void {}
+    method1(): void {}
+    method2(): void {}
+    method3(): void {}
 
     // private component methods
     private _method4(): void {}
@@ -108,13 +108,13 @@ disabled: boolean = false;
 * Comments should be consistent, for methods and variables in `*.ts` files, we should add comments, directly above the commented property.
 ```typescript
 /** Example of 1 line comment */
-public firstName: string = '';
+firstName: string = '';
 
 /** 
  * Example of comment with 
  * text longer than 1 line
  */
-public firstName: string = '';
+firstName: string = '';
 ```
 * Private variables, methods, or [Life cycle Hook Methods](https://angular.io/guide/lifecycle-hooks) Should have comment with `@hidden` annotation
 ```typescript
@@ -145,7 +145,7 @@ export class RadioButtonComponent implements OnChanges, OnInit, CssClassBuilder
       *  It is implementation of CssClassBuilder interface and
       *  should be used with @applyCssClass decorator
       */
-    public buildComponentCssClass(): string {
+    buildComponentCssClass(): string {
         return [
             'fd-radio',
             this.compact ? 'fd-radio--compact' : '',
@@ -160,13 +160,13 @@ In developer's responsibility is to provide correct order of classes, which `bui
 * `ngOnChanges()` method must be implemented and the method has to call `buildComponentCssClass()`
 ```typescript
     /** @hidden */
-    public ngOnChanges(): void {
+    ngOnChanges(): void {
         this.buildComponentCssClass();
     }
 ```
 * `ngOnInit` method must be implemented and the method has to call `buildComponentCssClass()`
 ```typescript
-   public ngOnInit(): void {
+   ngOnInit(): void {
         this.buildComponentCssClass();
     }
 ```
