@@ -94,6 +94,8 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
 * private: `lowerCamelCase` with `_` prefix. Example: `_firstName`, `_addProductToShopCart()`
 * Properties/Decorators: `variable declaration should starts from newline from decorator`. Example 
 * static variable should use `UPPER_SNAKE_CASE`
+* public access modifiers is default and can be skipped,
+* private access modifiers must be added to private properties and methods
 
 ```typescript
 /** Bad Usage */
