@@ -22,6 +22,26 @@ export class ComponentName {
 example:
 ```typescript
 export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuilder {
+    // public @Input() component properties
+    @Input()
+    public inp1: string;
+
+    @Input()
+    public inp2: string;
+
+    @Input()
+    public inp3: string;
+
+    // public @Output() component properties
+    @Output()
+    public inp1: string;
+
+    @Output()
+    public inp2: string;
+
+    @Output()
+    public inp3: string;
+
     // public component properties
     public prop1: string;
     public prop2: string;
