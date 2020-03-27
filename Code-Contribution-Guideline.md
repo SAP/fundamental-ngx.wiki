@@ -38,20 +38,28 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
 
     // public @Output() component properties
     @Output()
-    public out1: string;
+    public inp1: string;
 
     @Output()
-    public out2: string;
+    public inp2: string;
 
     @Output()
-    public out3: string;
+    public inp3: string;
+
+    // public other decorated component properties
+    @ViewChild()
+    public viewChild: type
 
     // public component properties
     public prop1: string;
     public prop2: string;
     public prop3: string;
-    // private component properties
 
+    // public other decorated component properties
+    @ViewChild()
+    private _viewChild2: type
+    
+    // private component properties
     private _prop1: string;
     private _prop2: string;
     private _prop3: string;
