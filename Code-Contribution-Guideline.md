@@ -4,9 +4,13 @@ export class ComponentName {
     // public @Input() component properties
 
     // public @Output() component properties
+    
+    // public other decorated component properties
 
     // public component properties
 
+    // private other decorated component properties
+    
     // private component properties
     constructor() {}
 
