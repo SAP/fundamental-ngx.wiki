@@ -1,3 +1,58 @@
+### Component structure
+```typescript
+export class ComponentName {
+    // public component properties
+
+    // private component properties
+    constructor() {}
+
+    // lifecycle hooks methods
+
+    // interfaces methods
+
+    // public component methods
+
+    // private component methods
+}
+```
+example:
+```typescript
+export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuilder {
+    // public component properties
+    public prop1: string;
+    public prop2: string;
+    public prop3: string;
+    // private component properties
+
+    private _prop1: string;
+    private _prop2: string;
+    private _prop3: string;
+
+    constructor() {}
+    // lifecycle hooks methods
+    public ngOnInit(): void {}
+
+    public ngOnChanges(): void {}
+
+    public ngDestroy(): void {}
+
+    // interfaces methods
+    public buildComponentCssClass(): string {
+        return '';
+    }
+
+    // public component methods
+    public method1(): void {}
+    public method2(): void {}
+    public method3(): void {}
+
+    // private component methods
+    private _method4(): void {}
+    private _method5(): void {}
+    private _method6(): void {}
+}
+```
+
 ### Methods and Variables naming
 * public: `lowerCamelCase`. Example:  `firstName`, `addProductToShopCart()`
 * private: `lowerCamelCase` with `_` prefix. Example: `_firstName`, `_addProductToShopCart()`
