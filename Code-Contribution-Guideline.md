@@ -93,7 +93,7 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
 * public: `lowerCamelCase`. Example:  `firstName`, `addProductToShopCart()`
 * private: `lowerCamelCase` with `_` prefix. Example: `_firstName`, `_addProductToShopCart()`
 * Properties/Decorators: `variable declaration should starts from newline from decorator`. Example 
-* static variable should use upper snake case `STATIC_VARIABLE_NAME`
+* static variable should use `UPPER_SNAKE_CASE`
 
 ```typescript
 /** Bad Usage */
