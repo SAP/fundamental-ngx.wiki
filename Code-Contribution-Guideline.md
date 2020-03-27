@@ -1,6 +1,10 @@
 ### Component structure
 ```typescript
 export class ComponentName {
+    // public @Input() component properties
+
+    // public @Output() component properties
+
     // public component properties
 
     // private component properties
