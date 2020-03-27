@@ -38,3 +38,37 @@ private _propertyWithoutComment: string;
 ### Angular
 * All components should have `changeDetectionStrategy.OnPush`. It improves the performance of library.
 
+### Building component css classes
+In order to build css classes for component, rules listed below must be used:
+* Component has to implement both `CssClassBuilder` and OnChanges interfaces
+```
+export class RadioButtonComponent implements OnChanges, CssClassBuilder
+```
+* `buildComponentCssClass()` method must be implemented like in example
+
+```typescript
+    @applyCssClass
+     /** This method is responsible for building a css class based on current state
+      *  It is implementation of CssClassBuilder interface and
+      *  should be used with @applyCssClass decorator
+      */
+    public buildComponentCssClass(): string {
+        return [
+            'fd-radio',
+            this.compact ? 'fd-radio--compact' : '',
+            this.state !== 'default' ? `is-${this.state}` : ''
+        ].join(' ');
+    }
+```
+
+Usage of `@applyCssClass` is recomended because it hides logic for applying classes to component.
+In developer's responsibility is to provide correct order of classes, which `buildComponentCssClass` helps in.
+
+* `ngOnChanges()` method must be implemented and the method has to call `buildComponentCssClass()`
+```typescript
+    /** @hidden */
+    public ngOnChanges(): void {
+        this.buildComponentCssClass();
+        this._checkMandatoryFields();
+    }
+```
