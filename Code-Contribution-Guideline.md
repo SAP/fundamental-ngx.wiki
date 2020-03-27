@@ -34,13 +34,13 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
 
     // public @Output() component properties
     @Output()
-    public inp1: string;
+    public out1: string;
 
     @Output()
-    public inp2: string;
+    public out2: string;
 
     @Output()
-    public inp3: string;
+    public out3: string;
 
     // public component properties
     public prop1: string;
