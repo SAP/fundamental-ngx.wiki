@@ -135,7 +135,7 @@ private _propertyWithoutComment: string;
 In order to build css classes for component, rules listed below must be used:
 * Component has to implement both `CssClassBuilder` and OnChanges interfaces
 ```
-export class RadioButtonComponent implements OnChanges, CssClassBuilder
+export class RadioButtonComponent implements OnChanges, OnInit, CssClassBuilder
 ```
 * `buildComponentCssClass()` method must be implemented like in example
 
@@ -162,6 +162,11 @@ In developer's responsibility is to provide correct order of classes, which `bui
     /** @hidden */
     public ngOnChanges(): void {
         this.buildComponentCssClass();
-        this._checkMandatoryFields();
+    }
+```
+* `ngOnInit` method must be implemented and the method has to call `buildComponentCssClass()`
+```typescript
+   public ngOnInit(): void {
+        this.buildComponentCssClass();
     }
 ```
