@@ -55,7 +55,7 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
     public prop2: string;
     public prop3: string;
 
-    // public other decorated component properties
+    // private other decorated component properties
     @ViewChild()
     private _viewChild2: type
     
