@@ -89,12 +89,12 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
 }
 ```
 
-### Methods and Variables naming
+### Method and Variable naming
 * public: `lowerCamelCase`. Example:  `firstName`, `addProductToShopCart()`
 * private: `lowerCamelCase` with `_` prefix. Example: `_firstName`, `_addProductToShopCart()`
 * Properties/Decorators: `variable declaration should starts from newline from decorator`. Example 
 * static variable should use `UPPER_SNAKE_CASE`
-* public access modifiers is default and can be skipped,
+* public access modifiers are included by default and can be skipped,
 * private access modifiers must be added to private properties and methods
 
 ```typescript
@@ -107,7 +107,7 @@ disabled: boolean = false;
 ```
 
 ### Comments
-* Comments should be consistent, for methods and variables in `*.ts` files, we should add comments, directly above the commented property.
+* Comments should be consistent, for methods and variables in `*.ts` files. They should be added directly above the commented property.
 ```typescript
 /** Example of 1 line comment */
 firstName: string = '';
@@ -118,7 +118,7 @@ firstName: string = '';
  */
 firstName: string = '';
 ```
-* Private variables, methods, or [Life cycle Hook Methods](https://angular.io/guide/lifecycle-hooks) Should have comment with `@hidden` annotation
+* Private variables, methods, or [Life cycle Hook Methods](https://angular.io/guide/lifecycle-hooks) should have comments with the `@hidden` annotation
 ```typescript
 /** 
  * @hidden
@@ -131,15 +131,15 @@ private _propertyWithoutComment: string;
 ```
 
 ### Angular
-* All components should have `changeDetectionStrategy.OnPush`. It improves the performance of library.
+* All components should have `changeDetectionStrategy.OnPush`. It improves the performance of the library.
 
 ### Building component css classes
-In order to build css classes for component, rules listed below must be used:
+In order to build css classes for components, the rules listed below must be used:
 * Component has to implement both `CssClassBuilder` and OnChanges interfaces
 ```
 export class RadioButtonComponent implements OnChanges, OnInit, CssClassBuilder
 ```
-* `buildComponentCssClass()` method must be implemented like in example
+* `buildComponentCssClass()` method must be implemented as seen in the following example
 
 ```typescript
     @applyCssClass
@@ -156,10 +156,10 @@ export class RadioButtonComponent implements OnChanges, OnInit, CssClassBuilder
     }
 ```
 
-Usage of `@applyCssClass` is recomended because it hides logic for applying classes to component.
-In developer's responsibility is to provide correct order of classes, which `buildComponentCssClass` helps in.
+Usage of `@applyCssClass` is recommended because it hides the logic for applying classes to the component.
+It is each developer's responsibility to organize the classes in the correct order (see `buildComponentCssClass` for class order guidelines).
 
-* `ngOnChanges()` method must be implemented and the method has to call `buildComponentCssClass()`
+* `ngOnChanges()` method must be implemented and must call `buildComponentCssClass()`
 ```typescript
     /** @hidden */
     ngOnChanges(): void {
