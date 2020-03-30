@@ -89,7 +89,7 @@ export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuil
 }
 ```
 
-### Method and Variable naming
+### Method and Variable naming convention
 * public: `lowerCamelCase`. Example:  `firstName`, `addProductToShopCart()`
 * private: `lowerCamelCase` with `_` prefix. Example: `_firstName`, `_addProductToShopCart()`
 * Properties/Decorators: `variable declaration should starts from newline from decorator`. Example 
