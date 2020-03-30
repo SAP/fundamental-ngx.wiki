@@ -107,7 +107,7 @@ disabled: boolean = false;
 ```
 
 ### Comments
-* Comments should be consistent, for methods and variables in `*.ts` files. They should be added directly above the commented property.
+* Comments should be consistent for methods and variables in `*.ts` files. They should be added directly above the commented property.
 ```typescript
 /** Example of 1 line comment */
 firstName: string = '';
@@ -139,7 +139,7 @@ In order to build css classes for components, the rules listed below must be use
 ```
 export class RadioButtonComponent implements OnChanges, OnInit, CssClassBuilder
 ```
-* `buildComponentCssClass()` method must be implemented as seen in the following example
+* `buildComponentCssClass()` method must be implemented as seen in the following example:
 
 ```typescript
     @applyCssClass
@@ -156,7 +156,7 @@ export class RadioButtonComponent implements OnChanges, OnInit, CssClassBuilder
     }
 ```
 
-Usage of `@applyCssClass` is recommended because it hides the logic for applying classes to the component.
+The usage of `@applyCssClass` is recommended because it hides the logic for applying classes to the component.
 It is each developer's responsibility to organize the classes in the correct order (see `buildComponentCssClass` for class order guidelines).
 
 * `ngOnChanges()` method must be implemented and must call `buildComponentCssClass()`
