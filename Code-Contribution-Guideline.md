@@ -23,7 +23,7 @@ export class ComponentName {
     // private component methods
 }
 ```
-example:
+Example:
 ```typescript
 export class ComponentName implements OnInit, OnChanges, OnDestroy, CssClassBuilder {
     // public @Input() component properties
