@@ -127,3 +127,5 @@ To loop the list of items contained within this control.
 
 ##
 ### Questions:
+From Manju:
+The links for dependent component's tech spec is not proper. Please set them right.
