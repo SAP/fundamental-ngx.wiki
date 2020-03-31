@@ -6,6 +6,16 @@ The goal of this page is to document all the breaking changes that take place in
 * Refactor Modal component into Dialog to match Fiori3 specification and features.
 * Changed name of SearchInput (`fdp-search-input`) component to SearchField (`fdp-search-field`) in compliance with Fiori 3 naming conventions.
 
+### Breaking changes
+ **Button** [#2183](https://github.com/SAP/fundamental-ngx/pull/2183/) [#2183](https://github.com/SAP/fundamental-ngx/pull/2221/):
+
+* `button group` component changed to `segmented button`
+*  Button property `@Input() options` mark as deprecated (will be removed in 0.17.0). Under the hood transition from `options` to `fdType` was made
+* `Button light option` changed to `button transparent type`
+* `Button emphasized option` changed to `button emphasized type`
+* All occurrence of the button in the docs have been updated
+* New button types have been added
+
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
 * Add `[noText]` input: only used in Toggle component
 * Add `[dir]` input: only used in Toggle component
