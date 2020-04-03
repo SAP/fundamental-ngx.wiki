@@ -22,7 +22,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 **Validation States**
 * `valid` state is now `success`
-* `invalid` state is now `error`
+* `invalid` state is now `error` <br>
 [More Information](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes)
 
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
