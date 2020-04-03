@@ -1,13 +1,17 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
 ### [0.16.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes-and-Features)
+**Combobox**
 * Add `[groupFn]` input to combobox component
 * Add example of two-column combobox using item template
+
+**Modal**
 * Refactor Modal component into Dialog to match Fiori3 specification and features.
+
+**SearchInput**
 * Changed name of SearchInput (`fdp-search-input`) component to SearchField (`fdp-search-field`) in compliance with Fiori 3 naming conventions.
 
-### Breaking changes
- **Button** [#2183](https://github.com/SAP/fundamental-ngx/pull/2183/) [#2183](https://github.com/SAP/fundamental-ngx/pull/2221/):
+**Button** [#2183](https://github.com/SAP/fundamental-ngx/pull/2183/) [#2183](https://github.com/SAP/fundamental-ngx/pull/2221/):
 
 * `button group` component changed to `segmented button`
 *  Button property `@Input() options` mark as deprecated (will be removed in 0.17.0). Under the hood transition from `options` to `fdType` was made
