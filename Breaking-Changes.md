@@ -16,6 +16,11 @@ The goal of this page is to document all the breaking changes that take place in
 * All occurrence of the button in the docs have been updated
 * New button types have been added
 
+**Validation States**
+* `valid` state is now `success`
+* `invalid` state is now `error`
+[More Information](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes)
+
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
 * Add `[noText]` input: only used in Toggle component
 * Add `[dir]` input: only used in Toggle component
