@@ -17,9 +17,9 @@ It is applicable for an existing Angular application. In case you want to create
     // (npm install --save fundamental-ngx)
     ```
 
-    **For fundamental-ngx version 0.16.\* or higher - This fonts and icons are no longer provided in the project - they must be added to your project separately. Fonts and icons can be found at [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content). **
+    **For fundamental-ngx version 0.16.\* or higher - This fonts and icons are no longer provided in the project - they must be added to your project separately. Fonts and icons can be found at [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content).**
 After importing fonts and icons from [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content), add the following to your css:
-    ```
+```
 @font-face {
     font-family: '72';
     src: url('node_modules/@sap-theming/theming-base-content/content/Base/baseLib/sap_base_fiori/fonts/72-Regular-full.woff') format('woff');
@@ -47,7 +47,7 @@ After importing fonts and icons from [@sap-theming/theming-base-content](https:/
     font-weight: normal;
     font-style: normal;
 }
-    ```
+```
 
     **For fundamental-ngx up to version 0.16.\* - Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
 
