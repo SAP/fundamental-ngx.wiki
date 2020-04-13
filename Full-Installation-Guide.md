@@ -48,11 +48,12 @@ It is applicable for an existing Angular application. In case you want to create
      font-weight: normal;
      font-style: normal;
     }
-
-    In the `styles` array of the `angular.json` file add:
-    "node_modules/fundamental-styles/dist/icon.css",
     ```
 
+    In the `styles` array of the `angular.json` file add:
+    ```
+    "node_modules/fundamental-styles/dist/icon.css",
+    ```
 
     **For fundamental-ngx up to version 0.16.\* - Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
 
