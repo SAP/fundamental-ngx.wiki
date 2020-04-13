@@ -17,6 +17,8 @@ It is applicable for an existing Angular application. In case you want to create
     // (npm install --save fundamental-ngx)
     ```
 
+    **For fundamental-ngx version 0.16.\* or higher - The fonts and the icons must be added to your project separately.Fonts and icons can be found at [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content).**
+
     **For fundamental-ngx up to version 0.16.\* - Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
 
     **For fundamental-ngx with version 0.12.\* or higher**
