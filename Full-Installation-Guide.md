@@ -49,6 +49,7 @@ After importing fonts and icons from [@sap-theming/theming-base-content](https:/
 }
 ```
 
+
     **For fundamental-ngx up to version 0.16.\* - Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
 
     **For fundamental-ngx with version 0.12.\* or higher**
