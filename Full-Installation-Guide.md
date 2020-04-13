@@ -19,36 +19,9 @@ It is applicable for an existing Angular application. In case you want to create
 
     **For fundamental-ngx version 0.16.\* or higher - The fonts and the icons must be added to your project separately.Fonts and icons can be found at [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content).**
     ```
-Add the following to your css:
+    Add the following to your css:
 
-@font-face {
-    font-family: '72';
-    src: url('node_modules/@sap-theming/theming-base-content/content/Base/baseLib/sap_base_fiori/fonts/72-Regular-full.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: '72';
-    src: url('node_modules/@sap-theming/theming-base-content/content/Base/baseLib/sap_base_fiori/fonts/72-Light.woff') format('woff');
-    font-weight: 300;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: '72';
-    src: url('node_modules/@sap-theming/theming-base-content/content/Base/baseLib/sap_base_fiori/fonts/72-Bold.woff') format('woff');
-    font-weight: 700;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'SAP-icons';
-    src: url('node_modules/@sap-theming/theming-base-content/content/Base/baseLib/sap_fiori_3/fonts/SAP-icons.woff') format('woff');
-    font-weight: normal;
-    font-style: normal;
-}
-```
+    ```
 
 
     **For fundamental-ngx up to version 0.16.\* - Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
