@@ -1,0 +1,51 @@
+# Info Label
+
+## Summary
+The Info Label component is used to highlight the status of an information by coloring the text.
+
+## Example
+
+```html
+<!-- Basic statuses -->
+<fdp-info-label [type]="'numeric'">Negative Status</fdp-info-label>
+<fdp-info-label [type]="'only-icon'">Critical Status</fdp-info-label>
+<fdp-info-label [type]="'icon'">Positive Status</fdp-info-label>
+
+<!-- Status with icon -->
+<fdp-info-label [gylph]="'thumbs-up-icon'">Positive Status</fdp-info-label>
+
+<!-- Status with predefined colors -->
+<fdp-info-label [color]="'1'">Dark Red Status</fdp-info-label>
+<fdp-info-label [color]="'2'">Red Status</fdp-info-label>
+<fdp-info-label [color]="'3'">Yellow Status</fdp-info-label>
+
+```
+
+## Design
+
+### Property Bindings
+
+#### `status: InfoLabelValue`
+
+Sets status of component. Limited to valid InfoLabelValues. The enclosed string and/or icon will be colored according to the status value. This property cannot be used with the `color` property.
+
+```ts
+export type LabelType = 'numeric' | 'only-icon' | 'icon';
+```
+
+#### `icon: string`
+
+Icon class string.
+
+#### `color: Info Lable Color`
+
+Sets color of Info Lable text and/or icon. This property cannot be used with the `status` property.
+
+```ts
+export type InfoLableColor = 'dark red' | 'red' | 'yellow' | 'green' |
+    'blue' | 'teal' | 'purple' | 'pink';
+```
+
+### Projected Content
+
+The string content of the InfoLabel component will be displayed.
