@@ -6,6 +6,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 **Action Bar**
 * Significant markup changes - `fd-action-bar-back` and `fd-action-bar-actions` now children of `fd-action-bar-header`. `fd-action-bar-description` no longer child of `fd-action-bar-header`, requires `[withBackBtn]="true"` if used with back button.
+* `fd-action-bar-mobile` no longer requires `fd-action-bar` child
 
 **Combobox**
 * Add `[groupFn]` input to combobox component
