@@ -11,7 +11,7 @@ The goal of this page is to document all the breaking changes that take place in
 **SearchInput**
 * Changed name of SearchInput (`fdp-search-input`) component to SearchField (`fdp-search-field`) in compliance with Fiori 3 naming conventions.
 
-**Button** [#2183](https://github.com/SAP/fundamental-ngx/pull/2183/) [#2183](https://github.com/SAP/fundamental-ngx/pull/2221/):
+**Button** 
 
 * `button group` component changed to `segmented button`
 *  Button property `@Input() options` mark as deprecated (will be removed in 0.17.0). Under the hood transition from `options` to `fdType` was made
