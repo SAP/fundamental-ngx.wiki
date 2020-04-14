@@ -2,7 +2,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.16.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes-and-Features)
 **General**
-* No longer need to import icons or styles in angular.json
+* No longer need to import icons or fonts in angular.json
 
 **Combobox**
 * Add `[groupFn]` input to combobox component
