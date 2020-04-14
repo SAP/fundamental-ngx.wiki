@@ -33,6 +33,10 @@ The goal of this page is to document all the breaking changes that take place in
 * `invalid` state is now `error` <br>
 [More Information](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes)
 
+**Tokenizer/Multi-Input**
+* compact mode - off-screen tokens hidden with "more" text. Text can be clicked to expand menu popover in multi-input
+* cozy mode - user can use thumb to swipe to hidden tokens on both tokenizer and multi-input
+
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
 * Add `[noText]` input: only used in Toggle component
 * Add `[dir]` input: only used in Toggle component
