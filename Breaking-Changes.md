@@ -4,6 +4,9 @@ The goal of this page is to document all the breaking changes that take place in
 **General**
 * No longer need to import icons or fonts in angular.json
 
+**Action Bar**
+* Significant markup changes - `fd-action-bar-back` and `fd-action-bar-actions` now children of `fd-action-bar-header`. `fd-action-bar-description` no longer child of `fd-action-bar-header`, requires `[withBackBtn]="true"` if used with back button.
+
 **Combobox**
 * Add `[groupFn]` input to combobox component
 * Add example of two-column combobox using item template
