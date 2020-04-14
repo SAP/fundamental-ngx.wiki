@@ -10,6 +10,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 **Combobox**
 * Add `[groupFn]` input to combobox component
+* `[searchFunction]` changed to `[searchFn]` for consistency with `[groupFn]`
 * Add example of two-column combobox using item template
 
 **Modal**
