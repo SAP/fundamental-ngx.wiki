@@ -14,4 +14,7 @@ PR Review Checklist For Fundamental-NGX:
     * Test number and content of `valueChanges` `ngModelChange` events
     * Test with dynamically changing data (like changing Select options in runtime)
 * Component properly implementing `CssClassBuilder` or `CssStyleBuilder`
-* Accessibility - account for keyboard support, screenreader support, proper ARIA attributes, etc.
+* Accessibility - account for keyboard support, screenreader support, proper ARIA attributes, roles, etc.
+* Storybook is created/updated
+* RTL support
+* For composite components - examples are updated everywhere
