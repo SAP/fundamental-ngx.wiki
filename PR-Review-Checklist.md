@@ -8,6 +8,9 @@ PR Review Checklist For Fundamental-NGX:
     * Granularity of code ([example](https://github.com/SAP/fundamental-ngx/pull/2188#issuecomment-606590508))
     * Type-safe code
     * Component API documentation
+    * No Console logs
+    * OnPush strategy on all of the components
+    * All of public methods should be commented
 * For custom input controls
     * Test with async data
     * Test Dirty/Touched states
@@ -18,3 +21,5 @@ PR Review Checklist For Fundamental-NGX:
 * Storybook is created/updated
 * RTL support
 * For composite components - examples are updated everywhere
+* Units tests for all of new functionalities
+* New Files should be shared in `public_api.ts` and in `api-files.ts` for TypeDocs
