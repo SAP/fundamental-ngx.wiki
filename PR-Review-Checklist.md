@@ -23,3 +23,4 @@ PR Review Checklist For Fundamental-NGX:
 * For composite components - examples are updated everywhere
 * Units tests for all of new functionalities
 * New Files should be shared in `public_api.ts` and in `api-files.ts` for TypeDocs
+* Check for differences in visual between styles and ngx
