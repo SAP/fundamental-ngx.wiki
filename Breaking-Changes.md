@@ -1,5 +1,22 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
+### [0.18.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.18.0-Breaking-Changes)
+
+**Select** 
+
+* Has been reworked to match Fiori3 specification
+* `[selectType]` input is no longer supported
+* `[triggerTemplate]` input has been replaced with `[controlTemplate]` input offering similar but narrower functionality.
+
+**Option**
+
+* `(selectedChange)` output is no longer supported
+
+Possibility of defining whole new template using [triggerTemplate]  narrowing it only to select control content.
+
+### [0.17.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.17.0-Breaking-Changes)
+No breaking changes introduced
+
 ### [0.16.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes)
 **General**
 * No longer need to import icons or fonts in angular.json
