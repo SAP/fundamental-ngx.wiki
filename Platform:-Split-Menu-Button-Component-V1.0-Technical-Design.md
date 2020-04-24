@@ -113,5 +113,5 @@ Updated the design as per review comments
 ### Comments:
 Deepak:
 1. Currently MenuItem does not expose value to outside.
-so how split-menu-button will be able to get text value of menuItem clicked, because PrimayButton value needs to be changed based on MenuItem selected. 
+so how split-menu-button will be able to get text value of menuItem clicked, **because PrimayButton value needs to be changed based on MenuItem selected. **
 2. currently menu does not have default Item functionality. So requirement of Split-menu-button that clicking on primary button should select default marked MenuItem is not in scope. By Default first MenuItem is getting clicked.
