@@ -12,8 +12,6 @@ The goal of this page is to document all the breaking changes that take place in
 
 * `(selectedChange)` output is no longer supported
 
-Possibility of defining whole new template using [triggerTemplate]  narrowing it only to select control content.
-
 ### [0.17.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.17.0-Breaking-Changes)
 No breaking changes introduced
 
