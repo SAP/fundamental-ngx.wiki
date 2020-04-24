@@ -60,3 +60,11 @@ The string content of the InfoLabel component will be displayed.
 
 * Fiori3 guidelines talks about three styles - Color scheme, render mode(loose, numeric), display mode(default, display mode). 
 Signature has to have the provision for this.
+
+# From Kavya
+* In addition to above comments, also follow the recommendation for defaults: keeping narrow mode as default for numbers, and display mode when used in forms- this can probably be checked and implemented within lib itself.
+* Elaborate what values each attribute can take in description. For example, does `[type]` only have 3 values? What do they mean?
+* What does `icon` do? How is it different from `only-icon`?
+* `color` seems confusing, you can use `colorScheme` instead
+* are only SAP icons being handled or custom icons are also handled?
+* is `width` going to take only px, or can it take rem, %,etc? 
