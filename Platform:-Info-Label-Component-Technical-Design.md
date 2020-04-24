@@ -51,5 +51,6 @@ export type InfoLableColor = 'dark red' | 'red' | 'yellow' | 'green' |
 The string content of the InfoLabel component will be displayed.
 
 
-## FROM Sushma
-id, title, width addition is required. as info label will be used on tables as well.
+# From Sushma
+* id, title, width addition is required. as info label will be used on the table as well.
+* While developing need to consider aria-label in the template
