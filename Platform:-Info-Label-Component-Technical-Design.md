@@ -49,3 +49,7 @@ export type InfoLableColor = 'dark red' | 'red' | 'yellow' | 'green' |
 ### Projected Content
 
 The string content of the InfoLabel component will be displayed.
+
+
+## FROM Sushma
+id, title, width addition is required. as info label will be used on tables as well.
