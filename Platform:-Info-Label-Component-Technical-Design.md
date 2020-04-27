@@ -53,7 +53,7 @@ The string content of the InfoLabel component will be displayed.
 
 # From Sushma
 * id, title, width addition is required. as info label will be used on the table as well.
-* While developing need to consider aria-label in the template
+* While developing need to consider aria attributes in the template
 
 # From Manju
 * Regarding description: The Info Label component is used to highlight the status of a system or a characteristics(state, type, quantity, or condition) of an object or an item.
