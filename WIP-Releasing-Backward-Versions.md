@@ -21,4 +21,6 @@ For example from list of these tags, newest one is `v0.15.2`. So run `git checko
 
 - Install dependencies by `npm i`
 
-- When everything works fine, go to 
+- When everything works fine, go to `dist/libs/core`, check `package.json` there, if it has same version
+
+- If you are completely sure that eveything works fine run `npm publish --tag archive --access public`. Be very careful, it can't be reverted. **Version can't be removed from NPM**
