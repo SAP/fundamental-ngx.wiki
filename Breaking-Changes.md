@@ -7,9 +7,10 @@ The goal of this page is to document all the breaking changes that take place in
 * Has been reworked to match Fiori3 specification
 * `[selectType]` input is no longer supported
 * `[triggerTemplate]` input has been replaced with `[controlTemplate]` input offering similar but narrower functionality.
+* `[isOpen]` input has been removed. Use `Select.open()` and `Select.close()` to manipulate Select popover state
 
 **Option**
-
+* `[viewValue]` is no longer supported
 * `(selectedChange)` output is no longer supported
 
 ### [0.17.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.17.0-Breaking-Changes)
