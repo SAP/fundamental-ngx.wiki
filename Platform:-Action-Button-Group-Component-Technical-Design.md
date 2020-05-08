@@ -30,3 +30,18 @@ Whether or not to display overflow button in compact mode.
 ### Projected Content
 
 The content of the ActionButtonGroup can contain any number of buttons.
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Supporting-internationalization-and-localization-in-ngx-platform)
+
+Special Usecase: No
+* Each item can be supported with simply i18n marker
+
+```html
+<fdp-button i18n="@@one">One</fdp-button>
+```
+
+Redesign Required: No
+
+***
