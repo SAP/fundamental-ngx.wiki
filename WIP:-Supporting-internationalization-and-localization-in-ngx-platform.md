@@ -77,7 +77,7 @@ Note: The decision on which components should take the declarative approach in t
 4.  For Forms, we follow the current approach in platform for when validation strings appear in typescript(providing translated strings through the input `i18strings` for error messages), and leave it to the application user for template translations(by using `i18n` markers)
 
 
-#From Sushma:
+##From Sushma:
 
 1).On behalf of bar is not part of fundamental-ngx so we can remove from this list.
 
