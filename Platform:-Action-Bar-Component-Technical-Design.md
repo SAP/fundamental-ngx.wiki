@@ -70,3 +70,19 @@ The template for this component should utilize the Fundamental Styles [example f
     </div>
 </div>
 ```
+
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Supporting-internationalization-and-localization-in-ngx-platform)
+
+Special Usecase: No
+* `title` can be supported with `i18n-title`
+* `description` can be supported with `i18n-description`
+* `backButtonLabel` can be supported with `i18n-backButtonLabel` and string binding with `backButtonLabel="<custom-label>"`
+
+Redesign Required: No
+
+`fdp-action-button-group` handles action items and overflow declaratively, so no changes are needed.
+
+***
