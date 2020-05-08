@@ -69,6 +69,19 @@ If the 'src' property is set, the avatar will be an image avatar and the 'src' p
 
 If the 'icon' property is set, the avatar will be an icon avatar and the 'icon' property will be used as the icon class name.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Supporting-internationalization-and-localization-in-ngx-platform)
+
+Special Usecase: No
+* `name` can be supported with `i18n-name` and string binding with `name="<custom-name>"`
+
+Redesign Required: ?
+
+For text type avatar, how to convert name into localized initials? Where does this happen, in the library itself? Does implementation logic only take first character from the two words and make it initials? Does this constitute an initial in every language?
+
+***
+
 ### Notes
 
 * If the avatar is a text type avatar, the component needs to create a one or two character abbreviation of the 'name' property. Usually take the first initials of the first and last name.
