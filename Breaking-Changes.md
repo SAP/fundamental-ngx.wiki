@@ -1,7 +1,9 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
+
 ### [0.19.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.19.0-Breaking-Changes)
 
 **Action Bar(Platform)**
+
  * Adopted fiori3 styles
  * Significant markup changes - `fd-action-bar-back` and `fd-action-bar-actions` now children of `fd-action-bar- 
    header`. `fd-action-bar-description` no longer child of `fd-action-bar-header`, requires `[withBackBtn]="true"` 
