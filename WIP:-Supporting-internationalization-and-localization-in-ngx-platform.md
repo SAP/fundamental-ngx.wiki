@@ -75,3 +75,17 @@ Note: The decision on which components should take the declarative approach in t
     · Icon tabs
     · List
 4.  For Forms, we follow the current approach in platform for when validation strings appear in typescript(providing translated strings through the input `i18strings` for error messages), and leave it to the application user for template translations(by using `i18n` markers)
+
+
+#From Sushma:
+
+1).On behalf of bar is not part of fundamental-ngx so we can remove from this list.
+
+2). As discussed Menu the only declarative approach because of not holding 100 no.of items the same as the Action bar,Icon tabs.
+
+3).For Forms validation can we have sample code attached which Frank presented it will help to understand the point? Same as how we have for declarative and imperative approaches here.
+
+4).Can we have related title, Our blog is providing guidance for developers and users what exactly is happing.
+     Ex: i18n Gudilince etc.(We can check with Manju, Manav, Frank on this.)
+
+Rest looks good.
