@@ -86,6 +86,6 @@ Note: The decision on which components should take the declarative approach in t
 3).For Forms validation can we have sample code attached which Frank presented it will help to understand the point? Same as how we have for declarative and imperative approaches here.
 
 4).Can we have related title, Our blog is providing guidance for developers and users what exactly is happing.
-     Ex: i18n Gudilince etc.(We can check with Manju, Manav, Frank on this.)
+     Ex: i18n Guidelines etc.(We can check with Manju, Manav, Frank on this.)
 
 Rest looks good.
