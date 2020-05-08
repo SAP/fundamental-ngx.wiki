@@ -56,8 +56,22 @@ type StatusType = 'default' | 'success' | 'warning' | 'error';
 ## References
 * [Fundamental Styles: Status Indicator](https://sap.github.io/fundamental-ngx/#/core/alert)
 
+***
 
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Supporting-internationalization-and-localization-in-ngx-platform)
 
-##Notes:
+Special Usecase: No
+* `fdp-badge`'s label can be supported as:
+```html
+<fdp-badge i18n="@@success" status="success">Label</fdp-badge>
+```
+
+Redesign Required: No
+
+***
+
+## Notes:
+
 @Manju/Sushma:
 Fiori3 notifications has following types - badge/icon, banner, groups. Need to relook the design
