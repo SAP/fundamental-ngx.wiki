@@ -101,6 +101,24 @@ This method displays the alert component.
 This method hides the alert component.
 
 ---
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Supporting-internationalization-and-localization-in-ngx-platform)
+
+Special Usecase: No
+*  `fd-alert` message can be supported with simply i18n marker
+
+```html
+<fd-alert i18n="@@dismissableAlert" [type]="'warning'">
+    A dismissible warning alert.
+</fd-alert>
+```
+
+Redesign Required: No
+
+Core library's Alert component supports both declarative and imperative approach, so no changes are needed.
+
+***
 
 ## Questions
 
