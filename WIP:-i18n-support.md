@@ -1,4 +1,4 @@
-## Supporting internationalization and localization
+## Supporting internationalization in ngx/platform
 
 The following points must be noted when trying to support i18n:
 
@@ -20,13 +20,12 @@ The following points must be noted when trying to support i18n:
 The following are the special case components identified:
 
     Special case components(needs to be revisited):
-    · On behalf of
     · Textarea
     · Datepicker(solution already in core)
     · File uploader
     · Upload collection
     · Pagination
-    Other components where this can be applied is data table, supplier chooser.
+    · Data table
 
 3.  **Use declarative approach**, modify design for existing components such that they can **handle values being given both in code as an array of objects**(or gets fetched through db/server), **and as individual items through template**, such as `fdp-radio-group` and individual `fdp-radio-button`s. In the latter case, i18n support is provided by using markers in the normal fashion. In the former case, translated strings are expected from the backend db/server and therefore, no markers are provided.
     
@@ -52,7 +51,7 @@ The following are the special case components identified:
 </fdp-radio-group>
 ```
 
-**As a list**: application team’s responsibility to pass translated values to the list. No i18n markers will be placed.
+**As a list(array of objects)**: application team’s responsibility to pass translated values to the list. No i18n markers will be placed.
 ``` html
 <fdp-radio-group
             [id]="'radio1'"
@@ -64,8 +63,7 @@ The following are the special case components identified:
 ```
 Note: The decision on which components should take the declarative approach in terms of individual items vs an array of objects must happen on a per-component basis. For a component like List, we expect it to have any number of items, usually being populated from a backend db/server. In this case, we need to support both individual items and array of objects. But, for a component like Menu, we expect it to have a limited number of items which will be directly input from the user rather than coming from a backend. Here, providing support only for individual items is sufficient. 
 
-    Components requiring design change:
-    · ActionBar
+    Components requiring design change(needs to be revisited):
     · Shellbar
     · Process Flow
     · Select
@@ -74,18 +72,35 @@ Note: The decision on which components should take the declarative approach in t
     · Datepicker
     · Icon tabs
     · List
-4.  For Forms, we follow the current approach in platform for when validation strings appear in typescript(providing translated strings through the input `i18strings` for error messages), and leave it to the application user for template translations(by using `i18n` markers)
+4.  For Forms, we can follow the approach currently present in platform library where we use `i18Strings` in `fdp-form-group` as an attribute and bind it to the associated `ng-template`'s `#i18n` template reference and have the `#i18n` template reference contain the error messages in their respective `<span>`s where application users can give angular's i18n markers:
+```html
+<fdp-form-group [i18Strings]="i18n">...Form group contents... </fdp-form-group>
+<ng-template #i18n let-errros>
+        <span i18n="@@required" *ngIf="errros && errros.required">
+            Value is required
+        </span>
+        <span i18n="@@maxLen" *ngIf="errros && errros.maxlength">
+            You reached maximum allowed length. Required is {{errros.maxlength.requiredLength}}
+          current is
+          {{errros.maxlength.actualLength}}
+        </span>
+</ng-template>
+```
 
 
-##From Sushma:
+## From Sushma:
 
 1).On behalf of bar is not part of fundamental-ngx so we can remove from this list.
+- Have removed obo and supplier chain from the list.
 
 2). As discussed Menu the only declarative approach because of not holding 100 no.of items the same as the Action bar,Icon tabs.
+- I have not mentioned that Menu is the only one because I have not really gone over the tech spec/design of every component we will implement and in the future there might be a case where some other component also does not need to take both approaches like Menu. I think developers implementing components can still think about this aspect once they begin developing to confirm if they need both approaches according to their usecase. 
 
 3).For Forms validation can we have sample code attached which Frank presented it will help to understand the point? Same as how we have for declarative and imperative approaches here.
+- Have changed this. Please take a look. Have updated the example Frank showed and my understanding of its usage. 
 
 4).Can we have related title, Our blog is providing guidance for developers and users what exactly is happing.
      Ex: i18n Guidelines etc.(We can check with Manju, Manav, Frank on this.)
+- Discussed with Manju that `i18n support` is a decent title. We can discuss on this further if this is not good enough.
 
 Rest looks good.
