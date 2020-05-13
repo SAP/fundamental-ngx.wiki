@@ -87,6 +87,23 @@ it will have list of images along with there location details.User can customize
 slides can add slides,location, width, content as per there wish.
 
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Special Usecase: No
+* `fdp-carousel-item` can be supported as:
+```html
+<fdp-carousel-item i18n="@@carouselItemContent1">..Item content 1..</fdp-carousel-item>
+<fdp-carousel-item i18n="@@carouselItemContent2">..Item content 2..</fdp-carousel-item>
+<fdp-carousel-item i18n="@@carouselItemContent3">..Item content 3..</fdp-carousel-item>
+```
+
+Redesign Required: No
+
+***
+
+
 ---
 
 ## Notes
@@ -95,7 +112,6 @@ slides can add slides,location, width, content as per there wish.
 
 2. Will be overriding the functionality, css, scss and themes of this library to make sure it is as per Fiori 3.0 standards.
        
-
 
 ## Questions
 
