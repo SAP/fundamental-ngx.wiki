@@ -103,6 +103,22 @@ Since we need work with `fdp-option` differently than just simply calling `<ng-c
 This way not only we can easily iterate over `_options` inside the `<fdp-checkbox-group>` to 
 access each bindings but also easily render a content using `<ng-container>` when we need to.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-checkbox-group`'s `fdp-option`s  can be supported with string binding:
+```html
+    <fdp-option i18n-value="@@red" value="Red">Red Color</fdp-option>
+    <fdp-option i18n-value="@@blue" value="Blue">Blue Color</fdp-option>
+    <fdp-option i18n-value="@@yellow" value="Yellow">Yellow Color</fdp-option>
+```
+
+Redesign Required: No
+
+***
 
 #Notes:
 Manju:
