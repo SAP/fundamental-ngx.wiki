@@ -112,7 +112,33 @@ Event triggered on selection of item.
 
 The component should allow for an `ng-template` to be inserted for customization of typeahead item display.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
 
+
+Special Usecase: No
+* `fdp-combobox`'s `placeholder` attribute can be supported with string binding
+* The individual items themselves can be marked in the `<span>` using the ng-template approach:
+```html
+<fdp-combobox [(ngModel)]="searchTermOne"
+    [dataSource]="addresses"
+    i18n-placeholder="@@placeholder"
+    placeholder="Type some text..."
+    [maxHeight]="'250px'">
+   <ng-template #sugessionItem let-item let-index="index">
+        <div class="fd-template-container-div">
+            <fd-icon [glyph]="item.icon" size="l" class="fd-template-icon"></fd-icon>
+            <span i18n="@@itemName">{{item.name}}</span>
+       </div>
+   </ng-template>
+</fdp-combobox>
+```
+
+Redesign Required: No
+Since the `ng-template` declarative approach allows to modify the item elements, i18n markers can be placed here.
+
+***
 
 #Note:
 Manju:
