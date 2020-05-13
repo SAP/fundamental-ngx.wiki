@@ -1,9 +1,32 @@
 ## Internationalization Supporting in @fundamental-ngx/platform
 
-The following points must be noted when trying to support i18n:
+Even current Angular `i18n` support is mostly made for application layer we identified several approaches which enable us to support internationalization even on the library level. When creating new component please follow these guidelines.
 
-1.  **Do not provide i18n markers in platform library unless there is an unavoidable use case**. (For example, textarea’s counter has a counter message to show exceeded characters like `10 characters remaining` which is tightly bound to platform library's implementation logic)
-2.  In the case where some texts are being provided in the library itself, do the following: 
+
+
+# i18n markers
+
+Default Angular [solution](https://angular.io/guide/i18n#set-a-custom-id-for-persistence-and-maintenance), where we use i18n attribute to mark translatable content. Usually you use this solution if the component has internally too many labels to translate. 
+
+## Use with caution
+* **Do not provide i18n markers in platform library unless there is an unavoidable use case**. (For example, textarea’s counter has a counter message to show exceeded characters like `10 characters remaining` which is tightly bound to platform library's implementation logic)
+
+* Before taking this approach always consult this with others as we want this to be really last option.
+
+## Steps
+
+.... Add here your steps here, where you describe > In the case where some texts are being provided
+
+
+## How it works
+
+Explain how those string will be handled, This is really for static strings where we want translation to be done only once. 
+
+- Those translation will be part of the library (xxx bundles), and we use schematics to automatically add these strings to the application bundle files so application developer does not need to worry about it. 
+
+..
+
+*  In the case where some texts are being provided in the library itself, do the following: 
    *  **Identify if the element to be marked with i18n is used as a default label** (For example, radio buttons, checkboxes, select components can have a `No Selection` label other than the actual options; this label can be a default string provided in the lib or can come from the user). 
 > If a default label is coming from the lib when user does not provide any custom label, i18n marker will be added in the lib(more in sub-point 2). 
 
