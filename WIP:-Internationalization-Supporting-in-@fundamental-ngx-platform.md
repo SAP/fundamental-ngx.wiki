@@ -1,34 +1,32 @@
-Even current Angular `i18n` support is mostly made for application layer we identified several approaches which enable us to support internationalization even on the library level. When creating new component please follow these guidelines.
+Current Angular `i18n` support is mostly made for application layer. We have identified several approaches which enable us to support internationalization even on the library level. When creating new component please follow these guidelines.
 
 
-
-# i18n markers
+# 1. i18n markers
 
 Default Angular [solution](https://angular.io/guide/i18n#set-a-custom-id-for-persistence-and-maintenance), where we use i18n attribute to mark translatable content. Usually you use this solution if the component has internally too many labels to translate. 
 
 ## Use with caution
 * **Do not provide i18n markers in platform library unless there is an unavoidable use case**. (For example, textarea’s counter has a counter message to show exceeded characters like `10 characters remaining` which is tightly bound to platform library's implementation logic)
 
-* Before taking this approach always consult this with others as we want this to be really last option.
+* Even if you have such an unavoidable use-case, before taking this approach always consult this with others as we want this to be really last option.
 
 ## Steps
 
-.... Add here your steps here, where you describe > In the case where some texts are being provided
-
-
-## How it works
-
-Explain how those string will be handled, This is really for static strings where we want translation to be done only once. 
-
-- Those translation will be part of the library (xxx bundles), and we use schematics to automatically add these strings to the application bundle files so application developer does not need to worry about it. 
-
-..
-
-*  In the case where some texts are being provided in the library itself, do the following: 
+In the case where some texts are being provided in the library itself, do the following: 
    *  **Identify if the element to be marked with i18n is used as a default label** (For example, radio buttons, checkboxes, select components can have a `No Selection` label other than the actual options; this label can be a default string provided in the lib or can come from the user). 
-> If a default label is coming from the lib when user does not provide any custom label, i18n marker will be added in the lib(more in sub-point 2). 
 
-> If the label is coming from the user, then application user can prefix the i18n attribute with the input label and provide the label as a string binding like so:
+   * If a default label is coming from the lib when user does not provide any custom label, i18n marker will be added in the lib(more in [How It Works](https://github.com/SAP/fundamental-ngx/wiki/WIP%3A-Internationalization-Supporting-in-%40fundamental-ngx-platform#how-it-works)). 
+
+     The list of components currently identified(needs to be revisited) under this special case are:
+
+         · Textarea
+         · Datepicker(solution already in core)
+         · File uploader
+         · Upload collection
+         · Pagination
+         · Data table
+
+   * If the label is coming from the user, then application user can prefix the i18n attribute with the input label and provide the label as a string binding like so:
 
 ``` html
 <fdp-select 
@@ -37,20 +35,43 @@ Explain how those string will be handled, This is really for static strings wher
 </fdp-select>
 ```
 
-   * **When i18n marker is added in the lib, provide an angular schematic** that extracts all platform library related translations  and automatically places these translations to the corresponding language files in the application’s translation files when applications add or update platform library with `ng add @ngx/platform`(also ng update). 
-The following are the special case components identified:
 
-    Special case components(needs to be revisited):
-    · Textarea
-    · Datepicker(solution already in core)
-    · File uploader
-    · Upload collection
-    · Pagination
-    · Data table
+## How it works
 
-3.  **Use declarative approach**, modify design for existing components such that they can **handle values being given both in code as an array of objects**(or gets fetched through db/server), **and as individual items through template**, such as `fdp-radio-group` and individual `fdp-radio-button`s. In the latter case, i18n support is provided by using markers in the normal fashion. In the former case, translated strings are expected from the backend db/server and therefore, no markers are provided.
+* For static strings coming from the library, or for default strings like default labels for some components, such as:
+```ts
+    @Input()
+    noSelectionLabel: string = 'None';
+```
+we provide the i18n marker in the usual way: 
+```html
+<fd-option
+        i18n="@@noSelection"
+        *ngIf="hasNoSelection"
+        [disabled]="false"
+        [value]="null"
+        (selectedChange)="onSelection($event)">
+        {{ noSelectionLabel }}
+</fd-option>
+```
+
+Do notice that the strings being translated are static and are assumed to not change. This is the basis for creating a schematic.
+
+* When the i18n marker is added as shown above, we run the `xi18n` extraction tool that Angular provides as a command `ng xi18n` and these extracted files will be generated.
+
+     The translations for these strings will be provided after getting it from the localization teams.
+
+* We then use schematics to automatically add these translated strings to the application bundle files so application developer does not need to worry about it.
+
+     For the application developer, when he/she runs `ng add @ngx/platform`(or ng update) command, these translations will be automatically placed in the corresponding language files of the application’s own translation files.
+
+# 2. Use declarative approach
+
+If not already following a declarative approach, modify design for existing components such that they can **handle values being given both in code as an array of objects**(or gets fetched through db/server), **and as individual items through template**, such as `fdp-radio-group` and individual `fdp-radio-button`s. In the latter case, i18n support is provided by using markers in the normal fashion. In the former case, translated strings are expected from the backend db/server and therefore, no markers are provided.
     
-**Individual items:** i18n markers can be placed by application developers like shown below:
+## Individual items:
+
+i18n markers can be placed by application developers like shown below:
 ``` html
 <fdp-radio-group
             [id]="'radio1'"
@@ -72,7 +93,8 @@ The following are the special case components identified:
 </fdp-radio-group>
 ```
 
-**As a list(array of objects)**: application team’s responsibility to pass translated values to the list. No i18n markers will be placed.
+## As a list(array of objects):
+ It is application team’s responsibility to pass translated values to the list. No i18n markers will be placed.
 ``` html
 <fdp-radio-group
             [id]="'radio1'"
@@ -93,7 +115,8 @@ Note: The decision on which components should take the declarative approach in t
     · Datepicker
     · Icon tabs
     · List
-4.  For Forms, we can follow the approach currently present in platform library where we use `i18Strings` in `fdp-form-group` as an attribute and bind it to the associated `ng-template`'s `#i18n` template reference and have the `#i18n` template reference contain the error messages in their respective `<span>`s where application users can give angular's i18n markers:
+# 3. Usage in Forms and associated components
+For Forms, we can follow the approach currently present in platform library where we use `i18Strings` in `fdp-form-group` as an attribute and bind it to the associated `ng-template`'s `#i18n` template reference and have the `#i18n` template reference contain the error messages in their respective `<span>`s where application users can give angular's i18n markers:
 ```html
 <fdp-form-group [i18Strings]="i18n">...Form group contents... </fdp-form-group>
 <ng-template #i18n let-errros>
@@ -109,7 +132,11 @@ Note: The decision on which components should take the declarative approach in t
 ```
 
 
-## From Sushma:
+***
+
+## Notes 
+
+### From Sushma:
 
 1).On behalf of bar is not part of fundamental-ngx so we can remove from this list.
 - Have removed obo and supplier chain from the list.
