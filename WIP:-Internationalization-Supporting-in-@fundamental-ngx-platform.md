@@ -1,5 +1,3 @@
-## Internationalization Supporting in @fundamental-ngx/platform
-
 Even current Angular `i18n` support is mostly made for application layer we identified several approaches which enable us to support internationalization even on the library level. When creating new component please follow these guidelines.
 
 
