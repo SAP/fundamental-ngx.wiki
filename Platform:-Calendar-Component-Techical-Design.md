@@ -1,6 +1,18 @@
 See Fundamental NGX: Core implementation of [Calendar](https://sap.github.io/fundamental-ngx/#/core/calendar).
 
 
+***
+### i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-i18n-support)
+
+_Core's Calendar is handling i18n in its own way: [core internationalization](https://sap.github.io/fundamental-ngx/#/core/calendar#calendar-internationalization)_
+
+Special Usecase: No
+
+Redesign Required: No
+
+***
+
 
 @From Sushma
 As per Fiori : update core with below types during development:
