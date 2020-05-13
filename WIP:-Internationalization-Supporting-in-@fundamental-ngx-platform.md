@@ -1,7 +1,7 @@
 Current Angular `i18n` support is mostly made for application layer. We have identified several approaches which enable us to support internationalization even on the library level. When creating new component please follow these guidelines.
 
 
-# 1. i18n markers
+# i18n markers
 
 Default Angular [solution](https://angular.io/guide/i18n#set-a-custom-id-for-persistence-and-maintenance), where we use i18n attribute to mark translatable content. Usually you use this solution if the component has internally too many labels to translate. 
 
@@ -65,7 +65,7 @@ Do notice that the strings being translated are static and are assumed to not ch
 
      For the application developer, when he/she runs `ng add @ngx/platform`(or ng update) command, these translations will be automatically placed in the corresponding language files of the application’s own translation files.
 
-# 2. Use declarative approach
+# Declarative approach
 
 If not already following a declarative approach, modify design for existing components such that they can **handle values being given both in code as an array of objects**(or gets fetched through db/server), **and as individual items through template**, such as `fdp-radio-group` and individual `fdp-radio-button`s. In the latter case, i18n support is provided by using markers in the normal fashion. In the former case, translated strings are expected from the backend db/server and therefore, no markers are provided.
     
