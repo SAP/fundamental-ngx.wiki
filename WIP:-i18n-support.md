@@ -1,4 +1,4 @@
-## Supporting internationalization in ngx/platform
+## Internationalization Supporting in @fundamental-ngx/platform
 
 The following points must be noted when trying to support i18n:
 
