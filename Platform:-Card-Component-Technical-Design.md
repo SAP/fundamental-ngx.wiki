@@ -67,6 +67,33 @@ Subtitle of the card.
 Content for card counter.
 
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-i18n-support)
+
+Special Usecase: No
+* `fdp-card-header`'s `title` and `subtitle` attributes can be supported with string binding
+* `fdp-card-counter`'s content can be supported with normal i18n marker.
+
+```html
+<fdp-card-header
+    i18n-title="@@title"
+    [title]="Card Title"
+    i18n-subtitle="@@subtitle"
+    subtitle="Card Subtitle">
+    <fdp-card-counter i18n="@@counterMsg">3 of 6</fdp-card-counter>
+</fdp-card-header>
+```
+* `fdp-card-body` can be supported with normal i18n markers in its content tags.
+```html
+<fdp-card-body>
+    <p i18n="@@content">Card body goes here!</p>
+</fdp-card-body> 
+```
+Redesign Required: No
+
+***
+
 
 
 #####Questions:
