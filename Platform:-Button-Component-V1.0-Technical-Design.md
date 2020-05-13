@@ -75,6 +75,29 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 
 * [buttonModule](https://sap.github.io/fundamental-ngx/button)
 
+***
+### i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-i18n-support)
+
+Special Usecase: No
+* `fdp-button` can be supported as:
+```html
+<fdp-button 
+         i18n="@@buttonContent"
+         [options]="options"
+         [compact]="true|false"
+         [glyph]="glyph"
+         [disabled]="disabled" 
+         (click)="onBtnClick($event)"
+         [type]="type">
+         Button Content
+</fdp-button>
+```
+
+Redesign Required: No
+
+***
+
 ### Additional Notes
 
 ---
