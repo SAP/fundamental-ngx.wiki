@@ -26,6 +26,17 @@ The Platform DatePicker component will be a wrapper around the Core DatePicker c
 
 As this is an input control it needs to implement the `FormFieldControl` as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts).
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+_Core's Datepicker is handling i18n in its own way: [core internationalization](https://sap.github.io/fundamental-ngx/#/core/datePicker#combobox-internationalization)_
+
+Special Usecase: No
+
+Redesign Required: No
+
+***
 
 ### Notes
 Manju: 
