@@ -21,7 +21,7 @@ The goal of this page is to document all the breaking changes that take place in
 * `[selectType]` input is no longer supported
 * `[triggerTemplate]` input has been replaced with `[controlTemplate]` input offering similar but narrower functionality.
 * `[isOpen]` input has been removed. Use `Select.open()` and `Select.close()` to manipulate Select popover state
-* `[loading]` input has been removed
+* `[loading]` input has been removed use `BusyIndicator` as a wrapped instead
 
 **Option**
 * `[viewValue]` is no longer supported
