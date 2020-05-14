@@ -109,4 +109,26 @@ Icon class name.
 
 The string provided within the TabCounter component will be displayed as a "counter" element.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
 
+
+Special Usecase: No
+* `fdp-tab` can be supported normally with i18n markers:
+```html
+<!-- Basic Tabs -->
+<fdp-tab-list [selectedTabIndex]="0" (tabSelect)="onTabSelect($event)">
+    <fdp-tab i18n="@@apple" (click)="onClickApple()" [id]="appleTab">Apple</fdp-tab>
+    <fdp-tab i18n="@@banana" (click)="onClickBanana()" [id]="bananaTab">Banana</fdp-tab>
+    <fdp-tab i18n="@@orange" (click)="onClickOrange()" [id]="orangeTab">Orange</fdp-tab>
+    <fdp-tab i18n="@@peach" (click)="onClickPeach()" [id]="peachTab" [disabled]="true">Peach</fdp-tab>
+</fdp-tab-list>
+```
+* `fdp-tab-counter` can also be supported normally:
+```html
+   <fdp-tab-counter i18n="@@two">2</fdp-tab-counter>
+```
+Redesign Required: No
+
+***
