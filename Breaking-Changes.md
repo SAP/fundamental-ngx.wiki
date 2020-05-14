@@ -27,6 +27,9 @@ The goal of this page is to document all the breaking changes that take place in
 * `[viewValue]` is no longer supported
 * `(selectedChange)` output is no longer supported
 
+**Busy Indicator** 
+* `[loadingLabel]` input has been renamed to `[ariaLabel]`
+
 ### [0.17.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.17.0-Breaking-Changes)
 No breaking changes introduced
 
