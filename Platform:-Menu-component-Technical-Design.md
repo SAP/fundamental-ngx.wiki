@@ -1,3 +1,5 @@
+# Obsolete tech spec- replaced by Menu/Menu Trigger
+
 # Menu Component
 
 ## Summary
