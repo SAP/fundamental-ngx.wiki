@@ -190,7 +190,7 @@ This component will display its text content as the list footer.
 
 
 From Sushma:
-1. Fiori3 defines below components under list types.
+1. Fiori3 defines below components under list types.Please refer below link for signature and further details.
 1. Object List Item
 1. Standard List Item
 1. Display List Item
@@ -199,3 +199,4 @@ From Sushma:
 1. Feed List Item
 1. Input List Item
 1. Action List Item
+[List Signature as per Fiori3](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
