@@ -70,6 +70,30 @@ N/A
 ### Related Modules
 1.	 fd-form-label
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-label`'s `label` attribute can be supported with string binding and using `i18n-label`:
+```html
+<fdp-label
+    [id]="id"
+    i18n-label="@@translateLabel"
+    label="label"
+    [required]="true|false"
+    [asteriskAlignment]="left|right"
+    [wrap]="true|false"
+    >
+</fdp-label>
+```
+
+Redesign Required: No
+
+
+***
+
 ### Additional Notes
 1.	Use of fd-form-label as base of fdp-label
 
