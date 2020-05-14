@@ -1,12 +1,10 @@
 Current Angular `i18n` support is mostly made for application layer. We have identified several approaches which enable us to support internationalization even on the library level. When creating new component please follow these guidelines.
 
 
-# i18n markers
-
-Default Angular [solution](https://angular.io/guide/i18n#set-a-custom-id-for-persistence-and-maintenance), where we use i18n attribute to mark translatable content. Usually you use this solution if the component has internally too many labels to translate. 
+# Exposing library's static strings and default labels
 
 ## Use with caution
-* **Do not provide i18n markers in platform library unless there is an unavoidable use case**. (For example, textarea’s counter has a counter message to show exceeded characters like `10 characters remaining` which is tightly bound to platform library's implementation logic)
+* **Do not provide [i18n markers](https://github.com/SAP/fundamental-ngx/wiki/WIP%3A-Internationalization-Supporting-in-%40fundamental-ngx-platform#i18n-markers) in platform library unless there is an unavoidable use case**. (For example, textarea’s counter has a counter message to show exceeded characters like `10 characters remaining` which is tightly bound to platform library's implementation logic)
 
 * Even if you have such an unavoidable use-case, before taking this approach always consult this with others as we want this to be really last option.
 
@@ -61,7 +59,7 @@ Do notice that the strings being translated are static and are assumed to not ch
 
      The translations for these strings will be provided after getting it from the localization teams.
 
-* We then use schematics to automatically add these translated strings to the application bundle files so application developer does not need to worry about it.
+* We then **use schematics to automatically add these translated strings to the application bundle files** so application developer does not need to worry about it.
 
      For the application developer, when he/she runs `ng add @ngx/platform`(or ng update) command, these translations will be automatically placed in the corresponding language files of the application’s own translation files.
 
@@ -115,7 +113,7 @@ Note: The decision on which components should take the declarative approach in t
     · Datepicker
     · Icon tabs
     · List
-# 3. Usage in Forms and associated components
+# Usage in Forms and associated components
 For Forms, we can follow the approach currently present in platform library where we use `i18Strings` in `fdp-form-group` as an attribute and bind it to the associated `ng-template`'s `#i18n` template reference and have the `#i18n` template reference contain the error messages in their respective `<span>`s where application users can give angular's i18n markers:
 ```html
 <fdp-form-group [i18Strings]="i18n">...Form group contents... </fdp-form-group>
@@ -130,7 +128,9 @@ For Forms, we can follow the approach currently present in platform library wher
         </span>
 </ng-template>
 ```
+# i18n markers
 
+This is the default Angular [solution](https://angular.io/guide/i18n#set-a-custom-id-for-persistence-and-maintenance), where we use i18n attribute to mark translatable content. Usually you use this solution if the component has internally too many labels to translate. This is usually done at the application level followed by the `ng xi18n` extraction command that extracts all `i18n` marked strings to files for translation.
 
 ***
 
