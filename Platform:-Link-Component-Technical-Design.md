@@ -58,6 +58,30 @@ Sets link in "disabled" mode.
 <a class="fd-link" [attr.href]="href" [attr.aria-disabled]="disabled"><ng-content></ng-content></a>
 ```
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Special Usecase: No
+* `fdp-link` can be supported normally with i18n marker:
+```html
+<fdp-link
+    i18n="@@linkText"
+    [href]="'#'"
+    [hreflang]="'en'"
+    [download]="'/path/to/download/file'"
+    [media]="'print and (resolution:300dpi)'"
+    [rel]="'nofollow'"]
+    [target]="target"
+    [type]="'text/html'">
+    Link
+</fdp-link>
+```
+
+Redesign Required: No
+
+***
+
 ## Notes
 
 Reference to link attributes: https://www.w3schools.com/tags/tag_a.asp
