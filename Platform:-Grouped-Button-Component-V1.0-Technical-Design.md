@@ -83,6 +83,26 @@ The following components and/or directives from `@fundamental-ngx/core` will be 
 
 * [ButtonGroupModule, ButtonModule](https://sap.github.io/fundamental-ngx/button)
 
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Special Usecase: No
+* `fdp-buttons-group` attribute can be supported as:
+
+```html
+<fdp-buttons-group>
+    <button fd-button-grouped i18n="@@buttonA" [id]="'1'" [size]="'xs'" [glyph]="'survey'" [state]="'selected'"></button>
+    <button fd-button-grouped i18n="@@buttonB" [id]="'2'" [size]="'xs'" [glyph]="'pie-chart'"></button>
+    <button fd-button-grouped i18n="@@buttonC" [id]="'3'" [size]="'xs'" [glyph]="'pool'"></button>
+<fdp-buttons-group>
+```
+
+Redesign Required: No
+
+***
+
 ### Additional Notes
 
 ---
