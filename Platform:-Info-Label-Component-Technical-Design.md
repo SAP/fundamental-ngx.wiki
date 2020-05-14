@@ -50,6 +50,20 @@ export type InfoLableColor = 'dark red' | 'red' | 'yellow' | 'green' |
 
 The string content of the InfoLabel component will be displayed.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-info-label` can be supported normally with i18n marker:
+```html
+<fdp-info-label i18n="@@critical" [type]="'only-icon'">Critical Status</fdp-info-label>
+```
+
+Redesign Required: No
+
+***
 
 # From Sushma
 * id, title, width addition is required. as info label will be used on the table as well.
