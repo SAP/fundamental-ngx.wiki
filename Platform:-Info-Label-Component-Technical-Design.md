@@ -67,6 +67,8 @@ Redesign Required: No
 
 # From Sushma
 * id, title, width addition is required. as info label will be used on the table as well.
+reply: id and title paramenter are not requierd to this.
+       width is already 100% it will adapt to the respective parent Width.
 * While developing need to consider aria attributes in the template
 
 # From Manju
@@ -79,6 +81,9 @@ Signature has to have the provision for this.
 * In addition to above comments, also follow the recommendation for defaults: keeping narrow mode as default for numbers, and display mode when used in forms- this can probably be checked and implemented within lib itself.
 * Elaborate what values each attribute can take in description. For example, does `[type]` only have 3 values? What do they mean?
 * What does `icon` do? How is it different from `only-icon`?
+reply: both have diffrent padding style
 * `color` seems confusing, you can use `colorScheme` instead
 * are only SAP icons being handled or custom icons are also handled?
+only Sap Icon are handled.
 * is `width` going to take only px, or can it take rem, %,etc? 
+width is 100% will be taking the parent componet witdth.
