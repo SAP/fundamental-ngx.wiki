@@ -30,7 +30,7 @@ Aria-label for button group.
 
 ***
 ## i18n
-Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-i18n-support)
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
 
 Special Usecase: No
 * `fdp-button-group`'s `label` attribute can be supported with `i18n-label` and string binding with `label="<custom-label>"`:
