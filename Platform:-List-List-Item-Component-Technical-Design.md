@@ -187,7 +187,12 @@ This component will display its text content as a group header.
 
 This component will display its text content as the list footer.
 
+***
+## i18n
+This is not the actual component tech spec for List. The correct one is [List](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design) which is under review(as of 15th May) and therefore is not added to Platform Lib Home page wiki yet. 
 
+i18n section will be added to the new List tech spec.
+***
 
 From Sushma:
 1. Fiori3 defines below components under list types.Please refer below link for signature and further details.
