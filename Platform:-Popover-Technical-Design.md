@@ -83,8 +83,68 @@ N/A
 ---
 
 ### Interfaces and Types
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
 
+Popover is taken from core entirely. i18n is being shown for core's popover. **Since popover is only a wrapping component, it is the components that are wrapped that have to provide i18n support.**
 
+Special Usecase: No
+* `fd-popover-control`can be supported as:
+```html
+<fd-popover-control>
+   <button i18n="@@button" fd-button>Click me!</button>
+</fd-popover-control>
+```
+* Popover header and footer can be supported as:
+```html
+<div fd-popover-body-header>
+                <div fd-bar [barDesign]="'header-with-subheader'" [cosy]="true">
+                    <div fd-bar-left>
+                        <fd-bar-element i18n="@@cozyHeader">Cosy Header</fd-bar-element>
+                    </div>
+                </div>
+                <div fd-bar [barDesign]="'subheader'" [cosy]="true">
+                    <div fd-bar-middle>
+                        <fd-bar-element i18n="@@cozySubHeader">Cozy Subheader</fd-bar-element>
+                    </div>
+                </div>
+</div>
+<div fd-popover-body-footer>
+                <div fd-bar [barDesign]="'footer'" [cosy]="true">
+                    <div fd-bar-right>
+                        <fd-bar-element>
+                            <button fd-button i18n="@@save" [options]="'emphasized'" [compact]="true">Save</button>
+                        </fd-bar-element>
+                        <fd-bar-element>
+                            <button i18n="@@cancel" fd-button [options]="'light'" [compact]="true">Cancel</button>
+                        </fd-bar-element>
+                    </div>
+                </div>
+</div>
+```
+* `fd-popover-body` can be supported as:
+```html
+<fd-popover-body>
+        <fd-menu>
+            <ul fd-menu-list>
+                <li i18n="@@option1" fd-menu-item>
+                    Option 1
+                </li>
+                <li i18n="@@option2" fd-menu-item>
+                    Option 2
+                </li>
+                <li i18n="@@option3" fd-menu-item>
+                    Option 3
+                </li>
+            </ul>
+        </fd-menu>
+    </fd-popover-body>
+```
+
+Redesign Required: No
+
+***
 
 ### Related Modules
 
