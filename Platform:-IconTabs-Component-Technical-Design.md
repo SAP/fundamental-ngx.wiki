@@ -130,5 +130,6 @@ Special Usecase: No
    <fdp-tab-counter i18n="@@two">2</fdp-tab-counter>
 ```
 Redesign Required: No
+Although currently the tabs can be given as individual items only, and not as a list or array of objects, additional Icon tabs data can go into an overflow menu which then follows Menu's only-individual-items special case, so by extension, Icon Tabs also can have only individual items.
 
 ***
