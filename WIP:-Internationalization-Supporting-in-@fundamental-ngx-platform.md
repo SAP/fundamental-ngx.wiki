@@ -155,7 +155,35 @@ Rest looks good.
 
 
 ## Manju
-Steps, 2nd point, 
-1) text area does not have label. It only has counter message.
-2) table, for now its good. I doubt if it has any lables. It may have tooltips, but that could be part of toolbar, filter bar.
-3) 
+1) Steps, 2nd point, 
+* Is is 'label' or text/string value? If 'label' is the standard term, its fine.
+* text area does not have label. It only has counter message.
+* table, for now its good. I doubt if it has any lables. It may have tooltips, but that could be part of toolbar, filter bar.
+
+2) How it works, bullet point 2, is the command 'ngx i18n' or 'ng xi8n' ?
+3) For design reconsideration, following components as well could be included and let the component owners comeback and give their comments if its not otherwise:
+a) Support only individual items
+* Menu button
+* Split menu button
+* Menu
+* Check box group
+* Radio button group
+* Action list item
+* Segmented buttons
+* Toolbar (for list of action buttons)
+* Icon tabs
+* Panel (accordion variant)
+* Process flow(not sure if labels are static or values come from backend)
+
+b) Support for array 
+* Combo box
+* Multi combobox
+* Menu button
+* Split menu button
+* Radio button group
+* Action item list
+* Segmented buttons
+* Toolbar
+* Icon tabs
+* Panel
+
