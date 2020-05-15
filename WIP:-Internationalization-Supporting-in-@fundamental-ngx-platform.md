@@ -160,7 +160,12 @@ Rest looks good.
 * text area does not have label. It only has counter message.
 * table, for now its good. I doubt if it has any lables. It may have tooltips, but that could be part of toolbar, filter bar.
 
+_There are two things: one is static string like textarea message or other strings we find in lib. Label is a subset of these static strings. For example, noSelectionLabel which is also a static string but used as per context where applicable, such as in radio button, select etc. Label word is specifically used for these components and I hope developers understand from the context of their tech design._
+
 2) How it works, bullet point 2, is the command 'ngx i18n' or 'ng xi8n' ?
+
+_The command to run the extraction tool is `ng xi18n`._
+
 3) For design reconsideration, following components as well could be included and let the component owners comeback and give their comments if its not otherwise:
 a) Support only individual items
 * Menu button
@@ -175,6 +180,8 @@ a) Support only individual items
 * Panel (accordion variant)
 * Process flow(not sure if labels are static or values come from backend)
 
+_As I am working on the tech spec sections now, I have marked these component list points as `(needs to be revisited)`. Support for individual items is sufficient for menu, icon tabs(which in turn uses overflow menu), so I don't think it needs to be counted in this list. RBG is supporting both individual items and array of objects. In this way, the other components also have to be revisited thoroughly. Since the list is not explicitly part of the PR, we can revise the document after the PR is pushed through as well, right?_
+
 b) Support for array 
 * Combo box
 * Multi combobox
@@ -187,3 +194,4 @@ b) Support for array
 * Icon tabs
 * Panel
 
+_Same comment as above. Also, does this list talk about components NOT supporting array, or the ones supporting it. Because from tech spec, I see combo box is supporting array(as well as individual items through ng-template), so I am confused what this list is pointing to._
