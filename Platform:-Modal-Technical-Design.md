@@ -1,3 +1,5 @@
+## Update: Modal is replaced by Dialog in ngx/core
+
 # Modal Component
 
 ## Summary
@@ -73,6 +75,45 @@ export interface ActionItem {
 }
 ```
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Since Modal is replaced by Dialog, this section will talk about Dialog support for core. 
+
+Special Usecase: No
+* `fd-dialog-header` can be supported as:
+```html
+<fd-dialog-header>
+            <h1 i18n="@@headerTitle" fd-dialog-title>The History of Pineapple</h1>
+            <button fd-dialog-close-button (click)="dialog.dismiss('Close button')"></button>
+</fd-dialog-header>
+```
+* `fd-dialog-body` can be supported as:
+```html
+<fd-dialog-body i18n="@@body">
+            Are you interested in The Great History of Pineapple?
+</fd-dialog-body>
+```
+* `fd-dialog-footer` can be supported as:
+```html
+ <fd-dialog-footer>
+            <fd-dialog-footer-button>
+                <button fd-button
+                        i18n="@@footerBtn"
+                        fdType="emphasized"
+                        fd-dialog-decisive-button
+                        [compact]="true"
+                        (click)="dialog.close('Continue')">
+                    Interested
+                </button>
+            </fd-dialog-footer-button>
+</fd-dialog-footer>
+```
+
+Redesign Required: No
+
+***
 
 ## Comments
 
