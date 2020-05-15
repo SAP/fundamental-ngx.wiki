@@ -121,6 +121,48 @@ Item types:
 1. [Input List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Input-List-Item-Component-V1.0-Technical-Design)
 1. [Display List Item](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Display-List-Item-Component-V1.0-Technical-Design)
 ##
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: Yes
+
+`noDataText` may have a default value assigned in the library itself, making it a special case to be handled as described in the general guidelines.
+
+* `headerTitle`, `footerText`,`noDataText`,`title`, and `description` can be supported with string binding:
+```html
+<fdp-list
+    [id]="list Id"
+    i18n-headerTitle="@@headerTitleTranslate"
+    headerTitle="header title"
+    i18n-footerText="@@footerTextTranslate"
+    footerText="footer text"
+    i18n-noDataText="@@noDataTextTranslate"
+    noDataText="no data present"
+    [borderType]="all|none|inner"
+    [grouping]="true|false"
+    [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
+    [background]="solid|translucent|transparent"
+    (delete)="handleDelete"
+    (selectionChange)="onSelectionChange"
+    >
+    <fdp-(object/standard/action/feed/display/input)list-item 
+           *ngFor="let item of listItems"
+	   i18n-title="@@titleTranslate"
+	   title="{{item?.Name}}"
+	   i18n-description="@@descriptionTranslate"
+	   description="{{item?.description}}" />............./>
+</fdp-list>
+```
+
+Redesign Required: Yes
+
+List does not account for declarative approach in terms of providing an array of objects, and only provides specifying individual items. Since a list can have any number of items coming from server/db in practical usecases, it is required to have the component accept an array of objects rather than through individual items.
+
+***
+
 ### Questions:
 
 
