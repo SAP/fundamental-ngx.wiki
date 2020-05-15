@@ -32,3 +32,22 @@ Class name of icon to display alongside the button label. This icon is an additi
 
 Event which is emitted when the button is clicked.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-menu-button` can be supported normally with i18n marker:
+```html
+<fdp-menu-button
+  i18n="@@actions"
+  [icon]="sap-icon--cart"
+  (buttonClick)="onButtonClick()"
+  [menuTriggerFor]="menu">
+  Actions
+</fdp-menu-button>
+```
+
+Redesign Required: No
+***
