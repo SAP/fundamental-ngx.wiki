@@ -141,7 +141,32 @@ export interface ValueLabelItem {
 export type SearchFieldSize = 'small' | 'medium';
 ```
 ---
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
 
+
+Special Usecase: **Yes**
+
+`categoryLabel` has a default value assigned "Category" which would need to be translated as per guidelines in the document.
+
+* `placeholder` attribute can be supported with string binding:
+```html
+<fdp-search-field 
+   i18n-placeholder="@@search"
+   placeholder="Search"
+   [suggestions]="suggestions" 
+   [categories]="categories"
+   (searchSubmit)="onSearchSubmit($event)" 
+   (inputChange)="onInputChange($event)">
+</fdp-search-field>
+```
+
+Redesign Required: **Yes**
+
+`suggestions` and `categories` come from an array of objects, but this is not handled for individual items. Therefore redesign is needed.
+
+***
 
 ### Additional Notes
 
