@@ -152,3 +152,10 @@ This is the default Angular [solution](https://angular.io/guide/i18n#set-a-custo
 - Discussed with Manju that `i18n support` is a decent title. We can discuss on this further if this is not good enough.
 
 Rest looks good.
+
+
+## Manju
+Steps, 2nd point, 
+1) text area does not have label. It only has counter message.
+2) table, for now its good. I doubt if it has any lables. It may have tooltips, but that could be part of toolbar, filter bar.
+3) 
