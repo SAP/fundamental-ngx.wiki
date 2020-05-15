@@ -116,6 +116,22 @@ Consider incorporating ["lazy rendering"](https://material.angular.io/components
 ## References
 * [Material Design: Menu](https://material.angular.io/components/menu/overview)
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-menu-item` can be supported normally with i18n marker:
+```html
+    <fdp-menu-item i18n="@@menuItemB2" (click)="invokeB2()">Item B2</fdp-menu-item>
+```
+
+Redesign Required: No
+
+As explained in the general guidelines document, Menu is practically not expected to have 100s of items coming from a server/db and therefore supporting it with individual items alone is sufficient.
+***
+
 ## Questions 
 
 From Kavya: 
