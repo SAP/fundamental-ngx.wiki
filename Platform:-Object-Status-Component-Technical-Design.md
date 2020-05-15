@@ -67,3 +67,20 @@ export type ObjectStatusColor = 'dark red' | 'red' | 'yellow' | 'green' |
 ### Projected Content
 
 The string content of the ObjectStatus component will be displayed.
+
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-object-status` can be supported as:
+```html
+<fdp-object-status i18n="@@critical" [status]="'critical'">Critical Status</fdp-object-status>
+```
+
+Redesign Required: No
+
+***
+
