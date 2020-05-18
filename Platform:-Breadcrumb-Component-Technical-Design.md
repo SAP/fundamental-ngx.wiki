@@ -60,11 +60,13 @@ Redesign Required: No
 * The Breadcrumb will need to be able to track any changes to its own width and compare against sum of child widths, in case it needs to condense its breadcrumb items into a "overflow" menu.
 
 ## Notes
-@Manju/Sushma:
-1) Breadcurmb can take following types of separators:
-Slash
-Backslash
-Double slash
-Double backslash
-Greater than
-Double greater than
+> @Manju/Sushma:
+> 1) Breadcurmb can take following types of separators:
+> Slash
+> Backslash
+> Double slash
+> Double backslash
+> Greater than
+> Double greater than
+
+I've added a `separator` property binding which will allow the user to set the separator character.
