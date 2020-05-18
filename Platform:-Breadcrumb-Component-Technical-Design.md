@@ -7,7 +7,7 @@ The Breadcrumb component is a navigational element. It reveals the hierarchical 
 ## Example
 
 ```html
-<fdp-breadcrumb>
+<fdp-breadcrumb separator=">">
     <fdp-breadcrumb-item [id]="'animalsId'" [href]="'/animals'">Animals</fdp-breadcrumb-item>
     <fdp-breadcrumb-item [id]="'catsId'" [href]="'/animals/cats'">Cats</fdp-breadcrumb-item>
     <fdp-breadcrumb-item [id]="'tigersId'" [href]="'/animals/cats/tigers'">Tigers</fdp-breadcrumb-item>
@@ -18,6 +18,12 @@ The Breadcrumb component is a navigational element. It reveals the hierarchical 
 ## Breadcrumb Component
 
 The Breadcrumb component is a container which manages its child BreadcrumbItems. It needs to be aware of the amount of horizontal space it occupies, and the sum of the widths of its child items. If the sum of the widths of its child items exceed the available horizontal space, it needs to create an "overflow" menu, starting from the beginning of the breadcrumb path - i.e. the current or last element of the breadcrumb must always be visible.
+
+### Property Bindings
+
+#### `separator: string`
+
+The separator character which separates on breadcrumb item from the next.
 
 ## BredcrumbItem Component
 
