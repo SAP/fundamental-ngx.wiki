@@ -54,12 +54,14 @@ We may be able to use the Fundamental NGX:Core implementation of [Segmented Butt
 
 ### From Sushma
 
-* We have a segmented button type in Fiori3. But no action button group and button group.
-  * I've changed the name from "Button Group" to "Segmented Button" to match Fiori 3 and Core naming
+> * We have a segmented button type in Fiori3. But no action button group and button group.
+
+I've changed the name from "Button Group" to "Segmented Button" to match Fiori 3 and Core naming
   
  
-    In design we have
+> In design we have: 
+> 1. [ActionButtonGroup](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Button-Group-Component-Technical-Design). 
+> 1. Button group.
+> which one we have to consider while developing it.
 
-1.  [ActionButtonGroup](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Button-Group-Component-Technical-Design). 
-1.     Button group.
-    which one we have to consider while developing it.
+They are separate components. "Button Group/Segmented Button" is a Fiori specified design for grouping buttons together. "Action Button Group" is an internal Fundamental-NGX platform component - it is meant to add the action button overflow behavior to a group of buttons. In several of our composite components, like Shell Bar and Action Bar, we have the requirement to handle button overflow - i.e. when the page is small enough, the action buttons collapse into an overflow menu. Instead of handling this requirement separately for each component, we can define an "Action Button Group" component to handle this behavior, and use it within the composite components.
