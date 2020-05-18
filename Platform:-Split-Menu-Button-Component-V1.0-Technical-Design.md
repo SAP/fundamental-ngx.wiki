@@ -76,6 +76,36 @@ N/A
     (click)="onButtonClick()"></button>
 ```
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `buttonLabel` can be supported with string binding and `fdp-menu-item` with normal i18n markers
+```html
+<fdp-split-menu-button
+    [id]="splitbuttonID"
+    [menu]="menuList"
+    [compact]="true|false"
+    [fdType]="standard|positive|medium|negative"
+    [options]="emphasized|light|default"
+    i18n-buttonLabel="@@btnLabel"
+    buttonLabel="first button"
+    (buttonClicked)="onButtonClick()">
+</fdp-split-menu-button>
+        
+<fdp-menu #menuList id="basic-menu" [xPosition]="'before'">
+   <fdp-menu-item (itemSelect)="onItemSelectCozy('First Item')" i18n="@@first">First Item</fdp-menu-item>
+   <fdp-menu-item (itemSelect)="onItemSelectCozy('Second Item')" i18n="@@second">Second Item</fdp-menu-item>
+   <fdp-menu-item (itemSelect)="onItemSelectCozy('Third Item')" i18n="@@third">Third Item</fdp-menu-item>
+</fdp-menu>
+```
+
+Redesign Required: No
+
+***
+
 ## Notes
        
 
