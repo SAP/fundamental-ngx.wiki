@@ -38,6 +38,17 @@ Numerical precision of numbers allowed in StepInput. This not only sets the disp
 
 The increment the value is increased or decreased when the StepInput increment buttons are clicked.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+All numbers' translation can be supported in the lib implementation by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
+
+Special Usecase: No
+
+Redesign Required: No
+
+***
 
 ### Notes
 
