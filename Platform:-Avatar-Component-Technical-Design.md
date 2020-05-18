@@ -90,3 +90,13 @@ For text type avatar, how to convert name into localized initials? Where does th
 ## Notes
 @Manju
 1) As per Fiori3, avatar(icon type) should have an action.
+
+The user can add an action to the avatar by using the `(click)` binding:
+```
+<fdp-avatar
+    [size]="'xl'"
+    [shape]="'circle'"
+    [icon]="sap-icon--cart"
+    [name]="'Shopping Cart'"
+    (click)="myAction()"></fdp-avatar>
+```
