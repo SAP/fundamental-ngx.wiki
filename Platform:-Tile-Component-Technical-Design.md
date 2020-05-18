@@ -186,6 +186,7 @@ Event emitted on click of frame.
 
 ---
 
+
 ## FeedTile
 
 ### Example
@@ -238,6 +239,7 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
 ## KPITile
 
 ### Example
+
 
 ```html
 <fdp-kpi-tile>
@@ -298,6 +300,32 @@ Event emitted when tile is clicked.
 Any content in the `fdp-tile-footer` element will be projected into the tile footer.
 
 ---
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* Basic `fdp-tile` can be supported as:
+```html
+<fdp-tile [width]="1" i18n-title="@@title" title="Tile #1" i18n-subtitle="@@subtitle" subtitle="The first tile">
+    <fdp-tile-body i18n="@@tileBody">Tile #1 content.</fdp-tile-body>
+    <fdp-tile-footer i18n="@@tileBody">Tile #1 footer content.</fdp-tile-footer>
+</fdp-tile>
+```
+Note that `title`, `subtitle`, and `footer` can be marked in the same way as shown above for tile subtypes `fdp-slide-tile-frame,fdp-launch-tile, fdp-feed-tile, and fdp-kpi-tile`.
+
+* `fdp-tile-column` can be supported as:
+```html
+    <fdp-tile-column i18n="@@tileColumnContent" >Tile #2 left content.</fdp-tile-column>
+```
+
+Redesign Required: No
+
+Question: How to support counter with number? Can we use DecimalPipe for automatic locale handling?
+
+***
 
 ## Notes
 
