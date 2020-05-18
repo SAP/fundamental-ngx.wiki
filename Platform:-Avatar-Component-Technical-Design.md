@@ -91,7 +91,7 @@ For text type avatar, how to convert name into localized initials? Where does th
 @Manju
 1) As per Fiori3, avatar(icon type) should have an action.
 
-The user can add an action to the avatar by using the `(click)` binding:
+The user can add an action to the avatar by using the inherent `(click)` binding, no added function is necessary.
 ```
 <fdp-avatar
     [size]="'xl'"
