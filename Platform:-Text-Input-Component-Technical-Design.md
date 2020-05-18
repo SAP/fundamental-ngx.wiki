@@ -64,6 +64,29 @@ N/A
 
 Form, Label
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Error messages will be supported as described in the Forms section in the above guidelines document.
+
+Special Usecase: No
+* `placeholder` can be supported as:
+```html
+<fdp-input
+  [id]="inputID"
+  [size]="cozy|compact"
+  i18n-placeholder="@@placeholderTranslation"
+  placeholder="Start writing something"
+  [maxLength]="35"
+  [disabled]="true | false">
+</fdp-input>
+```
+
+Redesign Required: No
+
+***
+
 ### Additional Notes
 
 
