@@ -3,7 +3,6 @@
 ### Technical Design Documents
 * [Action Bar](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Bar-Component-Technical-Design)
 * [Action Button Group](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Action-Button-Group-Component-Technical-Design)
-* [Alert](https://github.com/SAP/fundamental-ngx/wiki/Platform:-AlertComponent-Technical-Design)
 * [Avatar](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Avatar-Component-Technical-Design)
 * [Badge](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Badge-Component-Technical-Design)
 * [Breadcrumb](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Breadcrumb-Component-Technical-Design)
@@ -31,6 +30,7 @@
 * [Menu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design)
 * [Menu/Menu Trigger*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Menu-Trigger-Component-Technical-Design)
 * [Menu Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Button-Component-Technical-Design)
+* [Message Strip](https://github.com/SAP/fundamental-ngx/wiki/Platform:-MessageStripComponent-Technical-Design)
 * [Modal](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Modal-Technical-Design)
 * [MultiCombobox^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-MultiCombobox-Component-Technical-Design)
 * [Object Status*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Object-Status-Component-Technical-Design)
