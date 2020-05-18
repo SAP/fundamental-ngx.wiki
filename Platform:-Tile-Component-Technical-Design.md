@@ -306,6 +306,8 @@ Any content in the `fdp-tile-footer` element will be projected into the tile foo
 Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
 
 
+The `counter` attribute can be supported by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
+
 Special Usecase: No
 * Basic `fdp-tile` can be supported as:
 ```html
@@ -322,8 +324,6 @@ Note that `title`, `subtitle`, and `footer` can be marked in the same way as sho
 ```
 
 Redesign Required: No
-
-Question: How to support counter with number? Can we use DecimalPipe for automatic locale handling?
 
 ***
 
