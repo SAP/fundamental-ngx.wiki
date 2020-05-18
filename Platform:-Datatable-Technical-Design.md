@@ -672,6 +672,50 @@ In above fragment we are delegating column rendering to its specific implementat
 
 ![regular column](https://github.com/SAP/angular-metaui/blob/master/docs/img/table/table-5.0.png)
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: **Yes**
+
+There are some default values that are assigned in the lib which need to be translated, such as `emptyMessage` which can have a default value(though not specified in this spec) or some pagination messages like "Page 2 of 30"
+
+* `fdp-dt-column` can be supported as:
+```html
+    <fdp-dt-column key="firstName" i18n-label="@@firstName" label="First Name" > </fdp-dt-column>
+```
+* `emptyMessage` when provided, can be marked with i18n marker normally: 
+```html
+<fdp-datatable [entityClass]="'User'" [pageSize]="15" i18n-emptyMessage="@@empty" emptyMessage="No records found">
+...
+</fdp-datatable>
+```
+
+* For Detail Row, i18n markers can be placed in the `ng-template`:
+```html
+    <fdp-dt-detail-column >
+        <ng-template #body let-colum let-item="rowData">
+              ....
+        </ng-template>
+    </fdp-dt-detail-column>
+```
+Redesign Required: No
+
+Declarative approach is supported by allowing user to use `ng-template` and defining i18n markers for the DT content:
+```html
+<fdp-dt-column key="ID" >
+    <ng-template #header let-column let-rowData="rowData">
+               <span i18n="@@headerContent"> This is my Custom Header with 3 lines and some picture</span>
+    </ng-template>
+ 
+    <ng-template #body let-column let-rowData="rowData">
+           <span i18n="@@bodyContent">  My Custom content with <fdp-select></fdp-select> input </span>
+    </ng-template>
+</fdp-dt-column>
+```
+
+***
 
 ### Notes
 
