@@ -72,6 +72,30 @@ export interface TabNavItem {
 
 }
 ```
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+This tech spec was last updated in Oct 2019 and may not have the latest spec that is to be followed. i18n section is being written for the Oct 2019 tech spec.
+`fdp-tab-nav` cannot be supported for i18n since it does not provide individual items in a declarative approach. Core's `fd-tab-list` however can support i18n.
+
+Special Usecase: No
+
+* `fd-tab-list` from core can be supported as: 
+```html
+<fd-tab-list>
+    <fd-tab i18n="@@tabContent" i18n-title="@@linkTab" title="Link">
+        Content Link
+    </fd-tab>
+</fd-tab-list>
+```
+
+Redesign Required: **Yes** 
+
+If following core's design, then not required.
+
+***
+
 
 # Comments
 
