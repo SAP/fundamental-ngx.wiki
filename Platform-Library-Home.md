@@ -35,6 +35,8 @@
 * [Panel](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Panel-Component-V1.0-Technical-Design)
 * [Popover](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Popover-Technical-Design)
 * [Process Flow](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Process-flow-V1.0-Component-Technical-Design)
+* [Radio Button](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Radio-Button-V1.0-Component-Technical-Design)
+* [Radio Button Group](https://github.com/SAP/fundamental-ngx/wiki/Platform:-RadioGroup-Technical-Design)
 * [SearchField*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-SearchField-Technical-Design)
 * [SegmentedButton](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Segmented-Button-Component-Technical-Design)
 * [Select^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Select-Component-Technical-Design)
