@@ -674,7 +674,7 @@ In above fragment we are delegating column rendering to its specific implementat
 
 ***
 ## i18n
-Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
 
 
 Special Usecase: **Yes**
