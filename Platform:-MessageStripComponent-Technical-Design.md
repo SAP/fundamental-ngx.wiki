@@ -10,20 +10,18 @@ The Message Strip Component is used to inform the user about select application 
 
 ***
 ## i18n
-Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Supporting-internationalization-and-localization-in-ngx-platform)
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
 
 Special Usecase: No
-*  `fd-alert` message can be supported with simply i18n marker
+*  `fd-message-strip` message can be supported by using i18n marker:
 
 ```html
-<fd-alert i18n="@@dismissableAlert" [type]="'warning'">
-    A dismissible warning alert.
-</fd-alert>
+<fd-message-strip i18n="@@dismissableMessageStrip" [type]="'warning'">
+    A dismissible warning message strip.
+</fd-message-strip>
 ```
 
 Redesign Required: No
-
-Core library's Alert component supports both declarative and imperative approach, so no changes are needed.
 
 ***
 
