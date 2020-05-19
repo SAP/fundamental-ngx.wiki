@@ -98,6 +98,32 @@ N/A
 
 ### Related Modules
 
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Special Usecase: No
+* `fd-panel-title`, `fd-panel-description`, `fd-panel-actions` and `fd-panel-body` can be supported as:
+```html
+<fd-panel-header>
+        <fd-panel-head>
+            <h2 i18n="@@panelTitle" fd-panel-title>Panel Title</h2>
+            <fd-panel-description i18n="@@panelDesc">Panel Description</fd-panel-description>
+        </fd-panel-head>
+        <fd-panel-actions i18n="@@panelActions" >
+            Panel Actions
+        </fd-panel-actions>
+    </fd-panel-header>
+    <fd-panel-body i18n="@@panelBody">
+        Panel Body
+    </fd-panel-body>
+```
+
+Redesign Required: No
+
+***
+
 ### Additional Notes
 
 ---
