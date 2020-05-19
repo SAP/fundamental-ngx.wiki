@@ -25,8 +25,6 @@
 * [Label ?](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Label-Component-Technical-Design)
 * [Link](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Link-Component-Technical-Design)
 * [List^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-List-Item-Component-Technical-Design)
-* [MegaMenu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Mega-Menu-component-Technical-Design)
-* [Menu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design)
 * [Menu/Menu Trigger*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Menu-Trigger-Component-Technical-Design)
 * [Menu Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Button-Component-Technical-Design)
 * [Message Strip](https://github.com/SAP/fundamental-ngx/wiki/Platform:-MessageStripComponent-Technical-Design)
@@ -54,6 +52,9 @@
 (^) - input Control
 (?) - do we need this or needs to be revisited
 
+### Obsolete/Duplicate Design Documents
+* [MegaMenu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Mega-Menu-component-Technical-Design)
+* [Menu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design)
 
 ### Misc
 * [Button](https://github.com/SAP/fundamental-ngx/wiki/Button-Component:Design)
