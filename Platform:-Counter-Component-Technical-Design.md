@@ -2,7 +2,12 @@
 
 ## Summary
 
-The counter is used to identify the count of a set of objects.
+The counter is used to identify the count of a set of objects. It usually used along side a button.
+
+The requirements for this component most closely related to the "Badge on Button" specification here:
+https://wiki.wdf.sap.corp/wiki/pages/viewpage.action?pageId=2208784109
+
+
 
 ## Example
 
