@@ -55,6 +55,7 @@
 ### Obsolete/Duplicate Design Documents
 * [MegaMenu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Mega-Menu-component-Technical-Design)
 * [Menu](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-component-Technical-Design)
+* [Link](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Link-Component-Technical-Design-FRD)
 
 ### Misc
 * [Button](https://github.com/SAP/fundamental-ngx/wiki/Button-Component:Design)
