@@ -24,7 +24,7 @@
 * [Inline Help*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Inline-Help-Component-Technical-Design)
 * [Label ?](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Label-Component-Technical-Design)
 * [Link](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Link-Component-Technical-Design)
-* [List^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-List-Item-Component-Technical-Design)
+* [List^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-List-Component-V1.0-Technical-Design)
 * [Menu/Menu Trigger*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Menu-Trigger-Component-Technical-Design)
 * [Menu Button*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Menu-Button-Component-Technical-Design)
 * [Message Strip](https://github.com/SAP/fundamental-ngx/wiki/Platform:-MessageStripComponent-Technical-Design)
