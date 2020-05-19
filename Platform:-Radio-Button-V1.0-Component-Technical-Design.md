@@ -78,6 +78,22 @@ N/A
 ### Additional Notes
 
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-radio-button` can be supported as:
+```html
+<fdp-radio-button i18n="@@feb" [value]="'February'">
+     February
+</fdp-radio-button>
+```
+
+Redesign Required: No
+
+***
 --
 
 ## Notes
