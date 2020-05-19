@@ -84,6 +84,32 @@ N/A
 ### Related Modules
 1.	 fd-link mixing in fundamental-styles
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Special Usecase: No
+* `fdp-link` can be supported normally with i18n marker:
+```html
+<fdp-link
+    i18n="@@linkText"
+    [id]="string"
+    [href]="string"
+    [type]="standard|emphasized"
+    [inverted]="true|false"
+    [target]="_blank | _self | _parent | _top | framename"
+    [disabled]="true|false"
+    i18n-title="@@tooltipTitle"
+    title="string"
+    (click)="gotoUserDefinedFuncion($event)" 
+    >
+    <ng-content></ng-content>
+</fdp-link>
+```
+
+Redesign Required: No
+
+***
 ### Additional Notes
 
 ##
