@@ -67,6 +67,31 @@ N/A
  
 ### Related Modules
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Special Usecase: No
+* `fdp-footer-toolbar` can be supported as:
+```html
+<fdp-footer-toolbar 
+                        [id]="{{id}}"
+			i18n-title="@@title"
+			title="name"
+                        [clickable]="{{true|false}}"
+                        [disabled]="{{true|false}}"
+                        [status]=="{{auto|info|solid|transparent}}"
+                        [bgtype]=="{{clear|standard)}}"
+			(click)="onFooterPress">
+</fdp-footer-toolbar>
+```
+
+Redesign Required: No
+
+Assuming that the buttons are explicitly written in the template, this component follows declarative approach. 
+
+***
+
 ### Additional Notes
 
 
