@@ -226,6 +226,19 @@ what we can do is to expose a `ng-template` or have bindings to be passed to the
 * _ng-template #i18n let-errros_: Pushes the error error object to the application
 
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+As mentioned in the sections above, i18n for Forms and Form-related components will be handled via **`i18Strings`** and **`#i18n`** template ref bindings. Some more detail is specified in the guidelines above.
+
+Special Usecase: No
+
+The components using Form may have default labels specified, but Form Group Layout in itself is a wrapper and will not hold any default static strings.
+
+Redesign Required: No
+
+***
 ## Notes
 
 * Common properties:
