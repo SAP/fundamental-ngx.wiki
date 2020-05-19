@@ -18,6 +18,7 @@
 * [Counter](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Counter-Component-Technical-Design)
 * [Date Picker^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Date-Picker-Component-Technical-Design)
 * [File Uploader^](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FIle-Uploader-Component-Technical-Design)
+* [Footer](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Footer-Toolbar-Component-V1.0-Technical-Design)
 * [Grouped Button](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Grouped-Button-Component-V1.0-Technical-Design)
 * [IconTabs*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-IconTabs-Component-Technical-Design)
 * [Info Label*](https://github.com/SAP/fundamental-ngx/wiki/Platform:-Info-Label-Component-Technical-Design)
