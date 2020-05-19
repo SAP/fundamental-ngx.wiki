@@ -5,7 +5,7 @@ See Fundamental-NGX:Core implementation of [Shellbar](https://sap.github.io/fund
 
 ***
 ## i18n
-Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
 
 This section talks about i18n support for core's shellbar.
 
