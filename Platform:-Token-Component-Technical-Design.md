@@ -29,3 +29,19 @@ Event emitted on click of Token "close" icon.
 ### Projected Content
 
 The `fdp-token` accepts any string as its content.
+
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-token` can be supported as:
+```html
+<fdp-token i18n="@@banana" (close)="onClose()">Banana</fdp-token>
+```
+
+Redesign Required: No
+
+***
