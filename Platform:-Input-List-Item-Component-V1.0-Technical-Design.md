@@ -56,6 +56,27 @@ Is used along with this component.
 In ng-content area user can insert custom data.
 example : input box, textarea, button, checkbox etc.
 ##
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-input-list-item` can be supported as:
+```html
+<fdp-input-list-item *ngFor="let item of listItems"
+                        [id]="{{item.id}}"
+			i18n-label="@@label"
+			label="{{item.label}}"
+			(click)="onitemPress">
+     <ng-content></ng-content>
+</fdp-input-list-item>
+```
+
+Redesign Required: No
+
+***
 ### Questions:
 
 from Sushma#
