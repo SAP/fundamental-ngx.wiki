@@ -98,6 +98,20 @@ Special Usecase: **Yes**
 
 * A property from core's implementation `showExceededText` allows displaying a counter message showing remaining/exceeded characters when enabled. This message is coming from the library and therefore will follow the guidelines from the above doc. Since the message also includes the number of characters, the number can be supported by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
 
+* `fdp-textarea` will be supported as: 
+```html
+<fdp-textarea
+[formControl]="<id of associated form-field>"
+i18n="@@contentTranslation
+[size]="cozy|compact"
+[autosize]="true"
+[rows]="7"
+[height]="200px|16rem"
+[cols]="25"
+>
+..Some content here..
+</fdp-textarea>
+```
 * All other properties like `placeholder` will come from the Form Field Control component so their i18n handling will be done according to that component.
 
 Redesign Required: No
