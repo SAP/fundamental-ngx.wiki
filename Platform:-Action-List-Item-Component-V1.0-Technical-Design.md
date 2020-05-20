@@ -55,4 +55,27 @@ N/A
 Is used along with this component.
 In ng-content area user can insert custom data.
 ##
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-action-list-item` can be supported as:
+```html
+<fdp-action-list-item *ngFor="let item of listItems"
+                        [id]="{{item.id}}"
+			i18n-text="@@text"
+			[text]="{{item.text}}"
+			(click)="onitemPress">
+                <ng-content></ng-content>
+</fdp-action-list-item>
+```
+
+Redesign Required: No
+
+
+***
+
 ### Questions:
