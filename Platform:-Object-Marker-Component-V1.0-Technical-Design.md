@@ -48,3 +48,25 @@ export type ShowInMarker = iconOnly|textOnly|iconAndText;
 
 #### `[click]="onMarkerclick()'"`
 Event fired on click of Marker.
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-object-marker` can be supported as:
+```html
+<fdp-object-marker    
+                      [id]="id of the element'"
+                      i18n="@@content"
+                      [type]="markerType"
+                      [show]="iconOnly|textOnly|iconAndText"
+                      (click)="onpress()">
+                       {{marker text}}
+</fdp-object-marker>
+```
+
+Redesign Required: No
+
+***
