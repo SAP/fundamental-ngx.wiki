@@ -69,6 +69,30 @@ N/A
 
 Are used along with this component.
 ##
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-grid-list-item` can be supported as:
+```html
+<fdp-grid-list-item *ngFor="let item of listItems"
+                        i18n="@@gridItem"
+                        [id]="{{item?.id}}"
+                        [counter]="{{item?.count}}"
+			(click)="onitemPress">
+                        <ng-content></ng-content>
+</fdp-grid-list-item>
+```
+* The `counter` attribute can be supported by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
+
+Redesign Required: No
+
+***
+
+
 ### Questions:
 **Sushma:** During development need to explore if we can create a style for Grid list item and reuse any of list items of List. Then separate component creation can be avoided.
 
