@@ -96,6 +96,37 @@ N/A
 
 Are used along with this component.
 ##
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-standard-list-item` can be supported as:
+```html
+<fdp-standard-list-item *ngFor="let item of listItems"
+                        [id]="{{item.id}}"
+			i18n-title="@@title"
+			title="{{item.name}}"
+                        [icon]="{{item.icon}}"
+                        [iconClickable]="{{item.(true|false)}}"
+                        [adaptTitleSize]="{{item.(true|false)}}"
+                        i18n-description="@@description"
+			description="{{item. description}}"
+			[wrapping]="{{item.(true|false)}}"
+                        i18n-infoText="@@infoText"
+			infoText="{{item.information}}"
+                        [infoTextState]="{{item.informationState}}"
+                        [infoTextStateInverted]="{{item.(true|false)}}"
+			(click)="onitemPress">
+</fdp-standard-list-item>
+```
+
+Redesign Required: No
+
+***
+
 ### Questions:
 
 **Kevin:**
