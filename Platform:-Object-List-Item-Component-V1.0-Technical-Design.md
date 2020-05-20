@@ -104,6 +104,40 @@ N/A
 
 Are used along with this component.
 ##
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-object-list-item` can be supported as:
+```html
+<fdp-object-list-item *ngFor="let item of listItems"
+                        [id]="{{item?.id}}"
+			i18n-title="@@title"
+			title="{{item?.name}}"
+                        [icon]="{{item?.icon}}"
+                        [number]="{{item?.number}}"
+                        [numberStatus]="{{item?.(error| information| none| success| warning)}}"
+                        i18n-numberUnit="@@numberUnit"
+			numberUnit="{{item?.unit}}"
+                        i18n-introductionText="@@introductionText"
+			introductionText=="{{item?.introduction}}"
+			[type]="{{item?.active}}"
+			(click)="onitemPress">
+                         <fdp-object-attribute [textActive]="{{item?.(true|false)}}"....../>
+                         <fd-object-status [objectStatus]=“{{item?.(critical..)}}” [message]=“{{item?.(critical..)}}”>{{item?.text}}</fd-object-status> 
+                        <fdp-object-marker [marker]="{{item?.Flagged}}" [visibleItem]=“{{item?.(icons)}}”..../>
+
+                         <ng-content></ng-content>
+</fdp-object-list-item>
+```
+The content components will follow the i18n guidelines defined for them.
+* The `number` attribute can be supported by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
+
+Redesign Required: No
+
+***
 ### Questions:
 
 **Kevin:**
