@@ -42,3 +42,24 @@ export type Tooltype="auto|info|solid|transparent";
 
 #### `[click]="onToolBarclick()'"`
 Event fired on click of toolBar.
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-table-toolbar` can be supported as:
+```html
+<fdp-table-toolbar    
+   i18n="@@tableTitle"
+   [id]="id of the element'"
+   [clickable]="true|false'"
+   (click)="onpress()">
+      toolbar title
+</fdp-table-toolbar>
+```
+
+Redesign Required: No
+
+***
