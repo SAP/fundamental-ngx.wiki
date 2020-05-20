@@ -360,7 +360,53 @@ N/A
 
 ### Additional Notes
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
 
+
+Special Usecase: No
+* `fdp-process-flow-lane-header` and `fdp-process-flow-node` can be supported as:
+```html
+ <fdp-process-flow-lane-header
+                 [iconSrc]="URI of the icon"
+                 [laneId]="laneheaderID"
+                 [position]="0"
+                 [laneState]= positive | negative | neutral | planned
+                 i18n-text="@@laneMsg"
+                 text= "Message on lane for user"
+                 (headerPress)="onHeaderPress()"> 
+</fdp-process-flow-lane-header> 
+```
+```html
+<fdp-process-flow-node
+                 [children]="[]"
+                 [focused]="true|false"
+                 [highlighted]="true|false"
+                 [isTitleClickable]="true|false"
+                 [laneId]="mappedlaneId"
+                 [nodeId]="nodeID"
+                 [selected]="true|false"
+                 [nodeState]= positive | negative | neutral | planned
+                 i18n-stateText="@@stateText"
+                 [stateText]="status OK"
+                 [tag]="obj[]"
+                 [texts]="[text1, text2]"
+                 i18n-title="@@title"
+                 title="titleofNode"
+                 i18n-titleAbbreviation="@@titleAbbreviation"
+                 titleAbbreviation="titleofNodeAbrevation"
+                 [nodetype]="Neutral"
+                 (titlePress)="ontitlePress()"
+                 (nodePress)="onNodePress()">
+</fdp-process-flow-node> 
+```
+Redesign Required: **Yes**
+* `[texts]` as a string[] cannot be supported for i18n unless provided declaratively or provided from backend with translated strings.
+* How will the popover/quick view/action sheet buttons be translated? 
+* `children[]` nodes need to be provided declaratively.
+
+***
 --
 
 ## Notes
