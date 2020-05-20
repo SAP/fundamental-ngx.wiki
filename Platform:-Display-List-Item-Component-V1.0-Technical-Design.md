@@ -72,6 +72,27 @@ N/A
 If we are not creating it as a component then we can have a fundamental-ngx existing list item directive to achieve this behavior.
 Are used along with this component.
 ##
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-display-list-item` can be supported as:
+```html
+ <fdp-display-list-item *ngFor="let item of listItems"
+                        [id]="{{item.id}}"
+			[key]="{{item.key}}"
+                        i18n-value="@@value"
+                        value="{{item.value}}"
+			(click)="onitemPress">
+    </fdp-display-list-item>
+```
+
+Redesign Required: No
+
+***
 ### Questions:
 
 **Kevin:**
