@@ -71,9 +71,9 @@ If the 'icon' property is set, the avatar will be an icon avatar and the 'icon' 
 
 ***
 ## i18n
-Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Supporting-internationalization-and-localization-in-ngx-platform)
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
 
-Special Usecase: No
+Special Usecase: ?
 * `name` can be supported with `i18n-name` and string binding with `name="<custom-name>"`
 
 Redesign Required: ?
@@ -100,3 +100,7 @@ The user can add an action to the avatar by using the inherent `(click)` binding
     [name]="'Shopping Cart'"
     (click)="myAction()"></fdp-avatar>
 ```
+
+- Fiori design says initials can have 3 characters as well. How will this be handled?
+- It also seems like order matters wrt initials. 
+`The initials stand for the first name(s) and last name(s) of a person – for example, JD for Jane Doe, or MvV for Marjolein van Veen. Which name comes first depends on the language-specific settings.`
