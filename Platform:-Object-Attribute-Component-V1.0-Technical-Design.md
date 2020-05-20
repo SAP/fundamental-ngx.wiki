@@ -29,3 +29,25 @@ on text presence, active property will be set to true.
 
 #### `[click]="onAttributeclick()'"`
 Event fired on click of attribute.
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-object-attribute` can be supported as:
+```html
+<fdp-object-attribute [id]="id of the element'"
+                      i18n="@@content"
+                      [clickable]="true|false'"
+                      i18n-title="@@title"
+                      title="title"
+                      (click)="onpress()">
+                       attribute text
+</fdp-object-attribute>
+```
+
+Redesign Required: No
+
+***
