@@ -36,3 +36,28 @@ export type Status = 'error| information| none| success| warning';
 ```
 
 ### Eventbinding
+
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-object-number` can be supported as:
+```html
+<fdp-object-number    
+                      [id]="id of the element'"
+                      i18n-unit="@@unit"
+                      unit="numberUnit"
+                      [focused]="true|false"
+                      [status]="Error| information| none| 
+                       sucess|warning">
+                      {{number}}
+</fdp-object-number>
+```
+* The number in content can be supported by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
+In this case, it has to be done at the application level.
+
+Redesign Required: No
+
+***
