@@ -21,12 +21,12 @@ As this is an input control it needs to implement the `FormFieldControl` as desc
 
 ***
 ## i18n
-Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
 
 
 Special Usecase: **Yes**
 
-_Assuming that input field and button will not be made available to the user and the texts such as 'Browse' on the button, or the placeholder text in the input field are also static, i18n markers would have to be placed in the library and exposed through schematics as described in the general guideline document._
+_Assuming that input field and button will not be made available to the user and the texts such as 'Browse' on the button, i18n markers would have to be placed in the library and exposed through schematics as described in the general guideline document._
 
 
 Redesign Required: **Not with respect to i18n(based on above assumptions), but redesign to match Fiori specs where we have input field and Browse button separately is needed. This i18n section is written with Fiori design in mind.**
