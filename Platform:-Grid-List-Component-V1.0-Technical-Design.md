@@ -124,6 +124,34 @@ A More button can be shown if you do not want all items to be loaded at the star
 #### `*ngFor="let item of listItems"`
 To loop the list of items contained within this control.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: **Yes**
+`noDataText` can have a default value assigned in the library, which needs to be extracted in the method explained in the guidelines doc.
+
+* `fdp-grid-list`'s `noDataText` attribute can be supported with string binding when assigned by user:
+```html
+<fdp-grid-list
+    [id]="list Id"
+    i18n-noDataText="@@noData"
+    noDataText="no data present"
+    [selectionMode]="Delete|multiSelect|none|singleSelect|itemSelection|singleSelectMaster"
+    [background]="solid|translucent|transparent"
+    (delete)="handleDelete"
+    (selectionChange)="onSelectionChange"
+    >
+...Content components will follow their respective i18n guidelines...
+</fdp-grid-list>
+```
+
+Redesign Required: **Yes**
+
+Currently, only Grid List Item can be used to provide data in template declaratively, but because this is a List, we also need to support providing data as an array of objects through the `fdp-grid-list` parent element itself. Hence, redesign is needed.
+
+***
 
 ##
 ### Questions:
