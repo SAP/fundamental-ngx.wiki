@@ -76,7 +76,7 @@ Options for the Select component can be provided by inserting a series of `fdp-o
 
 ***
 ## i18n
-Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/WIP:-Internationalization-Supporting-in-@fundamental-ngx-platform)
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
 
 
 Special Usecase: **Yes**
@@ -99,7 +99,7 @@ Special Usecase: **Yes**
 </fdp-select>
 ```
 
-Redesign Required: **??Yes**
+Redesign Required: **Yes**
 
 `fdp-option` handles action items and overflow declaratively, so no changes are needed as per spec. **But, it seems from platform existing implementation, `fdp-option` is not used/present. If it is not present or was decided to not have it, then redesign is needed as we need `fdp-option` to support i18n.**
 
