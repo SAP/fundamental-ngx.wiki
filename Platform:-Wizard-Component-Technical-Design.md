@@ -21,6 +21,29 @@ The Process Indicator or Wizard is a component which informs the use which "step
 
 The index of the current step.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+
+Special Usecase: No
+* `fdp-process-step` can be supported as:
+```html
+<fdp-process [index]="3">
+    <fdp-process-step i18n="@@step1">Step 1: Enter name</fdp-process-step>
+    <fdp-process-step i18n="@@step2">Step 2: Enter age</fdp-process-step>
+    <fdp-process-step i18n="@@step3">Step 3: Enter favorite food</fdp-process-step>
+    <fdp-process-step i18n="@@step4">Step 4: Enter favorite animal</fdp-process-step>
+</fdp-process>
+```
+
+* The `index` attribute, if needed, can be supported by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
+
+Redesign Required: No
+
+***
+
+
 ## Notes
 
 * Process Indicator should always show current step.
