@@ -88,6 +88,22 @@ Form, Label
 
 Note: Please note that `label`, `labelIcon` and `isMandatory` will be implemented/changed depending on how Label component is implemented.
 
+***
+## i18n
+Link to general support for i18n: [Supporting internationalization in ngx/platform](https://github.com/SAP/fundamental-ngx/wiki/Internationalization-Supporting-in-@fundamental-ngx-platform)
+
+Error messages will be supported as described in the Forms section in the above guidelines document.
+
+Special Usecase: **Yes**
+
+* A property from core's implementation `showExceededText` allows displaying a counter message showing remaining/exceeded characters when enabled. This message is coming from the library and therefore will follow the guidelines from the above doc. Since the message also includes the number of characters, the number can be supported by using [DecimalPipe](https://angular.io/api/common/DecimalPipe) which can automatically translate numbers depending on the locale. 
+
+* All other properties like `placeholder` will come from the Form Field Control component so their i18n handling will be done according to that component.
+
+Redesign Required: No
+
+***
+
 ## Questions
 From Kavya-
 1. How do we project the content of the textarea? Using `<ng-content>` [does not seem to work properly](https://stackoverflow.com/questions/44409219/ng-content-and-textarea-compatibility-issue). 
