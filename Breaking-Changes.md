@@ -13,6 +13,13 @@ The goal of this page is to document all the breaking changes that take place in
  * Added new component called ActionButtonGroup to control the overflow actions for Action Bar, Shell Bar, and 
  Panel platform components in future.
 
+**Panel**
+
+ * The Panel component has been refactored in Fundamental-styles. The "old" panel is now called Layout Panel and a new Panel that follows Fiori 3 guidelines has been introduced.
+ * `fd-panel` -> `fd-layout-panel`
+ * `fd-panel` -> `fd-layout-panel`
+ * `fd-panel` -> `fd-layout-panel`
+
 ### [0.18.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.18.0-Breaking-Changes)
 
 **Select** 
