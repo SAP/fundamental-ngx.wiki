@@ -16,9 +16,15 @@ The goal of this page is to document all the breaking changes that take place in
 **Panel**
 
  * The Panel component has been refactored in Fundamental-styles. The "old" panel is now called Layout Panel and a new Panel that follows Fiori 3 guidelines has been introduced.
- * `fd-panel` -> `fd-layout-panel`
- * `fd-panel` -> `fd-layout-panel`
- * `fd-panel` -> `fd-layout-panel`
+ * `fd-panel`             -> `fd-layout-panel`
+ * `fd-panel-header`      -> `fd-layout-panel-header`
+ * `fd-panel-head`        -> `fd-layout-panel-head`
+ * `fd-panel-title`       -> `fd-layout-panel-title`
+ * `fd-panel-description` -> `fd-layout-panel-description`
+ * `fd-panel-actions`     -> `fd-layout-panel-actions`
+ * `fd-panel-filters`     -> `fd-layout-panel-filters`
+ * `fd-panel-body`        -> `fd-layout-panel-body`
+ * `fd-panel-footer`      -> `fd-layout-panel-footer`
 
 ### [0.18.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.18.0-Breaking-Changes)
 
