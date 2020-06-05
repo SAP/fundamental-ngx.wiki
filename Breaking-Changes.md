@@ -33,6 +33,7 @@ The goal of this page is to document all the breaking changes that take place in
 * `fd-menu-list` has been removed - menu list is now integrated with `fd-menu`
 * `fd-menu-item` can be used only on `li` elements
 * `fd-menu-item-addon` has been renamed to `fd-menu-addon`
+* `fd-menu-addon` should be used on menu element level to add certain icon
 * `Menu[separator]="true"` input has been removed. Use `fd-menu-separator` element to create separators.
 * `fd-menu-title` should be used to wrap the text value of menu element
 
