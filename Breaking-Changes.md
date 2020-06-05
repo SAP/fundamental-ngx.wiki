@@ -26,6 +26,21 @@ The goal of this page is to document all the breaking changes that take place in
  * `fd-panel-body`        -> `fd-layout-panel-body`
  * `fd-panel-footer`      -> `fd-layout-panel-footer`
 
+**Menu**
+* Menu has been migrated from simple list markup to component with integrated popover and other logic
+* Menu should not be used for creating list template embedded in other components. To create lists templates use `ListComponent`
+* `fd-menu-group` has been removed
+* `fd-menu-list` has been removed - menu list is now integrated with `fd-menu`
+* `fd-menu-item` can be used only on `li` elements
+* `fd-menu-item-addon` has been renamed to `fd-menu-addon`
+* `Menu[separator]="true"` input has been removed. Use `fd-menu-separator` element to create separators.
+* `fd-menu-title` should be used to wrap the text value of menu element
+
+**Split Button**
+* `fd-split-button-menu` directive has been removed
+* Following inputs: `triggers`, `closeOnOutsideClick`, `closeOnEscapeKey`, `focusTrapped`, `fillControlMode`, `isOpen`, `isOpenChange` have been removed. Use API exposed by `MenuComponent` to configure and control popover.
+* `(primaryButtonClicked)` emits `MouseEvent` instead of `void`
+
 ### [0.18.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.18.0-Breaking-Changes)
 
 **Select** 
