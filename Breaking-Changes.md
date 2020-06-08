@@ -117,6 +117,10 @@ No breaking changes introduced
 * compact mode - off-screen tokens hidden with "more" text. Text can be clicked to expand menu popover in multi-input
 * cozy mode - user can use thumb to swipe to hidden tokens on both tokenizer and multi-input
 
+### [0.15.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.15.0-Breaking-Changes-and-Features)
+* Removed `ListActionDirective`
+* Markup Popover Changes
+
 ### [0.14.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
 * Add `[noText]` input: only used in Toggle component
 * Add `[dir]` input: only used in Toggle component
