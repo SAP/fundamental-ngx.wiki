@@ -51,6 +51,15 @@ The goal of this page is to document all the breaking changes that take place in
 * Removed `isOpen` input/output use ShellbarUserMenuComponent.menu.open()/.close()
 * Removed `additionalClasses` input
 
+**ProductMenuComponent**
+* Public API changes
+* Removed `noArrow` input
+* Removed `addContainerClass` input
+* Removed `isDropdown` input
+* Removed `appendTo` input
+* Removed `isOpen` input/output use ProductMenuComponent.menu.open()/.close()
+* Removed `additionalClasses` input
+
 ### [0.18.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.18.0-Breaking-Changes)
 
 **Select** 
