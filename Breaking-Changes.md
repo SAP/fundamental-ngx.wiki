@@ -3,11 +3,11 @@ The goal of this page is to document all the breaking changes that take place in
 ### [0.19.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.19.0-Breaking-Changes)
 **Button**
 
- * `[option]` Input has been removed. Use `[fdType]` or `[fdMenu]` input instead
+ * `[options]` Input has been removed. Use `[fdType]` or `[fdMenu]` input instead
  
 **Split Button**
 
- * `[option]` Input has been removed. Use `[fdType]` or `[fdMenu]` input instead
+ * `[options]` Input has been removed. Use `[fdType]` or `[fdMenu]` input instead
 
 **Action Bar(Platform)**
 
