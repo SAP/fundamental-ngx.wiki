@@ -146,8 +146,9 @@ This may need update. Refer the link below for the signature.
 https://github.com/SAP/fundamental-ngx/blob/master/libs/platform/src/lib/components/form/combo-box/combo-box.component.html.
 maxheight,communicate by object, inshellbar  - why are they required?
 displayfn,_suggestions - why two functions?
-Grouping
-Sorting
-Mobile behaviour - to be addressed later
-Events: selection change, oneselect, onOpen, onClose
+Are these taken care of?:Grouping, Sorting.
+Event bindings: selection change, oneselect, onOpen, onClose
+Mobile behaviour - to be addressed later?
+
+https://wiki.ariba.com/pages/viewpage.action?pageId=111320076 
 
