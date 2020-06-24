@@ -4,6 +4,11 @@ CheckboxGroup provides multi-select option built on top of `Checkbox` component.
 
 Just like every input control it needs to implement the `FormFieldControl` as described in the [FormGroup Layout](https://github.com/SAP/fundamental-ngx/wiki/Platform:-FormGroup-Layout-Technical-Design) or extend existing [BaseInputComponent](https://github.com/ngx-meta/rules/blob/master/libs/fiori-rules/src/lib/ui/form/base.input.ts) to leverage some of the functionality. This documents focuses only on new and specific bindings to this component
 
+## Platform vs. Core Implementation
+* Core does not have an implementation of checkbox group component, instead requires user to build group using individual Checkbox components.
+* A CheckboxGroup component allows end user to provide input choices via a data list.
+* The Platform CheckboxGroup component will implement the `FormFieldControl` interface, thus can be used with in the `FormField` component.
+
 ### 1. Render selection based on data list 
 
 ```html
