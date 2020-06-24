@@ -6,6 +6,9 @@ The DatePicker is an input component for selecting a date or date range.
 
 See Fundamental NGX:Core implementation of [Date Picker](https://sap.github.io/fundamental-ngx/#/core/datePicker).
 
+## Platform vs. Core Implementation
+* The Platform Date Picker component will implement the `FormFieldControl` interface, thus can be used with in the `FormField` component.
+
 ## Example
 
 ```html
