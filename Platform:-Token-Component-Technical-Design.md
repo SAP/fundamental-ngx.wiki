@@ -4,6 +4,10 @@
 
 Tokens are small items of information (similar to tags) that serve mainly to visualize previously selected items.
 
+## Platform vs. Core Implementation
+
+The Core Token component seems to be the same as described here. A Platform token implementation is not needed.
+
 ## Example
 
 ```html
