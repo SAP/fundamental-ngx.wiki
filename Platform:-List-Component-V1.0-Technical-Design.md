@@ -8,6 +8,9 @@ List and table usually contain homogeneous data, but lists generally have rather
         * In popovers or dialogs.
 
 
+## Platform vs Core Implementation
+
+* No Core technical design available currently.
 
 ## Design
 
