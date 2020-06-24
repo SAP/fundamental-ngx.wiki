@@ -3,6 +3,9 @@
 ## Summary
 The action list item control lets the user trigger actions directly from a list. It is used mainly within dialog boxes and popovers.
 
+## Platform vs. Core Implementation
+There is no Core technical spec available currently.
+
 ## Design
 
 ```
