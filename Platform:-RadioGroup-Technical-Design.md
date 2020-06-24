@@ -1,7 +1,11 @@
 
 ## Summary
 
-The radio button group follows the same principles like [CheckxoxGroup](https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design).
+The radio button group follows the same principles like [CheckboxGroup](https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design).
+
+## Platform vs. Core Implementation
+* Core does not have an implementation of checkbox group component, instead requires user to build group using individual Checkbox components.
+* A CheckboxGroup component allows end user to provide input choices via a data list.
 
 
 ## Example
