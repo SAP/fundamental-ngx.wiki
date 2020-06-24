@@ -3,6 +3,16 @@
 ## Summary
 The ObjectStatus component is used to highlight the status of an object by coloring the text.
 
+## Platform vs. Core Implementation
+* The Platform component is implemented as a component as opposed to the directive approach that Core takes.
+
+**Example of Core implementation:**
+```html
+<span fd-object-status [status]="'negative'" [glyph]="'status-negative'"></span>
+<span fd-object-status [status]="'critical'" [glyph]="'status-critical'"></span>
+<span fd-object-status [status]="'positive'" [glyph]="'status-positive'"></span>
+```
+
 ## Example
 
 ```html
