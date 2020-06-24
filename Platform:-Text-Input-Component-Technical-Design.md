@@ -3,6 +3,15 @@
 ## Summary
 The text input is used to enter single of text. When empty, it can hold a placeholder similar to a select component. You can define the height and width of the text input and also determine specific behaviour when handling texts.
 
+# Platform vs. Core Implementation
+* The Platform implements the Input field as a component as opposed to the Core implementation which uses a `fd-form-control` directive.
+* The Platform Input component will implement the `FormFieldControl` interface, thus can be used with in the `FormField` component.
+
+**Example of Core implementation:**
+```html
+<input fd-form-control type="text" id="input-1" placeholder="Field placeholder text" />
+```
+
 ## Example
 
 ```html
