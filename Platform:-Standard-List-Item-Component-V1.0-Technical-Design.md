@@ -3,6 +3,10 @@
 ## Summary
 The standard list item is used for less complex datasets (for example, when the user selects an item in a dialog). It consists of an optional image, a title, description, and a single info text, which can contain semantic information.
 
+## Platform vs. Core Implementation
+
+There is no Core technical spec available currently.
+
 ## Design
 
 ```
