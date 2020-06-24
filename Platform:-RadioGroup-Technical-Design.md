@@ -4,9 +4,9 @@
 The radio button group follows the same principles like [CheckboxGroup](https://github.com/SAP/fundamental-ngx/wiki/Platform:-CheckboxGroup-Technical-Design).
 
 ## Platform vs. Core Implementation
-* Core does not have an implementation of checkbox group component, instead requires user to build group using individual Checkbox components.
-* A CheckboxGroup component allows end user to provide input choices via a data list.
-
+* Core does not have an implementation of radio group component, instead requires user to build group using individual Radio components.
+* A RadioGroup component allows end user to provide input choices via a data list.
+* The Platform RadioGroup component will implement the `FormFieldControl` interface, thus can be used with in the `FormField` component.
 
 ## Example
 
