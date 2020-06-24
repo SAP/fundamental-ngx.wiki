@@ -3,6 +3,18 @@
 ## Summary
 The text area is used to enter multiple lines of text. When empty, it can hold a placeholder similar to an input. You can define the height and width of the text area and also determine specific behavior when handling long texts.
 
+## Platform vs. Core Implementation
+* Implements the Text Area as a component as opposed to the Core implementation which uses a `fd-form-control` directive.
+* Implements the FormFieldControl interface, thus can be used with in the FormField component.
+* Internally adds character count message.
+* Adds warning/error when maximum character count is exceeded.
+* Adds automatic "growing" height.
+
+**Example of Core implementation:**
+```html
+<textarea fd-form-control placeholder="Field placeholder text" id="textarea-41"></textarea>
+```
+
 ## Example
 
 ```html
