@@ -1,5 +1,5 @@
 ## Angular Version Support
-We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions (7 and 8 at the moment and soon Angular 9). This is achieved by supporting multiple `@fundamental-ngx` minor versions:
+We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `@fundamental-ngx` minor versions:
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7
 - npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 
 - npm package **`@fundamental-ngx/core`** version **`0.11.x`** compiled with Angular 7
