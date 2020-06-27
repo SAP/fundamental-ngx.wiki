@@ -1,18 +1,18 @@
 ## Angular Version Support
 We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `@fundamental-ngx` minor versions:
-- npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7
-- npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 
-- npm package **`@fundamental-ngx/core`** version **`0.11.x`** compiled with Angular 7
-- npm package **`@fundamental-ngx/core`** version **`0.12.y`** compiled with Angular 8
-- npm package **`@fundamental-ngx/core`** version **`0.13.y`** compiled with Angular 8
-- npm package **`@fundamental-ngx/core`** version **`0.14.y`** compiled with Angular 8
-- npm package **`@fundamental-ngx/core`** version **`0.15.y`** compiled with Angular 8
-- npm package **`@fundamental-ngx/core`** version **`0.16.y`** compiled with Angular 9
-- npm package **`@fundamental-ngx/core`** version **`0.17.y`** compiled with Angular 9
-- npm package **`@fundamental-ngx/core`** version **`0.18.y`** compiled with Angular 9
-- npm package **`@fundamental-ngx/core`** version **`0.19.y`** compiled with Angular 9
-- npm package **`@fundamental-ngx/core`** version **`0.20.y`** will be compiled with Angular 9
 - npm package **`@fundamental-ngx/core`** version **`0.21.y`** will be compiled with Angular 10
+- npm package **`@fundamental-ngx/core`** version **`0.20.y`** will be compiled with Angular 9
+- npm package **`@fundamental-ngx/core`** version **`0.19.y`** compiled with Angular 9
+- npm package **`@fundamental-ngx/core`** version **`0.18.y`** compiled with Angular 9
+- npm package **`@fundamental-ngx/core`** version **`0.17.y`** compiled with Angular 9
+- npm package **`@fundamental-ngx/core`** version **`0.16.y`** compiled with Angular 9
+- npm package **`@fundamental-ngx/core`** version **`0.15.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.14.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.13.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.12.y`** compiled with Angular 8
+- npm package **`@fundamental-ngx/core`** version **`0.11.x`** compiled with Angular 7
+- npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 
+- npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7
 
 The last minor version of fundamental-ngx that will be compiled with angular 7 is `0.11.*`. As Angular 7 is out of support, fundamental-ngx will not support the package versions compiled with Angular 7 either. More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
