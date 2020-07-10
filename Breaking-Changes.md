@@ -4,7 +4,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 **Table** [#2819](https://github.com/SAP/fundamental-ngx/pull/2819)
 
-* 
+* `fdColumnSortable` deprecated, along with associated input `[sortDir]`
 
 ### [0.19.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.19.0-Breaking-Changes)
 **Button**
