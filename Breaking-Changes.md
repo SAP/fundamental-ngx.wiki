@@ -1,6 +1,20 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
 ### [0.21.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.21.0-Breaking-Changes)
+**Avatar**
+* `[backgroundImage]` has been deprecated. Use `[image]` instead.
+* No longer support for content transclusion using `<ng-content>`
+
+**Multi Input**
+* `[multiInputMobileConfig]` has been renamed to `[mobileConfig]`
+* To provide dialog config for Mobile Mode use `MobileModeConfig.dialogConfig` and pass it as a part of `[mobileConfig]="mobileConfig"`
+
+**Select**
+* To provide dialog config for Mobile Mode use `MobileModeConfig.dialogConfig` and pass it as a part of `[mobileConfig]="mobileConfig"`
+
+**Menu**
+* To provide dialog config for Mobile Mode use `MobileModeConfig.dialogConfig` and pass it as a part of `[mobileConfig]="mobileConfig"`
+
 
 **Table** [#2819](https://github.com/SAP/fundamental-ngx/pull/2819)
 
