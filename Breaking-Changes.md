@@ -4,6 +4,13 @@ The goal of this page is to document all the breaking changes that take place in
  * Removed File Input component code from the library, as we introduced new File uploader component.
 
 ### [0.21.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.21.0-Breaking-Changes)
+
+**Input Group Number**
+* `InputGroupNumberComponent` has been removed from the library. Use `StepInputComponent` as its functional successor. 
+
+**Loading Spinner**
+* `LoadingSpinnerComponent` has been removed from the library. Use `BusyIndicatorComponent` as its functional successor.
+
 **Avatar**
 * `[backgroundImage]` has been deprecated. Use `[image]` instead.
 * No longer support for content transclusion using `<ng-content>`
