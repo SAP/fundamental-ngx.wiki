@@ -14,7 +14,7 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 - npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7
 
-The last minor version of fundamental-ngx that will be compiled with angular 7 is `0.11.*`. As Angular 7 is out of support, fundamental-ngx will not support the package versions compiled with Angular 7 either. More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
+More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
 Version `0.12.*` is compiled with Angular 8 and with IVY opted in. It can be used by applications running on Angular 8 or higher.
 
