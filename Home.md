@@ -1,7 +1,8 @@
 ## Angular Version Support
 We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `@fundamental-ngx` minor versions:
-- npm package **`@fundamental-ngx/core`** version **`0.21.y`** will be compiled with Angular 10
-- npm package **`@fundamental-ngx/core`** version **`0.20.y`** will be compiled with Angular 9
+- npm package **`@fundamental-ngx/core`** version **`0.22.y`** compiled with Angular 10
+- npm package **`@fundamental-ngx/core`** version **`0.21.y`** compiled with Angular 10
+- npm package **`@fundamental-ngx/core`** version **`0.20.y`** compiled with Angular 9
 - npm package **`@fundamental-ngx/core`** version **`0.19.y`** compiled with Angular 9
 - npm package **`@fundamental-ngx/core`** version **`0.18.y`** compiled with Angular 9
 - npm package **`@fundamental-ngx/core`** version **`0.17.y`** compiled with Angular 9
@@ -22,7 +23,7 @@ The last minor version of fundamental-ngx that will be compiled with Angular 8 i
 
 The last minor version of fundamental-ngx that will be compiled with Angular 9 will be `0.20.*`. Only fixes and patches will be pushed to those versions(e.g. `0.17.1`, `0.18.2`, etc.). It can be used by applications using Angular 9 and up.
 
-## Package name changes
+## Package name
 Starting version `0.10.1` [`fundamental-ngx`](https://www.npmjs.com/package/fundamental-ngx) is supporting 2 npm packages - `core` and `platform`.
 - core (npm package name: [`@fundamental-ngx/core`](https://www.npmjs.com/package/@fundamental-ngx/core)) is the new name of the previous package `fundamental-ngx`
 - platform (npm package name: [`@fundamental-ngx/platform`](https://www.npmjs.com/package/@fundamental-ngx/platform)) is a new package that will support bulding a highly declarative and customizable UI without using templates. It is based on [metaUI](https://www.metaui.io/)
@@ -32,6 +33,8 @@ Starting version `0.10.1` [`fundamental-ngx`](https://www.npmjs.com/package/fund
 
 ## Breaking Changes
 * Breaking Changes [overview](https://github.com/SAP/fundamental-ngx/wiki/Breaking-Changes)
+* Version 0.22 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
+* Version 0.21 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.21.0-Breaking-Changes)
 * Version 0.20 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.20.0-Breaking-Changes)
 * Version 0.19 [Breaking Changes and Features](https://github.com/SAP/fundamental-ngx/wiki/0.19.0-Breaking-Changes)
 * Version 0.18 [Breaking Changes and Features](https://github.com/SAP/fundamental-ngx/wiki/0.18.0-Breaking-Changes-and-Features)
