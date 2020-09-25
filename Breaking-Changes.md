@@ -2,6 +2,7 @@ The goal of this page is to document all the breaking changes that take place in
 ### [0.22.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
 
 **Info Label** [#3399](https://github.com/SAP/fundamental-ngx/pull/3399)
+
 BEFORE:
 ```
 <span fd-info-label>Text value</span>
