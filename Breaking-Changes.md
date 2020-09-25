@@ -1,5 +1,17 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 ### [0.22.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
+
+**Info Label** [#3399](https://github.com/SAP/fundamental-ngx/pull/3399)
+BEFORE:
+```
+<span fd-info-label>Text value</span>
+```
+
+AFTER:
+```
+<fd-info-label label="Text value"></fd-info-label>
+```
+
 **File Input**
  * Deprecate the File Input component, as we introduced new File uploader component.
 
