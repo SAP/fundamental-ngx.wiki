@@ -5,12 +5,12 @@ The goal of this page is to document all the breaking changes that take place in
 
 `fd-action-bar-title` directive is now a component.
 
-**Before:**
+BEFORE:
 ```
 <h3 fd-action-bar-title>Page Title</h3>
 ```
 
-**After:**
+AFTER:
 ```
 <div fd-action-bar-title>Page Title</div>
 ```
