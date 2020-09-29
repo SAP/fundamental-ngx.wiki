@@ -1,6 +1,20 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 ### [0.22.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
 
+**Action Bar** [#3466](https://github.com/SAP/fundamental-ngx/pull/3466)
+
+`fd-action-bar-title` directive is now a component.
+
+**Before:**
+```
+<h3 fd-action-bar-title>Page Title</h3>
+```
+
+**After:**
+```
+<div fd-action-bar-title>Page Title</div>
+```
+
 **Info Label** [#3399](https://github.com/SAP/fundamental-ngx/pull/3399)
 
 BEFORE:
