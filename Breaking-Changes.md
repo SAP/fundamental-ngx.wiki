@@ -1,47 +1,57 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 ### [0.22.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
 
-**Object Status** [#3434](https://github.com/SAP/fundamental-ngx/pull/3434)
+**(Core) Object Status** 
+* Replace the content projection of the Object Status with an input property called `label`.
 
-Replace the content projection of the Object Status with an input property called `label`.
+**(Core) Action Bar**
+* `fd-action-bar-title` directive is now a component.
 
-BEFORE:
-```
-<span fd-object-status status="negative" inverted="true">Negative</span>
-```
-AFTER:
-```
-<span fd-object-status status="negative" inverted="true" label="Negative"></span>
-```
 
-**Action Bar** [#3466](https://github.com/SAP/fundamental-ngx/pull/3466)
+**(Core) Info Label**
+* Replace the content projection of the Info Label with an input property called `label`.
 
-`fd-action-bar-title` directive is now a component.
 
-BEFORE:
-```
-<h3 fd-action-bar-title>Page Title</h3>
-```
+**(Core) File Input**
 
-AFTER:
-```
-<div fd-action-bar-title>Page Title</div>
-```
-
-**Info Label** [#3399](https://github.com/SAP/fundamental-ngx/pull/3399)
-
-BEFORE:
-```
-<span fd-info-label>Text value</span>
-```
-
-AFTER:
-```
-<fd-info-label label="Text value"></fd-info-label>
-```
-
-**File Input**
  * Deprecate the File Input component, as we introduced new File uploader component.
+
+
+**(Core) Drag And drop Module**
+* Markup now is simplified
+Old: `ul fd-dnd-list > li fd-dnd-container > div cdkDrag`
+new: `ul fd-dnd-list > li fd-dnd-container`
+
+* Input properties has been changed
+* @Input() listMode to gridMode
+* removed select-native component
+* removed Identifier (use Avatar instead)
+* removed Image component (use Avatar instead)
+* removed dropdown component
+
+**(Core) Buttons**
+
+* The value for the text button is now passed as an input property, not as content projection.
+
+
+**(Core) fundamental-styles version 0.11.0 adoption**
+- removed select-native component
+- removed Identifier (use Avatar instead)
+- removed Image component (use Avatar instead)
+- removed dropdown component
+
+**(Core) Menu**
+* `fd-menu-addon` directive is changed to component and the way how it can be used:
+
+
+**(Core) Side Navigation**
+* NestedListExpandIconDirective is now a component NestedListExpandIconComponent
+
+**(Platform) Button**
+* The value for the text button is now passed as an input property, not as content projection.
+
+**(Core) Segmented Button**
+- Segmented button directive has been removed
 
 ### [0.21.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.21.0-Breaking-Changes)
 
