@@ -5,6 +5,9 @@ The goal of this page is to document all the breaking changes that take place in
 **Popover** [#3570](https://github.com/SAP/fundamental-ngx/pull/3570)
 remove deprecated method `isDropdown` 
 
+**Input Group** [33573](https://github.com/SAP/fundamental-ngx/pull/3573)
+remove deprecated input `buttonType` from `input group`
+
 ### [0.22.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
 
 **(Core) Object Status** 
