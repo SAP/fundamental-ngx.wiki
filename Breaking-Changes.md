@@ -10,6 +10,21 @@ remove deprecated method `isDropdown`
 
 remove deprecated input `buttonType` from `input group`
 
+**Bar, DateTime Picker, Dialog** PR[#3662](https://github.com/SAP/fundamental-ngx/pull/3662)
+
+In Bar component the Input property `cosy` was renamed to `cozy` for consistency with other components and Fiori 3 naming. Affected components: DateTime Picker, Dialog (footer and header).
+
+Before:
+
+```
+<div fd-bar barDesign="footer" [cosy]="!compact">
+```
+
+Now:
+```
+<div fd-bar barDesign="footer" [cozy]="!compact">
+```
+
 ### [0.22.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
 
 **(Core) Object Status** 
