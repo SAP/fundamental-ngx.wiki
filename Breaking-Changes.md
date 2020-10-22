@@ -2,6 +2,13 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.23.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.23.0-Breaking-Changes)
 
+**Layout Grid** [#3640](https://github.com/SAP/fundamental-ngx/pull/3640)
+Layout grid has been reworked entirely. It is no longer a series of components but rather directives. Here are a few other details:
+* `gapSize` input replaced with `fdLayoutGridColOffset`
+* `nogap` replaced with `noGap`
+* responsiveness is achieved by setting individual sizes for each of the following: `fdLayoutGridCol fdLayoutGridColMd fdLayoutGridColLg fdLayoutGridColXl`
+* individual rows can be set with the `fdLayoutGridRow` directive. 
+
 **Popover** PR[#3570](https://github.com/SAP/fundamental-ngx/pull/3570)
 
 remove deprecated method `isDropdown` 
