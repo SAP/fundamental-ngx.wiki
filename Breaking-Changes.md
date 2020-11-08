@@ -9,8 +9,9 @@ Remove deprecated Mega Menu. The successor - [Menu](https://sap.github.io/fundam
 
 Remove deprecated Localization Editor as it doesn't not in SAP Fiori 3
 
-## FormItemComponent [#3780](https://github.com/SAP/fundamental-ngx/pull/3780)
-- remove a deprecated Input `isCheck`
+**FormItemComponent** [#3780](https://github.com/SAP/fundamental-ngx/pull/3780)
+
+remove a deprecated Input `isCheck`
 
 ### [0.23.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.23.0-Breaking-Changes)
 
