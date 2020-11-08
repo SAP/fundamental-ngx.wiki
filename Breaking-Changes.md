@@ -1,9 +1,16 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 ### [0.24.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.24.0-Breaking-Changes)
 
-**Localization Editor** 
+**Mega Menu**[#3782](https://github.com/SAP/fundamental-ngx/pull/3782)
 
-**Mega Menu**
+Remove deprecated Mega Menu. The successor - [Menu](https://sap.github.io/fundamental-ngx/#/core/menu) 
+
+**Localization Editor** [#3781](https://github.com/SAP/fundamental-ngx/pull/3781)
+
+Remove deprecated Localization Editor as it doesn't not in SAP Fiori 3
+
+## FormItemComponent [#3780](https://github.com/SAP/fundamental-ngx/pull/3780)
+- remove a deprecated Input `isCheck`
 
 ### [0.23.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.23.0-Breaking-Changes)
 
