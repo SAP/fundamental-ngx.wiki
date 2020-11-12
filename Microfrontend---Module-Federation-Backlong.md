@@ -6,6 +6,17 @@
   - Enable better production solution to keep URL of remote service aside from angular projec.
 
 ### Plugin Bindings
-  -  Enhance plugin functionlity beyong its static usage and allow application developers to to send and receive data between Host and Remote components
+  -  Enhance plugin functionlity beyong its static usage and allow application developers to to send and receive data between Host and Remote components. 
+
+### i18n 
+  - Even we can use ng CLI to build the project we need to make sure that we suppport i18n compilation on the remote app
+  - Probably app-shell need to pass locale down the remote apps. (Should we re-route to new lang app? 
+
+
+### Gitbook guidelines
+
+
+### Schematics to configure project
+
 
 
