@@ -14,9 +14,12 @@
 
 
 ### Gitbook guidelines
-
+   - Describe how to use our app and components and define best practices
 
 ### Schematics to configure project
+   - ng add + ng generate
+
+
 
 
 
