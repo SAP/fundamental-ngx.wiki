@@ -19,6 +19,12 @@
 ### Schematics to configure project
    - ng add + ng generate
 
+### Failover -  Remote module loading error 
+  - Define and implement failover strategies. 
+
+### Angular.json extensions
+  - Right now we have two json files to configure project (one local application and one used for MF). We should be able to enhace this configuration so that webpack `angular.json` is able to extend from default one. 
+
 
 
 
