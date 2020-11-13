@@ -21,6 +21,7 @@
 
 ### Failover -  Remote module loading error 
   - Define and implement failover strategies. 
+  - we can look also in here https://github.com/mizx/module-federation-examples/tree/master/self-healing 
 
 ### Angular.json extensions
   - Right now we have two json files to configure project (one local application and one used for MF). We should be able to enhace this configuration so that webpack `angular.json` is able to extend from default one. 
