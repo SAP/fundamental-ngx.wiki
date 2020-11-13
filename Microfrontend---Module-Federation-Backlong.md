@@ -1,5 +1,6 @@
 ### Angular Ng6 
    - Demostrate that we can also fetch ng6 components and place it to the page
+    - https://github.com/module-federation/module-federation-examples/tree/master/different-react-versions
 
 
 ### Better Plugins configurations
