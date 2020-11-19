@@ -6,6 +6,9 @@ The goal of this page is to document all the breaking changes that take place in
 
 Remove `fd-form-select` from Form Control 
 
+**Dialog**[#3902](https://github.com/SAP/fundamental-ngx/pull/3902)
+
+Remove `fd-dialog-title`, `fd-title` should be used
 
 ### [0.24.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.24.0-Breaking-Changes)
 
