@@ -4,6 +4,11 @@
   - Update AppShell lib to have only empty header and empty footer. Hidden by default
   - Remove all related to Shellbar 
 
+### i18n 
+  - Even we can use ng CLI to build the project we need to make sure that we suppport i18n compilation on the remote app
+  - Probably app-shell need to pass locale down the remote apps. (Should we re-route to new lang app? 
+
+
 ### Angular.json extensions
   - Right now we have two json files to configure project (one local application and one used for MF). We should be able to enhace this configuration so that webpack `angular.json` is able to extend from default one. 
 
@@ -20,11 +25,6 @@
 
 ### Plugin Bindings
   -  Enhance plugin functionlity beyong its static usage and allow application developers to to send and receive data between Host and Remote components. 
-
-
-### i18n 
-  - Even we can use ng CLI to build the project we need to make sure that we suppport i18n compilation on the remote app
-  - Probably app-shell need to pass locale down the remote apps. (Should we re-route to new lang app? 
 
 
 ### Gitbook guidelines
