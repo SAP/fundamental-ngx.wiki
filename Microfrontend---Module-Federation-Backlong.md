@@ -1,3 +1,5 @@
+`Sorted by priority`
+
 ### Remove from AppShell SHellbar component functionality
   - Update AppShell to have only empty header and empty footer. Hidden by default
   - Remove all related to Shellbar 
