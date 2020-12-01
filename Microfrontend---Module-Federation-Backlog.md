@@ -3,7 +3,7 @@
 ### Remove from AppShell Shellbar component functionality
   - Update AppShell lib to have only empty header and empty footer. Hidden by default
   - Remove all related to Shellbar 
-  - Remove `fundamental-ngx/core` from `app-shell` library dependecies
+  - Remove `fundamental-ngx/core` from `app-shell` library dependencies (and all components which depend on it)
 
 ### i18n 
   - Even we can use ng CLI to build the project we need to make sure that we support i18n compilation on the remote app
