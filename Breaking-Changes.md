@@ -12,7 +12,7 @@ Remove `fd-dialog-title`, `fd-title` should be used
 
 **Message Form**[#4009](https://github.com/SAP/fundamental-ngx/pull/4009)
 
-Remove MessageFormComponent[compact] input
+Remove `[compact]` input
 
 ### [0.24.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.24.0-Breaking-Changes)
 
