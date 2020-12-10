@@ -16,6 +16,8 @@ Remove `[compact]` input
 
 **Remove deprecated File Input** PR[#4067](https://github.com/SAP/fundamental-ngx/pull/4067)
 
+**Remove badge as a standalone component PR[#4068](https://github.com/SAP/fundamental-ngx/pull/4068)
+
 ### [0.24.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.24.0-Breaking-Changes)
 
 **Mega Menu**[#3782](https://github.com/SAP/fundamental-ngx/pull/3782)
