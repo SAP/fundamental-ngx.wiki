@@ -14,6 +14,8 @@ Remove `fd-dialog-title`, `fd-title` should be used
 
 Remove `[compact]` input
 
+**Remove deprecated File Input [#4067](https://github.com/SAP/fundamental-ngx/pull/4067)
+
 ### [0.24.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.24.0-Breaking-Changes)
 
 **Mega Menu**[#3782](https://github.com/SAP/fundamental-ngx/pull/3782)
