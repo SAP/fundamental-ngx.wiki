@@ -2,19 +2,19 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.25.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.25.0-Breaking-Changes)
 
-**Form Select**[#3895](https://github.com/SAP/fundamental-ngx/pull/3895)
+**Form Select** Pr[#3895](https://github.com/SAP/fundamental-ngx/pull/3895)
 
 Remove `fd-form-select` from Form Control 
 
-**Dialog**[#3902](https://github.com/SAP/fundamental-ngx/pull/3902)
+**Dialog** PR[#3902](https://github.com/SAP/fundamental-ngx/pull/3902)
 
 Remove `fd-dialog-title`, `fd-title` should be used
 
-**Message Form**[#4009](https://github.com/SAP/fundamental-ngx/pull/4009)
+**Message Form** PR[#4009](https://github.com/SAP/fundamental-ngx/pull/4009)
 
 Remove `[compact]` input
 
-**Remove deprecated File Input [#4067](https://github.com/SAP/fundamental-ngx/pull/4067)
+**Remove deprecated File Input** PR[#4067](https://github.com/SAP/fundamental-ngx/pull/4067)
 
 ### [0.24.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.24.0-Breaking-Changes)
 
