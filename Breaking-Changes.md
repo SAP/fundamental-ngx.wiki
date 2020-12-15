@@ -2,6 +2,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.25.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.25.0-Breaking-Changes)
 **Dialog** PR[#4108](https://github.com/SAP/fundamental-ngx/pull/4108)
+
 removed DIALOG_CONFIG and DIALOG_REF and made DialogConfig and DialogRef classes injectable
 
 **Wizard** PR[#4082](https://github.com/SAP/fundamental-ngx/pull/4082/files)
