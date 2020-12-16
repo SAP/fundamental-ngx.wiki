@@ -1,6 +1,12 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
 ### [0.25.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.25.0-Breaking-Changes)
+**Tabs** PR[#4120](https://github.com/SAP/fundamental-ngx/pull/4120)
+- `selectedIndex` input has been removed, use `TabPanelComponent.open()`
+- `selectedIndexChange` output has been removed, use `selectedTabChange`
+- `TabListComponent.selectTab` has been removed, use `TabPanelComponent.open()`
+- `TabPanelComponent.triggerExpandedPanel()` has been removed, use `TabPanelComponent.open()`
+
 **Dialog** PR[#4108](https://github.com/SAP/fundamental-ngx/pull/4108)
 
 removed DIALOG_CONFIG and DIALOG_REF and made DialogConfig and DialogRef classes injectable
