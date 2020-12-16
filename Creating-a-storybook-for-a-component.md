@@ -8,23 +8,35 @@ add a file in the folder being `componentName.stories.ts`
 Add : 
 `
 import { moduleMetadata } from '@storybook/angular';
+<br>
 import { withKnobs, boolean, text, number } from '@storybook/addon-knobs';
+<br>
 import { withA11y } from '@storybook/addon-a11y';
+<br>
 import { RouterModule } from '@angular/router';
-
+<br>
 import { RtlService } from 'libs/core/src/lib/utils/services/rtl.service';
+<br>
 import { ComponentName, ModuleNameForComponent } from 'libs/core/src/lib/componentName/public_api';
 
 export default {
+<br>
     title: 'Fd breadcrumb',
+<br>
     component: BreadcrumbComponent,
+<br>
     moduleMetadata: moduleMetadata,
+<br>
     decorators: [
         withKnobs,
         withA11y,
+<br>
         moduleMetadata({
+<br>
             imports: [dependenciesForComponent, ModuleNameForComponent],
+<br>
             declarations: [],
+<br>
             providers: [RtlService]
         })
     ]
