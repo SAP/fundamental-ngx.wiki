@@ -38,8 +38,11 @@ export default {
             declarations: [],
 <br>
             providers: [RtlService]
+<br>
         })
+<br>
     ]
+<br>
 };
 `
 ## Step 3: add story
