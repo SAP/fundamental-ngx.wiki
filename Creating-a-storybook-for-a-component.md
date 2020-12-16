@@ -31,11 +31,17 @@ export default {
 };
 `
 ## Step 3: add story
+<br>
 `export const storyName = () => ({
+<br>
 template: `place example markup here`,
+<br>
 props: {
+<br>
 bindingInputName:type('propName', default)
+<br>
 }
+<br>
 });
 
 # If component Exists
