@@ -3,4 +3,4 @@
 * Review Wiki content
 * Review issues
 * Online Course
-* Demo App
+* Demo App - dashboard
