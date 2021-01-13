@@ -22,6 +22,8 @@
   - severity: enhance (remove configuration duplication)
   - testing: CI. should be able to generate 2 projects, and one should be able to consume a child by extending it's config
 
+**Estimate:** ~ 1 month of work
+
 
 ### Better Plugins configurations\support
   - We should start with tech spec
