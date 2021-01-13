@@ -35,6 +35,8 @@
    - ng add + ng generate
    - Configure Project structure
 
+**Estimate:** ~ 1 month of work
+
 ### Documentatation (Gitbook guidelines)
    - Describe how to use our app and components and define best practices
 
