@@ -41,7 +41,7 @@
    - Describe how to use our app and components and define best practices
 
 
-Estimate: ~ 3 weeks of work  
+**Estimate:** ~ 1 month of work  
 
 
 
