@@ -47,7 +47,7 @@
 
 
 
-### Enable Remote Plugin to act more Natively 
+### Enable Remote Plugin to act more natively (bindings, events to comunicate with remote plugin) 
   -  Enhance plugin functionality beyond its static usage and allow application developers to to send and receive data between Host and Remote components. 
   - start: tech spec, agreed on 3rd option enhanced (components which encapsulate plugin launcher and expose API)
   - process: generate, and publish including plugin.json
