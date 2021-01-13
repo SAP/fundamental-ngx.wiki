@@ -32,6 +32,9 @@
   - testing: CI, cypress. ng serve MF application should run MF app and generate plugin config, and should be able to be consumed by app-shell
   - extend: https://www.npmjs.com/package/@angular-architects/module-federation
 
+**Estimate:**: Need to discuss with 1P Team requiremenst
+
+
 
 ### Angular Ng6 
    - TBD is this still required?
