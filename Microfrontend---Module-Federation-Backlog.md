@@ -35,6 +35,14 @@
 **Estimate:**: Need to discuss with 1P Team requiremenst
 
 
+### Gitbook guidelines
+   - Describe how to use our app and components and define best practices
+
+### Schematics to configure project
+   - ng add + ng generate
+
+
+
 
 ### Angular Ng6 
    - TBD is this still required?
@@ -51,11 +59,6 @@
   - process: generate, and publish including plugin.json
 
 
-### Gitbook guidelines
-   - Describe how to use our app and components and define best practices
-
-### Schematics to configure project
-   - ng add + ng generate
 
 
 
