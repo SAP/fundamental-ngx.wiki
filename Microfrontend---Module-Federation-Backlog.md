@@ -45,6 +45,17 @@
 
 
 
+
+
+### Enable Remote Plugin to act more Natively 
+  -  Enhance plugin functionality beyond its static usage and allow application developers to to send and receive data between Host and Remote components. 
+  - start: tech spec, agreed on 3rd option enhanced (components which encapsulate plugin launcher and expose API)
+  - process: generate, and publish including plugin.json
+
+**Estimate:** ~ 1 month of work  
+
+
+
 ### Angular Ng6 
    - TBD is this still required?
    - build: check MF with webpack 4?
@@ -54,14 +65,7 @@
 
 
 
-### Enable Remote Plugin to act more Natively 
-  -  Enhance plugin functionality beyond its static usage and allow application developers to to send and receive data between Host and Remote components. 
-  - start: tech spec, agreed on 3rd option enhanced (components which encapsulate plugin launcher and expose API)
-  - process: generate, and publish including plugin.json
-
-
-
-
+# Done
 
 ### Remove from AppShell Shellbar component functionality
   - Update AppShell lib to have only empty header and empty footer. Hidden by default
