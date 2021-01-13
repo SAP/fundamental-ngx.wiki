@@ -1,10 +1,5 @@
 `Sorted by priority`
 
-### Remove from AppShell Shellbar component functionality
-  - Update AppShell lib to have only empty header and empty footer. Hidden by default
-  - Remove all related to Shellbar 
-  - Remove `fundamental-ngx/core` from `app-shell` library dependencies (and all components which depend on it)
-
 ### i18n 
   - Even we can use ng CLI to build the project we need to make sure that we support i18n compilation on the remote app
   - Probably app-shell need to pass locale down the remote apps. (Should we re-route to new lang app? 
@@ -15,9 +10,7 @@
   - testing: CI + cypres
 
 
-### Failover -  Remote module loading error 
-  - Define and implement failover strategies. 
-  - we can look also in here https://github.com/mizx/module-federation-examples/tree/master/self-healing 
+
 
 
 
@@ -59,5 +52,14 @@
 
 
 
+### Remove from AppShell Shellbar component functionality
+  - Update AppShell lib to have only empty header and empty footer. Hidden by default
+  - Remove all related to Shellbar 
+  - Remove `fundamental-ngx/core` from `app-shell` library dependencies (and all components which depend on it)
 
 
+
+
+### Failover -  Remote module loading error 
+  - Define and implement failover strategies. 
+  - we can look also in here https://github.com/mizx/module-federation-examples/tree/master/self-healing 
