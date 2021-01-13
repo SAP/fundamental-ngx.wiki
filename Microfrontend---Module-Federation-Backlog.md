@@ -1,4 +1,4 @@
-`Sorted by priority`
+
 
 ### i18n 
   - Even we can use ng CLI to build the project we need to make sure that we support i18n compilation on the remote app
