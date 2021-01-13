@@ -9,6 +9,8 @@
   - severity: blocks i18n
   - testing: CI + cypres
 
+=> ~ 20 month of work
+
 
 
 
