@@ -13,9 +13,6 @@
 
 
 
-
-
-
 ### Angular.json extensions
   - Right now we have two json files to configure project (one local application and one used for MF). We should be able to enhance this configuration so that webpack `angular.json` is able to extend from default one. 
   - acceptance: custom angular builder, which is able to consume angular.json and extend it with additional options
@@ -34,13 +31,11 @@
 
 **Estimate:**: Need to discuss with 1P Team requiremenst
 
-
-### Gitbook guidelines
-   - Describe how to use our app and components and define best practices
-
 ### Schematics to configure project
    - ng add + ng generate
 
+### Gitbook guidelines
+   - Describe how to use our app and components and define best practices
 
 
 
