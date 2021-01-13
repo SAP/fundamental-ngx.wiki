@@ -41,6 +41,9 @@
    - Describe how to use our app and components and define best practices
 
 
+Estimate: ~ 3 weeks of work  
+
+
 
 ### Angular Ng6 
    - TBD is this still required?
