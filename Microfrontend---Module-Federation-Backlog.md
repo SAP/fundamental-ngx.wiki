@@ -1,6 +1,6 @@
 
 
-### 1) i18n 
+### i18n 
   - Even we can use ng CLI to build the project we need to make sure that we support i18n compilation on the remote app
   - Probably app-shell need to pass locale down the remote apps. (Should we re-route to new lang app? 
   - note: most like angular cli fix will be required
