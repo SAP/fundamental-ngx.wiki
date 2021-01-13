@@ -34,7 +34,7 @@
 ### Schematics to configure project
    - ng add + ng generate
 
-### Gitbook guidelines
+### Documentatation (Gitbook guidelines)
    - Describe how to use our app and components and define best practices
 
 
