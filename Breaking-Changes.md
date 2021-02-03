@@ -2,7 +2,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.27.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.27.0-Breaking-Changes)
 **Select** PR  [#4511](https://github.com/SAP/fundamental-ngx/pull/4511)
-- `extendedBodyTemplate` is deprecated
+- `extendedBodyTemplate` is deprecated, handled internally by select component.
 
 ### [0.26.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.26.0-Breaking-Changes)
 **Switch** PR [#4116](https://github.com/SAP/fundamental-ngx/pull/4116)
