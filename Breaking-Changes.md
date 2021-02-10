@@ -4,6 +4,9 @@ The goal of this page is to document all the breaking changes that take place in
 **Select** PR  [#4511](https://github.com/SAP/fundamental-ngx/pull/4511)
 - `extendedBodyTemplate` is deprecated, handled internally by select component.
 
+**Avatar in Card Header** PR[#4638](https://github.com/SAP/fundamental-ngx/pull/4638)
+- expose Avatar's inputs `size` and `glyph` as part of Card header
+
 ### [0.26.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.26.0-Breaking-Changes)
 **Switch** PR [#4116](https://github.com/SAP/fundamental-ngx/pull/4116)
 - `optionalText` input property has been removed
