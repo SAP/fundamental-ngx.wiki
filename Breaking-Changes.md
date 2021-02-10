@@ -16,11 +16,9 @@ The goal of this page is to document all the breaking changes that take place in
 
 **After**
 ```
-```
 <fd-card badge="New" cardType="list">
     <fd-card-header>
         <fd-avatar ariaLabel="avatar image" size="s" glyph="cart" title="avatar image"></fd-avatar>
-```
 ```
 
 ### [0.26.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.26.0-Breaking-Changes)
