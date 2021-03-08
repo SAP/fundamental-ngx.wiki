@@ -132,6 +132,11 @@ For Forms, we can follow the approach currently present in platform library wher
 
 This is the default Angular [solution](https://angular.io/guide/i18n#set-a-custom-id-for-persistence-and-maintenance), where we use i18n attribute to mark translatable content. Usually you use this solution if the component has internally too many labels to translate. This is usually done at the application level followed by the `ng xi18n` extraction command that extracts all `i18n` marked strings to files for translation.
 
+### Update as of 8th March, 2021:
+Please note that for Angular10, running `ng xi18n` might throw some errors when run without the `--ivy` flag. And when run with the `--ivy flag`, ng xi18n will only process i18n markers at the application level, and not at the library level- [angular-cli issue link](https://github.com/angular/angular-cli/issues/18871). 
+
+To resolve this for the time being, run the command suggested in the link to extract the translation markers- `node_modules/.bin/localize-extract -s "node_modules/**/*.js" -f xlf -o messages.xlf`. Do note this does not merge with existing content, and instead overwrites it; so use this command with caution.
+
 ***
 
 ## Notes 
