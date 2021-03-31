@@ -12,6 +12,7 @@ Preconditions: setup Saucelabs according to instructions [here](https://github.c
 	- Saucelabs: 
          - Go to Saucelabs using [SSO](https://pages.github.tools.sap/saucelabs/)
          - Click on the tab ‘automated’
+         - Click on 'Test Results'
          - Choose your test run from the list
 
 ***
