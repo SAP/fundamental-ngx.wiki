@@ -1,5 +1,3 @@
-## Debugging failed e2e tests
-
 ### To debug using Saucelabs (required for visual regression)
 Preconditions: setup Saucelabs according to instructions [here](https://github.com/SAP/fundamental-ngx/wiki/Setup-local-env-to-run-e2e-tests-on-Saucelabs).
 1. Open the Travis log and read which component’s tests failed
