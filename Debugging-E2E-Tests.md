@@ -36,3 +36,5 @@ E2E tests are located in the `e2e/wdio/<platform/core>/tests` folder
 To run a specific case within a suite, you can add an ‘f’ in front of the ‘describe’ or ‘it’ which you want to run. 
 - describe -> fdescribe 
 - it -> fit
+
+For information on updating/debugging visual regression screenshots, please see the visual regression doc [here](https://github.com/SAP/fundamental-ngx/wiki/Visual-regression-testing).
