@@ -46,6 +46,8 @@ All baseline screenshots need to be generated on the Saucelabs side (the same en
 
 ## Step-by-Step debugging and updating visual regression
 When a test fails due to visual regression:
+
+Preconditions: setup Saucelabs locally as shown [here](https://github.com/SAP/fundamental-ngx/wiki/Setup-local-env-to-run-e2e-tests-on-Saucelabs).
 1. Go to the Travis CI log and read which components and test cases failed
 2. Go to the wdio.conf.js file in your IDE
 3. Change the config to meet your debugging needs (specify component, browser/OS)
