@@ -139,6 +139,25 @@ To resolve this for the time being, run the command suggested in the link to ext
 
 ***
 
+## Select & Plural
+
+Due to [SAP needs](https://github.com/SAP/fundamental-ngx/issues/5098) using select & plural features of i18n is prohibited!
+When you need to implement such behavior create the construction like below and describe every possible select case, but keep things always in the plural (to do not produce large amount of code).
+
+```
+<!-- Suitable for 2 selects, use [ngSwitch] if there are more -->
+
+<ng-container *ngIf="condition; else #elseTemplate" i18n="...">
+    If condition is true...
+</ng-container>
+
+<ng-template #elseTemplate" i18n="...">
+    If condition is false...
+</ng-template>
+```
+
+***
+
 ## Notes 
 
 ### From Sushma:
