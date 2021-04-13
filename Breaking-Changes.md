@@ -4,6 +4,9 @@ The goal of this page is to document all the breaking changes that take place in
 **Icons** PR  [#5093](https://github.com/SAP/fundamental-ngx/pull/5093)
 - The deprecated "size" input property has been removed.
 
+**i18n** PR  [#5109](https://github.com/SAP/fundamental-ngx/pull/5109)
+- Some translation strings were updated their values. [Page ](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes#i18n) with list of changes.
+
 ### [0.28.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.28.0-Breaking-Changes)
 **Popover Directive** PR  [#4701](https://github.com/SAP/fundamental-ngx/pull/4701)
 - `popoverDirective` has been removed
