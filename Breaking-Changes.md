@@ -1,5 +1,9 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
+### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
+**Card** PR [#5158] (https://github.com/SAP/fundamental-ngx/pull/5158)
+- Removed card-footer component. Now a card had two area only card-header and card-content.
+
 ### [0.29.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes)
 **Icons** PR  [#5093](https://github.com/SAP/fundamental-ngx/pull/5093)
 - The deprecated "size" input property has been removed.
