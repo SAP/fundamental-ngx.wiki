@@ -11,6 +11,16 @@ The goal of this page is to document all the breaking changes that take place in
 **i18n** PR  [#5109](https://github.com/SAP/fundamental-ngx/pull/5109)
 - Some translation strings were updated their values. [Page ](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes#i18n) with list of changes.
 
+**Plaftorm Dynamic Page** PR [#4997](https://github.com/SAP/fundamental-ngx/pull/4997)
+- Removed `background` and `size` properties from the following components:
+  - `<fdp-dynamic-page-header>`
+  - `<fdp-dynamic-page-title>`
+  - `<fdp-dynamic-page-content>`
+
+  Specify background and size properties at the `<fdp-dynamic-page>` level only.
+
+- Added `autoResponsive` property to `<fdp-dynamic-page>` component. It is enabled by default.
+
 ### [0.28.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.28.0-Breaking-Changes)
 **Popover Directive** PR  [#4701](https://github.com/SAP/fundamental-ngx/pull/4701)
 - `popoverDirective` has been removed
