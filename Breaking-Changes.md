@@ -4,6 +4,16 @@ The goal of this page is to document all the breaking changes that take place in
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
 - Removed card-footer component. Now a card had two area only card-header and card-content.
 
+**Notification** PR [#5186](https://github.com/SAP/fundamental-ngx/pull/5186)
+-  Changes in markup
+-  Removed fd-notification-avatar directive
+-  The directive fd-notification-actions is now a component
+-  Removed fd-notification-text directive
+-  Removed fd-notification-description directive
+-  Removed fd-notification-metadata directive
+-  Removed the Notifications From Object option together with the NotificationDefault.
+-  Notifications Group is no longer a banner displayed in the right corner but displayed inside a popover triggered by clicking the bell icon in the shell bar at the top right of the screen.
+
 ### [0.29.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes)
 **Icons** PR  [#5093](https://github.com/SAP/fundamental-ngx/pull/5093)
 - The deprecated "size" input property has been removed.
