@@ -14,13 +14,6 @@ The goal of this page is to document all the breaking changes that take place in
 -  Removed the Notifications From Object option together with the NotificationDefault.
 -  Notifications Group is no longer a banner displayed in the right corner but displayed inside a popover triggered by clicking the bell icon in the shell bar at the top right of the screen.
 
-### [0.29.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes)
-**Icons** PR  [#5093](https://github.com/SAP/fundamental-ngx/pull/5093)
-- The deprecated "size" input property has been removed.
-
-**i18n** PR  [#5109](https://github.com/SAP/fundamental-ngx/pull/5109)
-- Some translation strings were updated their values. [Page ](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes#i18n) with list of changes.
-
 **Platform Dynamic Page** PR [#4997](https://github.com/SAP/fundamental-ngx/pull/4997)
 - Removed `background` and `size` properties from the following components:
   - `<fdp-dynamic-page-header>`
@@ -30,6 +23,13 @@ The goal of this page is to document all the breaking changes that take place in
   Specify background and size properties at the `<fdp-dynamic-page>` level only.
 
 - Added `autoResponsive` property to `<fdp-dynamic-page>` component. It is enabled by default.
+
+### [0.29.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes)
+**Icons** PR  [#5093](https://github.com/SAP/fundamental-ngx/pull/5093)
+- The deprecated "size" input property has been removed.
+
+**i18n** PR  [#5109](https://github.com/SAP/fundamental-ngx/pull/5109)
+- Some translation strings were updated their values. [Page ](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes#i18n) with list of changes.
 
 ### [0.28.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.28.0-Breaking-Changes)
 **Popover Directive** PR  [#4701](https://github.com/SAP/fundamental-ngx/pull/4701)
