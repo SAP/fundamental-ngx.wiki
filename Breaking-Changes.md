@@ -2,7 +2,7 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
-- Removed card-footer component. Now a card had two area only card-header and card-content.
+- Removed CardFooter` component.
 
 **Notification** PR [#5186](https://github.com/SAP/fundamental-ngx/pull/5186)
 -  Changes in markup
