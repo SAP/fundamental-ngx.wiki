@@ -1,7 +1,7 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
 **Approval Flow Phase 3** PR [#5302](https://github.com/SAP/fundamental-ngx/pull/5302)
-- From now setting a due date in the node adding/editing dialog possible only if set `[checkDueDate]="true"` for the Approval Flow. 
+- From now setting a due date in the node adding/editing dialog possible only if set `[checkDueDate]="true"` for the Approval Flow component. 
 
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
