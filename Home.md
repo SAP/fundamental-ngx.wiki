@@ -44,6 +44,14 @@ Starting version `0.10.1` [`fundamental-ngx`](https://www.npmjs.com/package/fund
 
 ## Breaking Changes
 * Breaking Changes [overview](https://github.com/SAP/fundamental-ngx/wiki/Breaking-Changes)
+* Version 0.30 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
+* Version 0.29 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes)
+* Version 0.28 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.28.0-Breaking-Changes)
+* Version 0.27 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.27.0-Breaking-Changes)
+* Version 0.26 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.26.0-Breaking-Changes)
+* Version 0.25 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.25.0-Breaking-Changes)
+* Version 0.24 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.24.0-Breaking-Changes)
+* Version 0.23 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.23.0-Breaking-Changes)
 * Version 0.22 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.22.0-Breaking-Changes)
 * Version 0.21 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.21.0-Breaking-Changes)
 * Version 0.20 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.20.0-Breaking-Changes)
