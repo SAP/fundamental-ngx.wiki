@@ -30,6 +30,7 @@
 
 ## Angular Version Support
 We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `@fundamental-ngx` minor versions:
+- npm package **`@fundamental-ngx/core`** version **`0.31.y`** will be compiled with Angular 11
 - npm package **`@fundamental-ngx/core`** version **`0.30.y`** compiled with Angular 11
 - npm package **`@fundamental-ngx/core`** version **`0.29.y`** compiled with Angular 11
 - npm package **`@fundamental-ngx/core`** version **`0.28.y`** compiled with Angular 10 *
