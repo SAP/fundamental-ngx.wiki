@@ -14,7 +14,7 @@
 * Version 0.20 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.20.0-Breaking-Changes)
 * Version 0.19 [Breaking Changes and Features](https://github.com/SAP/fundamental-ngx/wiki/0.19.0-Breaking-Changes)
 * Version 0.18 [Breaking Changes and Features](https://github.com/SAP/fundamental-ngx/wiki/0.18.0-Breaking-Changes-and-Features)
-* Version 0.17 Does not contain breaking changes
+* Version 0.17 No breaking changes
 * Version 0.16 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.16.0-Breaking-Changes)
 * Version 0.15 [Breaking Changes and Features](https://github.com/SAP/fundamental-ngx/wiki/0.15.0-Breaking-Changes-and-Features)
 * Version 0.14 [Breaking Changes and Features](https://github.com/SAP/fundamental-ngx/wiki/0.14.0-Breaking-Changes-and-Features)
