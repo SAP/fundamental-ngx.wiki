@@ -1,6 +1,7 @@
 
 ## Breaking Changes
 * Breaking Changes [overview](https://github.com/SAP/fundamental-ngx/wiki/Breaking-Changes)
+* Version 0.31 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 * Version 0.30 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 * Version 0.29 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.29.0-Breaking-Changes)
 * Version 0.28 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.28.0-Breaking-Changes)
