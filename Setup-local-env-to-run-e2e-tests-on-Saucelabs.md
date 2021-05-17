@@ -3,6 +3,9 @@
  `127.0.0.1    sap.dev`
 2. Add SAUCE_USERNAME and SAUCE_ACCESS_KEY variables to your env globally. 
 In order to do that you can update your bash_profile file with this variables
+
+(ALT: you can also go to the wdio.conf.js file and replace `process.env.SAUCE_USERNAME` and `process.env.SAUCE_ACCESS_KEY` with your credentials. Just remember to change it back before pushing your changes.)
+
 >  In your terminal run `sudo nano ~/.bash_profile`  
 >  Add two variables to your bash_profile as follow:  
 `export SAUCE_USERNAME='<Your_Sauce_Username>'`  
