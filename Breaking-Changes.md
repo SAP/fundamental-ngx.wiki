@@ -2,7 +2,10 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 **Approval Flow Phase 3** PR [#5302](https://github.com/SAP/fundamental-ngx/pull/5302)
-- From now setting a due date in the node adding/editing dialog possible only if set `[checkDueDate]="true"` for the Approval Flow component. 
+- From now setting a due date in the node adding/editing dialog possible only if set `[checkDueDate]="true"` for the Approval Flow component.
+
+**DatetimeAdapter changes** PR [#5502](https://github.com/SAP/fundamental-ngx/pull/5502)
+Optional fromNow function was added to the DatetimeAdapter abstract class. Because there are no truly "optional" abstract functions, any adapter that implements the DatetimeAdapter will need to implement the fromNow function - however if the developer does not wish to use the fromNow function, in their custom adapter they can simply implement it as fromNow: undefined as I've done here for the default FdDatetimeAdapter
 
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
