@@ -7,6 +7,9 @@ The goal of this page is to document all the breaking changes that take place in
 **DatetimeAdapter changes** PR [#5502](https://github.com/SAP/fundamental-ngx/pull/5502)
 Optional fromNow function was added to the DatetimeAdapter abstract class. Because there are no truly "optional" abstract functions, any adapter that implements the DatetimeAdapter will need to implement the fromNow function - however if the developer does not wish to use the fromNow function, in their custom adapter they can simply implement it as fromNow: undefined as I've done here for the default FdDatetimeAdapter
 
+**QuickView** PR [#5493](https://github.com/SAP/fundamental-ngx/pull/5493)
+- Added `QuickViewGroupItemContentElementDirective` (`fd-quick-view-group-item-content-element`) needed for bind the corresponding label to the element (email, phone, link, etc.)
+
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
 - Removed CardFooter` component. To achieve a footer in Cards you can use the Bar component.
