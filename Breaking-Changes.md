@@ -10,6 +10,23 @@ Optional fromNow function was added to the DatetimeAdapter abstract class. Becau
 **QuickView** PR [#5493](https://github.com/SAP/fundamental-ngx/pull/5493)
 - Added `QuickViewGroupItemContentElementDirective` (`fd-quick-view-group-item-content-element`) needed for bind the corresponding label to the element (email, phone, link, etc.)
 
+**Core library with subpackages** PR [#5453](https://github.com/SAP/fundamental-ngx/pull/5453)
+- Libraries are built with nx instead of ng;
+- All main core modules are now built as separate sub-packages;
+- Recommended way of importing files from the core library now is following: 
+```typescript
+import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
+```
+- Structure of fundamental-ngx/core was refactored to allow splitting it into separate sub-packages;
+- CarouselModule now in the Carousel namespace instead of utils;
+- `AlertService, DialogService, NotificationService, MessageToastService, ThemesService` are removed from providers array in `FundamentalNgxCoreModule`;
+- Core documentation has been updated with the appropriate import paths;
+- TSPath has been updated to reflect all separate submodules paths;
+- root `tsconfig.json` has been renamed to tsconfig.base.json;
+- `tests` folder from `utils` has been moved to a separate sub-package;
+- each library contains own `tsconfig.json` file with `strict` mode **disabled**, and can be enabled on per-package basis;
+- `*.spec.ts` files are excluded from dependency graph calculation for nx;
+
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
 - Removed CardFooter` component. To achieve a footer in Cards you can use the Bar component.
