@@ -26,6 +26,7 @@ import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
 - `tests` folder from `utils` has been moved to a separate sub-package;
 - each library contains own `tsconfig.json` file with `strict` mode **disabled**, and can be enabled on per-package basis;
 - `*.spec.ts` files are excluded from dependency graph calculation for nx;
+- Now it is possible to launch module-specific unit tests by using `nx test core-[module-name]` command
 
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
