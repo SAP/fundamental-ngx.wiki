@@ -28,6 +28,10 @@ import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
 - `*.spec.ts` files are excluded from dependency graph calculation for nx;
 - Now it is possible to launch module-specific unit tests by using `nx test core-[module-name]` command
 
+**Avatar Group** PR [#5074](https://github.com/SAP/fundamental-ngx/pull/5074)
+- Added for `noPadding`, `noHorizontalScroll` and `noVerticalScroll` inputs for `AvatarGroupOverflowBodyDirective` (`fd-avatar-group-overflow-body`).
+- Added `AvatarGroupFocusableAvatarDirective` (`fd-avatar-group-focusable-avatar`) needed to bind styles for focusable Avatars.
+
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
 - Removed CardFooter` component. To achieve a footer in Cards you can use the Bar component.
