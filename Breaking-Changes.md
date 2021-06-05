@@ -31,6 +31,7 @@ import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
 **Avatar Group** PR [#5074](https://github.com/SAP/fundamental-ngx/pull/5074)
 - Added for `noPadding`, `noHorizontalScroll` and `noVerticalScroll` inputs for `AvatarGroupOverflowBodyDirective` (`fd-avatar-group-overflow-body`).
 - Added `AvatarGroupFocusableAvatarDirective` (`fd-avatar-group-focusable-avatar`) needed to bind styles for focusable Avatars.
+- Changes in markup
 
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
