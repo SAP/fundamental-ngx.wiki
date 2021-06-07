@@ -7,7 +7,7 @@ The goal of this page is to document all the breaking changes that take place in
 **DatetimeAdapter changes** PR [#5502](https://github.com/SAP/fundamental-ngx/pull/5502)
 Optional fromNow function was added to the DatetimeAdapter abstract class. Because there are no truly "optional" abstract functions, any adapter that implements the DatetimeAdapter will need to implement the fromNow function - however if the developer does not wish to use the fromNow function, in their custom adapter they can simply implement it as fromNow: undefined as I've done here for the default FdDatetimeAdapter
 
-**QuickView** PR [#5493](https://github.com/SAP/fundamental-ngx/pull/5493)
+**QuickView** (core) PR [#5493](https://github.com/SAP/fundamental-ngx/pull/5493)
 - Added `QuickViewGroupItemContentElementDirective` (`fd-quick-view-group-item-content-element`) needed for bind the corresponding label to the element (email, phone, link, etc.)
 
 **Core library with subpackages** PR [#5453](https://github.com/SAP/fundamental-ngx/pull/5453)
@@ -28,10 +28,39 @@ import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
 - `*.spec.ts` files are excluded from dependency graph calculation for nx;
 - Now it is possible to launch module-specific unit tests by using `nx test core-[module-name]` command
 
-**Avatar Group** PR [#5074](https://github.com/SAP/fundamental-ngx/pull/5074)
+**Avatar Group** (core) PR [#5074](https://github.com/SAP/fundamental-ngx/pull/5074)
 - Added for `noPadding`, `noHorizontalScroll` and `noVerticalScroll` inputs for `AvatarGroupOverflowBodyDirective` (`fd-avatar-group-overflow-body`).
+
+**Before**
+```
+<div fd-avatar-group-overflow-body> Content here </div>
+```
+**After**
+```
+<div fd-avatar-group-overflow-body [noPadding]="true" [noHorizontalScroll]="true" [noVerticalScroll]="false"> Content here </div>
+```
 - Added `AvatarGroupFocusableAvatarDirective` (`fd-avatar-group-focusable-avatar`) needed to bind styles for focusable Avatars.
-- Changes in markup
+
+**Before**
+```
+<fd-avatar [circle]="true" size="s" label="John Doe" tabindex="0"></fd-avatar>
+```
+**After**
+```
+<fd-avatar fd-avatar-group-focusable-avatar [circle]="true" size="s" label="John Doe"></fd-avatar>
+```
+
+- Expose Avatar's `title` and `role="img"` as part of Avatar Group.
+
+**Before**
+```
+<fd-avatar label="John Doe" [circle]="true" [border]="true" size="s"></fd-avatar>
+```
+**After**
+```
+<fd-avatar label="John Doe" title="John Doe" role="img" [circle]="true" [border]="true" size="s"></fd-avatar>
+```
+- Changes in markup and getting rid of examples styles.
 
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
