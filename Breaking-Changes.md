@@ -28,7 +28,7 @@ import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
 - `*.spec.ts` files are excluded from dependency graph calculation for nx;
 - Now it is possible to launch module-specific unit tests by using `nx test core-[module-name]` command
 
-**Avatar Group** (core) PR [#5074](https://github.com/SAP/fundamental-ngx/pull/5074)
+**Avatar Group** (core) PRs [#5074](https://github.com/SAP/fundamental-ngx/pull/5074), [#5628](https://github.com/SAP/fundamental-ngx/pull/5628)
 - Added for `noPadding`, `noHorizontalScroll` and `noVerticalScroll` inputs for `AvatarGroupOverflowBodyDirective` (`fd-avatar-group-overflow-body`).
 
 **Before**
@@ -61,6 +61,21 @@ import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
 <fd-avatar label="John Doe" title="John Doe" role="img" [circle]="true" [border]="true" size="s"></fd-avatar>
 ```
 - Changes in markup and getting rid of examples styles.
+- Added `AvatarGroupPopoverControlDirective` (`fd-avatar-group-popover-control`) needed to bind the corresponding CSS class and attributes to group type overflow popover control.
+
+**Before**
+```
+<fd-popover-control tabindex="0"
+                    (click)="handleControlClick($event, overflowPopover)"
+                    (keydown)="handleControlKeydown($event, overflowPopover)">
+```
+**After**
+```
+<fd-popover-control fd-avatar-group-popover-control
+                    [attr.aria-label]="'Has popup type dialog Conjoined avatars, 12 avatars displayed, 8 avatars hidden, activate for complete list'"
+                    (click)="handleControlClick($event, overflowPopover)"
+                    (keydown)="handleControlKeydown($event, overflowPopover)">
+```
 
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
