@@ -77,6 +77,41 @@ import {DialogModule, DialogService} from '@fundamental-ngx/core/dialog';
                     (keydown)="handleControlKeydown($event, overflowPopover)">
 ```
 
+**Handle invalid date inside date's components**  PR  [#5851](https://github.com/SAP/fundamental-ngx/pull/5851)
+
+**Changing in `FdDate` class invalid date handling:**
+
+**Before**:
+* You create instance of FdDate class and pass invalid date -> You are getting throwing error.
+
+**After**:  
+* You create instance of FdDate class and pass invalid date -> You are getting an invalid date instance.
+
+**Changing in `FdDate` class invalid date instance:**
+
+**Before:**
+*     Previously, this was not possible, since when creating an instance with an invalid date, we got an error.
+
+**After**:  
+* Similar behavior to the native Date class of js has been implemented. If we try to get the date string format from invalid instance of `FdDate`, we get the string `"Invalid Date"`. 
+* Attempting to invoke any method that must return a numeric format(`getYear()`, `getSeconds()`, ...etc) returns `NaN`
+
+**Changing in `DateTimePickerComponent` class:**
+
+**Before:**  
+*     You type in input invalid date format -> You are getting date instance with current date.
+
+**After**:  
+*     You type in input invalid date format -> You are getting an invalid date instance.
+
+**Changing in `DatePickerComponent` class:**
+
+**Before:**  
+*     You type in input invalid date format -> You are getting `null`
+
+**After**:  
+*     You type in input invalid date format -> You are getting an invalid date instance.
+
 ### [0.30.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.30.0-Breaking-Changes)
 **Card** PR [#5158](https://github.com/SAP/fundamental-ngx/pull/5158)
 - Removed CardFooter` component. To achieve a footer in Cards you can use the Bar component.
