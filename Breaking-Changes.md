@@ -2,6 +2,9 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
+**Multi-input(core) changes** PR [#5959](https://github.com/SAP/fundamental-ngx/pull/5959)
+* Multi-input component supports autocomplete functionality
+
 **DialogBase(core) changes** PR [#5924](https://github.com/SAP/fundamental-ngx/pull/5924)
 * DialogBase now needs rtlService argument in the constructor in order to correctly process rtl changes.
 * DialogBase also adds dir="rtl" to the component if rtl mode is enabled.
