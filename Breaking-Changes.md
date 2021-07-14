@@ -2,6 +2,9 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
+**Fundamental-ngx/core changes** PR [#5980](https://github.com/SAP/fundamental-ngx/pull/5980)
+* Remove Hammerjs from dependencies and refactor carousel component
+
 **Multi-input(core) changes** PR [#5959](https://github.com/SAP/fundamental-ngx/pull/5959)
 * Multi-input component supports autocomplete functionality
 
