@@ -3,7 +3,7 @@ The goal of this page is to document all the breaking changes that take place in
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
 **Status Indicator(core).[#6032](https://github.com/SAP/fundamental-ngx/pull/6032)**
-- Removed [hasLabel] property to as it was unnecessary.
+- Removed [hasLabel] property as it was unnecessary.
 
 **Before**
 ```
