@@ -2,6 +2,58 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
+**Status Indicator(core).[#6032](https://github.com/SAP/fundamental-ngx/pull/6032)**
+- Removed [hasLabel] property to as it was unnecessary.
+
+**Before**
+```
+<fd-status-indicator
+    id="status_icon_9"
+    status="negative"
+    size="lg"
+    fillPercentage="35"
+    [clickable]="false"
+    ariaLabel="Euro Status Indicator With Negative Filling"
+    ariaRoledescription="Status Indicator"
+    role="progressbar"
+    ariaValuetext="35%"
+    focusable="true"
+    title="35% with small size"
+    labelPosition="top"
+    [hasLabel]="true"
+    statusLabel="35%"
+    labelSize="lg"
+    [path]="euroImage"
+    viewBox="0 0 26 25"
+>
+</fd-status-indicator>
+```
+
+**After**
+```
+<fd-status-indicator
+    id="status_icon_9"
+    status="negative"
+    size="lg"
+    fillPercentage="35"
+    [clickable]="false"
+    ariaLabel="Euro Status Indicator With Negative Filling"
+    ariaRoledescription="Status Indicator"
+    role="progressbar"
+    ariaValuetext="35%"
+    focusable="true"
+    title="35% with small size"
+    labelPosition="top"
+    statusLabel="35%"
+    labelSize="lg"
+    [path]="euroImage"
+    viewBox="0 0 26 25"
+>
+</fd-status-indicator>
+```
+
+
+
 **Fundamental-ngx/core changes** PR [#5980](https://github.com/SAP/fundamental-ngx/pull/5980)
 * Remove Hammerjs from dependencies and refactor carousel component
 
