@@ -1,6 +1,37 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
 
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
+**List Component(platform).[#6010](https://github.com/SAP/fundamental-ngx/pull/6010)**
+- Removed [noSeperator] property as it was not necessary, as we have [noBorder] property which has same functionality.
+
+**Before**
+```
+<fdp-list [noSeperator]="true">
+    <fdp-standard-list-item title="Title1">
+    </fdp-standard-list-item>
+    <fdp-standard-list-item title="Title2">
+    </fdp-standard-list-item>
+    <fdp-standard-list-item title="Title3">
+    </fdp-standard-list-item>
+    <fdp-standard-list-item title="Title4">
+    </fdp-standard-list-item>
+</fdp-list>
+```
+
+**After**
+```
+<fdp-list [noBorder]="true">
+    <fdp-standard-list-item title="Title1">
+    </fdp-standard-list-item>
+    <fdp-standard-list-item title="Title2">
+    </fdp-standard-list-item>
+    <fdp-standard-list-item title="Title3">
+    </fdp-standard-list-item>
+    <fdp-standard-list-item title="Title4">
+    </fdp-standard-list-item>
+</fdp-list>
+```
+
 
 **Status Indicator(core).[#6032](https://github.com/SAP/fundamental-ngx/pull/6032)**
 - Removed [hasLabel] property as it was unnecessary.
