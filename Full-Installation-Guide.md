@@ -50,6 +50,11 @@ It is applicable for an existing Angular application. In case you want to create
     }
     ```
 
+    Also, install fundamental-styles library:
+    ```
+    npm install --save fundamental-styles
+    ```
+
     In the `styles` array of the `angular.json` file add:
     ```
     "node_modules/fundamental-styles/dist/icon.css",
@@ -60,7 +65,6 @@ It is applicable for an existing Angular application. In case you want to create
     **For fundamental-ngx with version 0.12.\* or higher**
 
     ```
-    "node_modules/fundamental-styles/dist/fonts.css",
     "node_modules/fundamental-styles/dist/icon.css",
     ```
 
