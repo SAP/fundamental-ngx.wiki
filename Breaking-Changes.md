@@ -2,41 +2,6 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
-**Wizard generator(platform).[#6162](https://github.com/SAP/fundamental-ngx/pull/6162)**
-- Renamed wizard title property
-
-***Before***
-```typescript
-this._wizardDialogService.open({
-    width: '100%',
-    height: '100%',
-    verticalPadding: false,
-    data: {
-        items: this.stepItems,
-        appendToWizard: false,
-        addSummary: false,
-        responsivePaddings: true,
-        title: this.wizardTitle
-    }
-})
-```
-
-***After***
-
-```typescript
-this._wizardDialogService.open({
-    width: '100%',
-    height: '100%',
-    verticalPadding: false,
-    data: {
-        items: this.stepItems,
-        appendToWizard: false,
-        addSummary: false,
-        responsivePaddings: true,
-        wizardTitle: this.wizardTitle
-    }
-})
-```
 
 **List Component(platform).[#6010](https://github.com/SAP/fundamental-ngx/pull/6010)**
 - Removed [noSeperator] property as it was not necessary, as we have [noBorder] property which has same functionality.
