@@ -2,6 +2,10 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
+**Wizard generator(platform). [#6244](https://github.com/SAP/fundamental-ngx/pull/6244)
+- Removed [addSummary] input property.
+- Added [displaySummaryStep] input property.
+- In order to add summary steps, users will need to specify it directly in steps array for wizard generator
 
 **List Component(platform).[#6010](https://github.com/SAP/fundamental-ngx/pull/6010)**
 - Removed [noSeperator] property as it was not necessary, as we have [noBorder] property which has same functionality.
