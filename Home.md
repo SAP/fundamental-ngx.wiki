@@ -3,6 +3,10 @@
 
 ## [Angular Version Support](https://github.com/SAP/fundamental-ngx/wiki/Angular-Versions-Support)
 
+## Supported Browsers
+
+Check our [Browser Support Wiki](https://github.com/SAP/fundamental-ngx/wiki/Browser-Support)
+
 ## Package name
 Starting version `0.10.1` [`fundamental-ngx`](https://www.npmjs.com/package/fundamental-ngx) is supporting 2 npm packages - `core` and `platform`.
 - core (npm package name: [`@fundamental-ngx/core`](https://www.npmjs.com/package/@fundamental-ngx/core)) is the new name of the previous package `fundamental-ngx`
