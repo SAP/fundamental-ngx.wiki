@@ -1,6 +1,5 @@
 
-## Breaking Changes
-* Breaking Changes [overview](https://github.com/SAP/fundamental-ngx/wiki/Breaking-Changes)
+## [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/Breaking-Changes)
 
 ## [Angular Version Support](https://github.com/SAP/fundamental-ngx/wiki/Angular-Versions-Support)
 
