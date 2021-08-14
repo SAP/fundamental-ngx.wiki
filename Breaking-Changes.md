@@ -1,6 +1,7 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
+### [WIP] [0.32.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.32.0-Breaking-Changes)
 
-### [WIP] [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
+### [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
 **Wizard generator(platform). [#6244](https://github.com/SAP/fundamental-ngx/pull/6244)
 - Removed [addSummary] input property.
