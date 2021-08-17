@@ -30,6 +30,29 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.32.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.32.0-Breaking-Changes)
 
+**Table(platform), [#6357](https://github.com/SAP/fundamental-ngx/pull/6357)**
+- `[navigationButton]` input property removed from the `fdp-table`, `setNavigatableRowState`, `setRowNavigationIndicator`, `setRowNavigationTarget` methods removed from the `TableComponent`. Use `[rowNavigatable]` of the `fdp-table` and listen for `(rowNavigate)` event. See more in the documentation.
+
+**Before**
+```
+// HTML 
+<fdp-table [navigationButton]="true"></fdp-table>
+
+// TS 
+...
+this.table.setNavigatableRowState(0, true);
+
+this.table.setRowNavigationIndicator(0, true);;
+
+this.table.setRowNavigationTarget(0, '/platform/home');
+...
+```
+
+**After**
+```
+<fdp-table [rowNavigatable]="true" (rowNavigate)="onRowNavigate($event)"></fdp-table>
+```
+
 **Table(core), [#6357](https://github.com/SAP/fundamental-ngx/pull/6357)**
 - `[navigatable]` input property removed from the `fd-table-row`. `[activable]`, `[hoverable]` input properties should be used for representing navigatable (interactable) row and now can be used without setting `[navigatable]`.
 
