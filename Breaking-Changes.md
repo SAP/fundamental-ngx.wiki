@@ -30,6 +30,23 @@ The goal of this page is to document all the breaking changes that take place in
 
 ### [WIP] [0.32.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.32.0-Breaking-Changes)
 
+**Table(core), [#6357](https://github.com/SAP/fundamental-ngx/pull/6357)**
+- `[navigatable]` input property removed from the `fd-table-row`. `[activable]`, `[hoverable]` input properties should be used for representing navigatable (interactable) row and now can be used without setting `[navigatable]`.
+
+**Before**
+```
+<tr fd-table-row [navigatable]="true" [activable]="true" [hoverable]="true">
+  <i fd-table-icon [glyph]="isRtl ? 'slim-arrow-left' : 'slim-arrow-right'" [navigation]="true"></i>
+</tr>
+```
+
+**After**
+```
+<tr fd-table-row [activable]="true" [hoverable]="true">
+  <i fd-table-icon [glyph]="isRtl ? 'slim-arrow-left' : 'slim-arrow-right'" [navigation]="true"></i>
+</tr>
+```
+
 ### [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
 **Wizard generator(platform). [#6244](https://github.com/SAP/fundamental-ngx/pull/6244)
