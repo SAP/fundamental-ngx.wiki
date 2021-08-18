@@ -2,14 +2,17 @@ The motivation behind this wiki is to advice what steps need to be done in order
 
 It is applicable for an existing Angular application. In case you want to create a new application from scratch you can use [@angular/cli](https://cli.angular.io/).
 
+# Install fundamental-ngx/core
+
 1. **Installing with angular-cli**
 
     ```
     ng add @fundamental-ngx/core
-    //For versions prior to 0.10 use fundamental-ngx (ng add fundamental-ngx)
+    // For versions prior to 0.10 use fundamental-ngx (ng add fundamental-ngx)
+    // Currently intended for npm versions lower than 7.x.x
     ```
 
-2. **Installing without angular-cli.**
+2. **Installing without angular-cli**
 
     ```
     npm install --save @fundamental-ngx/core
@@ -19,7 +22,7 @@ It is applicable for an existing Angular application. In case you want to create
 
     **For fundamental-ngx version 0.16.\* or higher - The fonts and the icons must be added to your project separately.Fonts and icons can be found at [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content).**
     ```
-    Add the following to your css:
+    Add the following to your css (e.g. styles.scss):
 
     @font-face {
      font-family: '72';
@@ -48,30 +51,26 @@ It is applicable for an existing Angular application. In case you want to create
      font-weight: normal;
      font-style: normal;
     }
+
+    @font-face {
+     font-family: 'BusinessSuiteInAppSymbols';
+     src: url('~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/BusinessSuiteInAppSymbols.woff') format('woff');
+     font-weight: normal;
+     font-style: normal;
+    }
+
+    @font-face {
+     font-family: 'SAP-icons-TNT';
+     src: url('~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/SAP-icons-TNT.woff') format('woff');
+     font-weight: normal;
+     font-style: normal;
+    }
     ```
 
-    Also, install fundamental-styles library:
+    **In the `styles` array of the `angular.json` file add:**
     ```
-    npm install --save fundamental-styles
-    ```
-
-    In the `styles` array of the `angular.json` file add:
-    ```
-    "node_modules/fundamental-styles/dist/icon.css",
-    ```
-
-    **For fundamental-ngx up to version 0.16.\* - Include the font and icons files from Fundamental Library Styles CSS in the `styles` array of the `angular.json` file.**
-
-    **For fundamental-ngx with version 0.12.\* or higher**
-
-    ```
-    "node_modules/fundamental-styles/dist/icon.css",
-    ```
-
-    **For ngx with version lower than 0.12.0**
-
-    ```
-    "node_modules/fundamental-styles/dist/fundamental-styles.min.css"
+    "node_modules/fundamental-styles/dist/icon.css"
+    // For ngx with version lower than 0.12.0, add "node_modules/fundamental-styles/dist/fundamental-styles.min.css"
     ```
 
     **Configure your animations.**
@@ -82,7 +81,7 @@ It is applicable for an existing Angular application. In case you want to create
     npm install @angular/animations
     ```
     
-    Once the above package is installed, import `BrowserAnimationsModule` to enable the animations:
+    Once the above package is installed, open `app.module.ts` and import `BrowserAnimationsModule` to enable the animations:
     
     ```typescript
     import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
