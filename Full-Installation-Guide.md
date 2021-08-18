@@ -138,3 +138,71 @@ It is applicable for an existing Angular application. In case you want to create
     <fd-checkbox label="Fundamental Ngx Checkbox"></fd-checkbox>
     ```
    For more sample codes, please check out [@Fundamental-NGX/Core](https://sap.github.io/fundamental-ngx/#/core/home). E.g. [Moment Datetime Adapter](https://sap.github.io/fundamental-ngx/#/core/moment-datetime-adapter).
+
+
+# Install fundamental-ngx/platform
+
+1. **Installing with angular-cli**
+
+    ```
+    ng add @fundamental-ngx/platform
+    // For versions prior to 0.10 use fundamental-ngx (ng add fundamental-ngx)
+    // Currently intended for npm versions lower than 7.x.x
+    ```
+    
+2. **Installing without angular-cli**
+
+    ```
+    npm install --save @fundamental-ngx/platform
+    // For versions prior to 0.10 use fundamental-ngx:
+    // (npm install --save fundamental-ngx)
+    ```
+    
+3. **Installing dependent library**
+
+    Install @fundamental-ngx/core according to the steps above.  
+
+4. **Import the modules you want to use.**
+    
+    To add the entire library, add the following import to your main application module.
+
+    ```javascript
+
+    import { FundamentalNgxPlatformModule } from '@fundamental-ngx/platform';
+
+    @NgModule({
+        ...
+        imports: [FundamentalNgxPlatformModule],
+    })
+    export class DemoModule { }
+    ```
+
+    To include an individual Angular Fundamental component in your application, you only need to import the relevant module.
+
+    For example, to use Link, add the following import to your main application module.
+
+    ```javascript
+    import { PlatformLinkModule } from '@fundamental-ngx/platform';
+    ```
+
+    Note: Be careful while importing the entire `FundamentalNgxPlatformModule` as it loads all modules; we recommend to only import relevant modules as needed.
+
+    For models prior to 0.11.1 use `fundamental-ngx`
+
+    ```javascript
+    import { PlatformLinkModule } from '@fundamental-ngx/platform';
+
+    @NgModule({
+        ...
+        imports: [PlatformLinkModule],
+    })
+    export class DemoModule { }
+    ```
+    
+5. **Add the component to your HTML**
+    
+    ```html 
+    <fdp-link [href]="'http://www.google.com'" [title]="'Extra info as tooltip text and aria-label'">
+        Standard Link
+    </fdp-link>
+    ```
