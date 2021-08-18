@@ -137,3 +137,4 @@ It is applicable for an existing Angular application. In case you want to create
     ```html
     <fd-checkbox label="Fundamental Ngx Checkbox"></fd-checkbox>
     ```
+   For more sample codes, please check out [@Fundamental-NGX/Core](https://sap.github.io/fundamental-ngx/#/core/home). E.g. [Moment Datetime Adapter](https://sap.github.io/fundamental-ngx/#/core/moment-datetime-adapter).
