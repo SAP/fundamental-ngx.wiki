@@ -70,6 +70,23 @@ this.table.setRowNavigationTarget(0, '/platform/home');
 </tr>
 ```
 
+**Split Platform into libraries [#6390](https://github.com/SAP/fundamental-ngx/pull/6390)**
+
+- Libraries are built with nx instead of ng;
+- All main platform modules are now built as separate sub-packages;
+- Recommended way of importing files from the platform library now is following:
+```typescript
+import { PlatformButtonModule } from '@fundamental-ngx/platform/button';
+```
+- Structure of fundamental-ngx/platform was refactored to allow splitting it into separate sub-packages;
+- Platform documentation has been updated with the appropriate import paths;
+- TSPath has been updated to reflect all separate submodules paths;
+- root tsconfig.json has been renamed to tsconfig.base.json;
+- folders from utils has been moved to a separate shared sub-package;
+- each library contains own tsconfig.json file with strict mode disabled, and can be enabled on per-package basis;
+- Now it is possible to launch module-specific unit tests by using `nx test platform-[module-name]` command
+
+
 ### [0.31.0 Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.31.0-Breaking-Changes)
 
 **Wizard generator(platform). [#6244](https://github.com/SAP/fundamental-ngx/pull/6244)
