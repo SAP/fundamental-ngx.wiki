@@ -5,7 +5,7 @@ Every testing tour consists of two elements:
 
 If a team decides to incorporate the testing tour terminology into their team team knowledge, they suddenly have a powerful tool which allows them to talk about tests approaches and test strategies in a very effective and efficient way. Since the tour descriptions are not bound to any product type, technology or development process they even facilitate cross team communication. However, this works only if everybody fully understands each testing tour and which test approach and focus it represents. All tours are described in detail in James Whittakers book "Exploratory Software Tours". But most teams do not have the time to go through the book so I decided to provide this little cheatsheet which describes the core idea of each tour and gives a simple example. Be aware that tours are not designed for manual testing only, on the contrary, they offer great inspiration for developers who are writing automated tests of any scale, as well.
 
-1) Landmark Tour
+## 1) Landmark Tour
 
 Idea: Pick the most important features of your application and execute them in different orders. The landmark tour is not meant to be just testing the main functionality. This can and should be done by automated test. What an automated test cannot do is to put many features into all possible sequence orders. The goal of the landmark tour is thereby to test that the main features of an application work together in different orders.
 
