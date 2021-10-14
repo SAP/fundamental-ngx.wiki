@@ -206,3 +206,21 @@ It is applicable for an existing Angular application. In case you want to create
         Standard Link
     </fdp-link>
     ```
+
+## <a name="jest"></a>Using Jest in the host application
+
+If you're using Jest with [`jest-preset-angular`](https://www.npmjs.com/package/jest-preset-angular) you may see the following errors:
+
+```bash
+Unexpected value 'FundamentalNgxCoreModule' imported by the module 'DynamicTestModule'. Please add an @NgModule annotation.
+```
+
+This is happens because we publish library compiled with Template Engine (not Ivy) and NGCC doesn't compile it correctly because of settings in the preset.
+
+To fix such errors please add this to your `package.json` and reinstall npm packages.
+
+```json
+"postinstall-ivy": "ngcc --properties es2015 browser module main --first-only --create-ivy-entry-points",
+"postinstall-ivy-umd": "ngcc --properties main --create-ivy-entry-points",
+"postinstall": "npm run postinstall-ivy && npm run postinstall-ivy-umd"
+```
