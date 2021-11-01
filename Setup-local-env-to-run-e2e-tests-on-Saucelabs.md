@@ -17,5 +17,4 @@ Note: You can find your Saucelabs credentials by login to the Saucelabs by SAP [
 3. Copy your User Name and Access Key
 This User Name and Access Key which need to be used as SAUCE_USERNAME and SAUCE_ACCESS_KEY accordingly.
 
-Now you’re all set: 
-To run the tests use `npm run e2e:ci` command. It will serve the application and execute all the e2e tests on the saucelabs against your local env. 
+Now you’re all set.
