@@ -33,6 +33,7 @@ Preconditions: setup Saucelabs according to instructions [here](https://github.c
 3. Change the config to meet your debugging needs (specify component, browser/OS)
 	- for a core test: change specs to your needed test suite `specs: [  './e2e/wdio/<platform/core>/**/<failing-spec-name>.e2e-spec.ts', ]`
         - for a platform test: comment out all not needed test suites under the platform test suites
+        - uncomment the baseUrl and change as needed (line 235)
 4. Run the test through Saucelabs 
 	- start app: `ng serve --disable-host-check --ssl --no-watch --aot --prod`
 	- run tests: 
