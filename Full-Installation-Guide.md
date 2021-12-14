@@ -15,15 +15,16 @@ It is applicable for an existing Angular application. In case you want to create
 2. **Installing without angular-cli**
 
     ```
-    npm install --save @fundamental-ngx/core
+    npm install @fundamental-ngx/core
     // For versions prior to 0.10 use fundamental-ngx:
-    // (npm install --save fundamental-ngx)
+    // (npm install fundamental-ngx)
     ```
 
-    **For fundamental-ngx version 0.16.\* or higher - The fonts and the icons must be added to your project separately.Fonts and icons can be found at [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content).**
-    ```
-    Add the following to your css (e.g. styles.scss):
+    **For fundamental-ngx version 0.16.\* or higher: The fonts and the icons must be added to your project separately. Fonts and icons can be found at [@sap-theming/theming-base-content](https://github.com/SAP/theming-base-content).**
 
+    * Add the following to your root styles file (e.g. styles.scss):
+
+    ```
     @font-face {
      font-family: '72';
      src: url('~@sap-theming/theming-base-content/content/Base/baseLib/baseTheme/fonts/72-Regular-full.woff') format('woff');
@@ -67,7 +68,8 @@ It is applicable for an existing Angular application. In case you want to create
     }
     ```
 
-    **In the `styles` array of the `angular.json` file add:**
+    * Add to the `styles` array of the `angular.json` file:
+
     ```
     "node_modules/fundamental-styles/dist/icon.css"
     // For ngx with version lower than 0.12.0, add "node_modules/fundamental-styles/dist/fundamental-styles.min.css"
@@ -120,9 +122,9 @@ It is applicable for an existing Angular application. In case you want to create
     For example, to use Checkboxes, add the following import to your main application module.
 
     ```javascript
-    import { CheckboxModule } from '@fundamental-ngx/core';
+    import { CheckboxModule } from '@fundamental-ngx/core/checkbox';
 
-    //For versions prior to 0.10 use fundamental-ngx package
+    // For versions prior to 0.10 use fundamental-ngx package
 
     
     @NgModule({
@@ -137,7 +139,8 @@ It is applicable for an existing Angular application. In case you want to create
     ```html
     <fd-checkbox label="Fundamental Ngx Checkbox"></fd-checkbox>
     ```
-   For more sample codes, please check out [@Fundamental-NGX/Core](https://sap.github.io/fundamental-ngx/#/core/home). E.g. [Moment Datetime Adapter](https://sap.github.io/fundamental-ngx/#/core/moment-datetime-adapter).
+   
+    For more sample codes, please check out [@Fundamental-NGX/Core](https://sap.github.io/fundamental-ngx/#/core/home). E.g. [Moment Datetime Adapter](https://sap.github.io/fundamental-ngx/#/core/moment-datetime-adapter).
 
 
 # Install fundamental-ngx/platform
@@ -153,14 +156,14 @@ It is applicable for an existing Angular application. In case you want to create
 2. **Installing without angular-cli**
 
     ```
-    npm install --save @fundamental-ngx/platform
+    npm install @fundamental-ngx/platform
     // For versions prior to 0.10 use fundamental-ngx:
-    // (npm install --save fundamental-ngx)
+    // (npm install fundamental-ngx)
     ```
     
 3. **Installing dependent library**
 
-    Install @fundamental-ngx/core according to the steps above.  
+    Install `@fundamental-ngx/core` according to the steps above.  
 
 4. **Import the modules you want to use.**
     
@@ -169,6 +172,7 @@ It is applicable for an existing Angular application. In case you want to create
     ```javascript
 
     import { FundamentalNgxPlatformModule } from '@fundamental-ngx/platform';
+    // For versions prior to 0.11.1 use fundamental-ngx package
 
     @NgModule({
         ...
@@ -182,22 +186,10 @@ It is applicable for an existing Angular application. In case you want to create
     For example, to use Link, add the following import to your main application module.
 
     ```javascript
-    import { PlatformLinkModule } from '@fundamental-ngx/platform';
+    import { PlatformLinkModule } from '@fundamental-ngx/platform/link';
     ```
 
     Note: Be careful while importing the entire `FundamentalNgxPlatformModule` as it loads all modules; we recommend to only import relevant modules as needed.
-
-    For models prior to 0.11.1 use `fundamental-ngx`
-
-    ```javascript
-    import { PlatformLinkModule } from '@fundamental-ngx/platform';
-
-    @NgModule({
-        ...
-        imports: [PlatformLinkModule],
-    })
-    export class DemoModule { }
-    ```
     
 5. **Add the component to your HTML**
     
@@ -207,7 +199,7 @@ It is applicable for an existing Angular application. In case you want to create
     </fdp-link>
     ```
 
-## <a name="jest"></a>Using Jest in the host application
+## <a name="jest"></a>Using Jest in the host application (Angular 12 and below)
 
 If you're using Jest with [`jest-preset-angular`](https://www.npmjs.com/package/jest-preset-angular) you may see the following errors:
 
@@ -224,3 +216,5 @@ To fix such errors please add this to your `package.json` and reinstall npm pack
 "postinstall-ivy-umd": "ngcc --properties main --create-ivy-entry-points",
 "postinstall": "npm run postinstall-ivy && npm run postinstall-ivy-umd"
 ```
+
+**You should be able to use jest without these scripts if you're using `0.33.0-rc.213` version of the library or above that are built with Angular 13!**
