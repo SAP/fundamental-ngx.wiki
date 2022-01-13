@@ -161,9 +161,17 @@ It is applicable for an existing Angular application. In case you want to create
     // (npm install fundamental-ngx)
     ```
     
-3. **Installing dependent library**
+3. **Installing core dependent library**
 
     Install `@fundamental-ngx/core` according to the steps above.  
+
+5. **Installing `lodash-es` library**
+
+   `npm i lodash-es`
+   
+   Using yarn?
+   
+   `yarn add lodash-es`
 
 4. **Import the modules you want to use.**
     
@@ -199,8 +207,9 @@ It is applicable for an existing Angular application. In case you want to create
     </fdp-link>
     ```
 
-## <a name="jest"></a>Using Jest in the host application (Angular 12 and below)
+## <a name="jest"></a>Using Jest for running unit tests in the host application
 
+### Angular 12 and below
 If you're using Jest with [`jest-preset-angular`](https://www.npmjs.com/package/jest-preset-angular) you may see the following errors:
 
 ```bash
@@ -217,4 +226,21 @@ To fix such errors please add this to your `package.json` and reinstall npm pack
 "postinstall": "npm run postinstall-ivy && npm run postinstall-ivy-umd"
 ```
 
-**You should be able to use jest without these scripts if you're using `0.33.0-rc.213` version of the library or above that are built with Angular 13!**
+### Angular 13 and above
+
+If you're using Jest for running tests in the host application some additional steps needed to be done due to the Jest issues with importing ES modules.
+
+1. Install `lodash` package as the development dependency.
+   `npm i -D lodash`
+   Using yarn?
+   `yarn add -D lodash`
+   Don't worry, as we're installing package as the development dependency it won't increase build size.
+
+2. Adjust Jest config (`jest.config.js`) by adding these lines:
+   ```
+   moduleNameMapper: {
+     "^lodash-es$": "lodash"
+   },
+   ```
+
+That's it. In case of any issues please raise the issue in the github repository.
