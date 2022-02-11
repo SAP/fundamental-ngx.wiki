@@ -40,6 +40,10 @@ Example: List items.
 </ng-container>
 <!-- We can insert any additional html markup here -->
 
+/* parent ts */
+
+@ContentChildren(ParentItemDirective) parentItems;
+
 /* child ts */
 
 // However we cannot rely on the interfaces & inject tokens here. Because if we provide certain inject koken on the child component it won't be visible here.
