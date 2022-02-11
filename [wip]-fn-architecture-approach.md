@@ -1,35 +1,40 @@
 ## Avoid of using **attribute** directives.
 
-Why: With this kind of directives you cannot manage html markup in case of any needs.
+_Why_: With this kind of directives you cannot manage html markup in case of any needs.
 
-## Use components where it's supposed to have only one element of certain type.
+## Use components where it's supposed to have only one component of certain type.
 
-Why: You can manage html markup.
+_Why_: You can manage html markup.
 
-Example: Parent (root) components, components present only once in parent components (e.g. headers, footers, etc).
+_Example_: Parent (root) components, components present only once in parent components (e.g. headers, footers, etc).
 
-**Note**: Decide to use element or tag selector accordingly to the rules: https://angular.io/guide/accessibility#augmenting-native-elements
+**Note**: Decide whether to use element or tag selector accordingly to the rules: https://angular.io/guide/accessibility#augmenting-native-elements
 
-## Use structure directives where it's supposed to have multiple elements of the same type.
+## Use structure directives where it's supposed to have multiple components of the same type.
 
-**To Do**
+_Why_: With structural directives you can take `TemplateRef` and render it where you want in the parent's html. Or even wrap every child in additional html markup.
 
-* [ ] Typings for the structural directives context
-
-Why: With structural directives you can take `TemplateRef` and render it where you want in the parent's html. Or even wrap every child in additional html markup.
-
-Example: List items.
+_Example_: List items, repeatable used components.
 
 
 ```
 /* root html */
 
-<parent>
+<!-- I'm independent -->
+<button></button>
+
+<!-- Parent component -->
+<button-list>
+    <!-- Child component is the the independent component by itself -->
+    <button *parentItem></button>
     <!-- Child component is the independent component by itself -->
-    <child *parentItem></child>
-    <!-- Child component is the independent component by itself -->
-    <child *parentItem></child>
-</parent>
+    <button *parentItem></button>
+</button-list>
+
+<!-- 
+     In case where child component is dependent from parent there no need to make it available,
+     user can provide any element with directive on it, like <ng-container *parentItem...
+-->
 
 /* parent html */
 
@@ -37,12 +42,10 @@ Example: List items.
 <ng-container *ngFor="let item of parentItems>
     <!-- We can insert any additional html markup here -->
     <ng-container [ngTemplateOutlet]="item"></ng-container>
-    <!-- We can insert any additional html markup here -->
 
     <!-- We also can get any property of child component -->
     {{ item.component.property }}
 </ng-container>
-<!-- We can insert any additional html markup here -->
 
 /* parent ts */
 
@@ -50,6 +53,11 @@ Example: List items.
 
 /* parentItem ts */
 
-// However we cannot rely on the interfaces & inject tokens here. Because if we provide certain inject koken on the child component it won't be visible here.
+// However we cannot rely on the interfaces & inject tokens here.
+// Because if we provide certain inject token on the child component it won't be visible for the structural directive.
 constuctor(@Inject(ChildComponent) public component: ChildComponent) {}
 ```
+
+### To Do
+
+* [ ] Typings for the structural directives variables (context). See Material Table as the reference.
