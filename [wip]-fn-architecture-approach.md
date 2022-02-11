@@ -12,6 +12,10 @@ Example: Parent (root) components, components present only once in parent compon
 
 ## Use structure directives where it's supposed to have multiple elements of the same type.
 
+**To Do**
+
+* [ ] Typings for the structural directives context
+
 Why: With structural directives you can take `TemplateRef` and render it where you want in the parent's html. Or even wrap every child in additional html markup.
 
 Example: List items.
