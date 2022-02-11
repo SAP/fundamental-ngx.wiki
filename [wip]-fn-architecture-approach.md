@@ -32,8 +32,8 @@ _Example_: List items, repeatable used components.
 </button-list>
 
 <!-- 
-     In case where child component is dependent from parent there no need to make it available,
-     user can provide any element with directive on it, like <ng-container *parentItem...
+     In case where child component is only for displaying some content,
+     user can provide any element/container with directive on it, like <ng-container *parentItem...
 -->
 
 /* parent html */
