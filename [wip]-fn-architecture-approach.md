@@ -44,7 +44,7 @@ Example: List items.
 
 @ContentChildren(ParentItemDirective) parentItems;
 
-/* child ts */
+/* parentItem ts */
 
 // However we cannot rely on the interfaces & inject tokens here. Because if we provide certain inject koken on the child component it won't be visible here.
 constuctor(@Inject(ChildComponent) public component: ChildComponent) {}
