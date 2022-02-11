@@ -1,0 +1,1 @@
+Best Practices for implementing components in Fiori Next
