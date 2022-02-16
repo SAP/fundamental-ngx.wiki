@@ -51,4 +51,4 @@ Always use `camelCase` and prefix them with `fn`. If you have some atomic direct
 ### Inputs and outputs - TBD
 
 ### Structural directives
-Use structural directives to get the template of child items to render it inside the parent component when DataSource approach is applied to the parent component. Don't forget to rely on the [Lightweight Injection Tokens](https://angular.io/guide/lightweight-injection-tokens) instead of direct references.
+Use structural directives to get the template of child items to render it inside the parent component when DataSource approach is applied to the parent component. Here is the [reference](https://angular.io/guide/content-projection#projecting-content-in-more-complex-environments) how to do it. Don't forget to rely on the [Lightweight Injection Tokens](https://angular.io/guide/lightweight-injection-tokens) instead of direct references.
