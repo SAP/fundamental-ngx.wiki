@@ -17,8 +17,8 @@ If you have to react on one or two input changes, go ahead and use `@Input` with
 ### Generic components, directives, services, functions and etc.
 For example if you have select component, which has to receive list of items. Consider writing class with generic type. If class is called `MySelectComponent`, write `MySelectComponent<ValueType>`. Then in `@Input` and `@Output` properties you can use that type as needed. That will help a lot to the end users with autogenerations and generally ensure more type-safed environment.
 
-### DataSource vs ng-content + ngFor
-Strictly decide before the implementation whether component should use ng-content (probably with select) for its children or use DataSource + structural directives approach. There won't be a chance to change it after. Go with DataSource if sorting, filtering or searching should be provided for the children, otherwise go with ng-content approach.
+### Data source vs ng-content
+Strictly decide before the implementation whether component should use ng-content (probably with select) for its children or use data source approach (when array/etc of items passed as @Input). There won't be a chance to change it after. Go with data source if sorting, filtering or searching should be provided for the children, otherwise go with ng-content approach.
 
 ## Components
 
@@ -43,6 +43,11 @@ If your component has many `@HostBinding`s, then move them to `host` metadata, s
 ### Change detection
 **Prefer** change detection OnPush over Default. Prefer `markForCheck()` if your logic does not require immediate feedback.
 
+### Content Projection
+Go with the ng-content if the slot you're passing definitely won't need any context and parent component doesn't need to know if that slot is passed, otherwise use structural directives approach. There may be a cases when the slot should be wrapped in some html in the parent's template and if the slot won't be passed there will be an empty divs. 
+
+### CSS Classes applying - TBD
+
 ## Directives
 
 ### Selector
@@ -51,4 +56,6 @@ Always use `camelCase` and prefix them with `fn`. If you have some atomic direct
 ### Inputs and outputs - TBD
 
 ### Structural directives
-Use structural directives to get the template of child items to render it inside the parent component when DataSource approach is applied to the parent component. Here is the [reference](https://angular.io/guide/content-projection#projecting-content-in-more-complex-environments) how to do it. Don't forget to rely on the [Lightweight Injection Tokens](https://angular.io/guide/lightweight-injection-tokens) instead of direct references.
+Use structural directives to get the template of child items to render it inside the parent component when the context matters (i.e. variables used in the template) or you need ensure if the template is provided. Here is the [reference](https://angular.io/guide/content-projection#projecting-content-in-more-complex-environments) how to do it. Don't forget to rely on the [Lightweight Injection Tokens](https://angular.io/guide/lightweight-injection-tokens) instead of direct references.
+
+## Unit Tests - TBD
