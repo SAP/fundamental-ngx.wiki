@@ -18,7 +18,7 @@ If you have to react on one or two input changes, go ahead and use `@Input` with
 For example if you have select component, which has to receive list of items. Consider writing class with generic type. If class is called `MySelectComponent`, write `MySelectComponent<ValueType>`. Then in `@Input` and `@Output` properties you can use that type as needed. That will help a lot to the end users with autogenerations and generally ensure more type-safed environment.
 
 ### DataSource vs ng-content + ngFor
-Strictly decide whether component should provide ng-content for its children or use DataSource + structural directive approach before implementation. There won't be a case to change it after. Go with DataSource if sorting, filtering or searching should be provided for the children, otherwise go with ng-content approach.
+Strictly decide before the implementation whether component should use ng-content (probably with select) for its children or use DataSource + structural directives approach. There won't be a chance to change it after. Go with DataSource if sorting, filtering or searching should be provided for the children, otherwise go with ng-content approach.
 
 ## Components
 
@@ -50,5 +50,5 @@ Always use `camelCase` and prefix them with `fn`. If you have some atomic direct
 
 ### Inputs and outputs - TBD
 
-### Structural directives topic
-Use structural directives to get the template of child item to render it inside the parent component when DataSource approach is applied for the parent component. Don't forget to rely on the [Lightweight Injection Tokens](https://angular.io/guide/lightweight-injection-tokens) that  will provide implementations instead of direct references.
+### Structural directives
+Use structural directives to get the template of child items to render it inside the parent component when DataSource approach is applied to the parent component. Don't forget to rely on the [Lightweight Injection Tokens](https://angular.io/guide/lightweight-injection-tokens) instead of direct references.
