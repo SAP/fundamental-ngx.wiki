@@ -16,24 +16,23 @@ _Why_: With structural directives you can take `TemplateRef` and render it where
 
 _Example_: List items, repeatable used components.
 
-
 ```
 /* root html */
 
-<!-- I'm independent -->
+<!-- I'm independent by myself -->
 <button></button>
 
 <!-- Parent component -->
 <button-list>
-    <!-- Child component is the the independent component by itself -->
+    <!-- Child component is the independent component by itself -->
     <button *parentItem></button>
     <!-- Child component is the independent component by itself -->
     <button *parentItem></button>
 </button-list>
 
 <!-- 
-     In case where child component is only for displaying some content,
-     user can provide any element/container with directive on it, like <ng-container *parentItem...
+     In case where child component is only for displaying some content and without any @Input()
+     we even can go without child component at all, just by the using template directives and querying them in parent component
 -->
 
 /* parent html */
@@ -41,7 +40,7 @@ _Example_: List items, repeatable used components.
 <!-- We can insert any additional html markup here -->
 <ng-container *ngFor="let item of parentItems>
     <!-- We can insert any additional html markup here -->
-    <ng-container [ngTemplateOutlet]="item"></ng-container>
+    <ng-container [ngTemplateOutlet]="item.templateRef"></ng-container>
 
     <!-- We also can get any property of child component -->
     {{ item.component.property }}
@@ -53,11 +52,14 @@ _Example_: List items, repeatable used components.
 
 /* parentItem ts */
 
-// However we cannot rely on the interfaces & inject tokens here.
-// Because if we provide certain inject token on the child component it won't be visible for the structural directive.
-constuctor(@Inject(ChildComponent) public component: ChildComponent) {}
+constuctor(
+  public templateRef: TemplateRef<unknown>,
+  // However we cannot rely on the interfaces & inject tokens here.
+  // Because if we provide certain inject token on the child component it won't be visible for the structural directive.
+  @Inject(ChildComponent) public component: ChildComponent
+) {}
 ```
 
 ### To Do
 
-* [ ] Typings for the structural directives variables (context). See Material Table as the reference.
+* [ ] Typings for the structural directives variables (context). Not possible due to https://github.com/angular/angular/issues/28731
