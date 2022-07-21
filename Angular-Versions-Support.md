@@ -2,9 +2,9 @@
 We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `@fundamental-ngx` minor versions:
 
 - npm package **`@fundamental-ngx/core`** version **`0.36.y`** will be compiled with Angular 14
-- npm package **`@fundamental-ngx/core`** version **`0.35.y`** compiled with Angular 13
-- npm package **`@fundamental-ngx/core`** version **`0.34.y`** compiled with Angular 13
-- npm package **`@fundamental-ngx/core`** version **`0.33.y`** compiled with Angular 13
+- npm package **`@fundamental-ngx/core`** version **`0.35.y`** compiled with Angular 13 *
+- npm package **`@fundamental-ngx/core`** version **`0.34.y`** compiled with Angular 13 *
+- npm package **`@fundamental-ngx/core`** version **`0.33.y`** compiled with Angular 13 *
 - npm package **`@fundamental-ngx/core`** version **`0.32.y`** compiled with Angular 11 **
 - npm package **`@fundamental-ngx/core`** version **`0.31.y`** compiled with Angular 11 **
 - npm package **`@fundamental-ngx/core`** version **`0.30.y`** compiled with Angular 11 **
@@ -31,7 +31,7 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7 **
 
 
--> * Angular v. 12 are not longer actively supported - make sure to migrate your application to the latest.
+-> * Angular v. 12 and 13 are not longer actively supported - make sure to migrate your application to the latest.
 
 -> ** Angular v. 7, 8, 9, 10, and 11 are not any longer supported - make sure to migrate your application to the latest.
 
