@@ -5,10 +5,10 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 - npm package **`@fundamental-ngx/core`** version **`0.35.y`** compiled with Angular 13
 - npm package **`@fundamental-ngx/core`** version **`0.34.y`** compiled with Angular 13
 - npm package **`@fundamental-ngx/core`** version **`0.33.y`** compiled with Angular 13
-- npm package **`@fundamental-ngx/core`** version **`0.32.y`** compiled with Angular 11 *
-- npm package **`@fundamental-ngx/core`** version **`0.31.y`** compiled with Angular 11 *
-- npm package **`@fundamental-ngx/core`** version **`0.30.y`** compiled with Angular 11 *
-- npm package **`@fundamental-ngx/core`** version **`0.29.y`** compiled with Angular 11 *
+- npm package **`@fundamental-ngx/core`** version **`0.32.y`** compiled with Angular 11 **
+- npm package **`@fundamental-ngx/core`** version **`0.31.y`** compiled with Angular 11 **
+- npm package **`@fundamental-ngx/core`** version **`0.30.y`** compiled with Angular 11 **
+- npm package **`@fundamental-ngx/core`** version **`0.29.y`** compiled with Angular 11 **
 - npm package **`@fundamental-ngx/core`** version **`0.28.y`** compiled with Angular 10 **
 - npm package **`@fundamental-ngx/core`** version **`0.27.y`** compiled with Angular 10 **
 - npm package **`@fundamental-ngx/core`** version **`0.26.y`** compiled with Angular 10 **
