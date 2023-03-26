@@ -1,8 +1,2 @@
 ## [Version 0.38.6 API](https://deploy-preview-9575--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9575) 
 ## [Version 0.37.3 API](https://deploy-preview-9576--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9576) 
-## [Version 0.36.4 API](https://deploy-preview-9577--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9577) 
-## [Version 0.35.6 API](https://deploy-preview-9576--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9576) 
-## [Version 0.34.3 API](https://deploy-preview-9576--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9576) 
-## [Version 0.33.7 API](https://deploy-preview-9576--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9576) 
-## [Version 0.32.15 API](https://deploy-preview-9576--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9576) 
-## [Version 0.31.4 API](https://deploy-preview-9576--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9576) 
