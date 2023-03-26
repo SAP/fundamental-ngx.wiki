@@ -1,1 +1,1 @@
-## Version 0.38.6 [link](https://deploy-preview-9575--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9575) 
+## Version 0.38.6 [DOC API](https://deploy-preview-9575--fundamental-ngx.netlify.app) - [PR](https://github.com/SAP/fundamental-ngx/pull/9575) 
