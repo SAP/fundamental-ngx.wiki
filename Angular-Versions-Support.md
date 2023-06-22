@@ -39,9 +39,9 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7 **
 
 
--> * Angular v. 13 and 14 are not longer actively supported - make sure to migrate your application to the latest.
+-> * Angular v. 14 and 15 are not longer actively supported - make sure to migrate your application to the latest.
 
--> ** Angular v. 7, 8, 9, 10, 11, and 12 are not any longer supported - make sure to migrate your application to the latest.
+-> ** Angular v. 7, 8, 9, 10, 11, 12, and 13 are not any longer supported - make sure to migrate your application to the latest.
 
 -> *** Angular v. 12 won't be supported after November 12, 2022 - make sure to migrate your application to the latest.
 
