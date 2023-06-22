@@ -2,17 +2,17 @@
 We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `@fundamental-ngx` minor versions:
 
 - npm package **`@fundamental-ngx/core`** version **`0.44.y`** will be compiled with Angular 16
-- npm package **`@fundamental-ngx/core`** version **`0.43.y`** will be compiled with Angular 15
-- npm package **`@fundamental-ngx/core`** version **`0.42.y`** will be compiled with Angular 15
-- npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15
-- npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15
-- npm package **`@fundamental-ngx/core`** version **`0.39.y`** compiled with Angular 15
-- npm package **`@fundamental-ngx/core`** version **`0.38.y`** compiled with Angular 15
+- npm package **`@fundamental-ngx/core`** version **`0.43.y`** will be compiled with Angular 15 *
+- npm package **`@fundamental-ngx/core`** version **`0.42.y`** will be compiled with Angular 15 *
+- npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15 *
+- npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15 *
+- npm package **`@fundamental-ngx/core`** version **`0.39.y`** compiled with Angular 15 *
+- npm package **`@fundamental-ngx/core`** version **`0.38.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.37.y`** compiled with Angular 14 *
 - npm package **`@fundamental-ngx/core`** version **`0.36.y`** compiled with Angular 14 *
-- npm package **`@fundamental-ngx/core`** version **`0.35.y`** compiled with Angular 13 *
-- npm package **`@fundamental-ngx/core`** version **`0.34.y`** compiled with Angular 13 *
-- npm package **`@fundamental-ngx/core`** version **`0.33.y`** compiled with Angular 13 *
+- npm package **`@fundamental-ngx/core`** version **`0.35.y`** compiled with Angular 13 **
+- npm package **`@fundamental-ngx/core`** version **`0.34.y`** compiled with Angular 13 **
+- npm package **`@fundamental-ngx/core`** version **`0.33.y`** compiled with Angular 13 **
 - npm package **`@fundamental-ngx/core`** version **`0.32.y`** compiled with Angular 11 **
 - npm package **`@fundamental-ngx/core`** version **`0.31.y`** compiled with Angular 11 **
 - npm package **`@fundamental-ngx/core`** version **`0.30.y`** compiled with Angular 11 **
