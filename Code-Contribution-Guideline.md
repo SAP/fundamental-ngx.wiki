@@ -172,3 +172,10 @@ It is each developer's responsibility to organize the classes in the correct ord
         this.buildComponentCssClass();
     }
 ```
+
+### TemplateRef vs Structural directives
+When developing component features, it is prefered to use structural directives passed to the component as a `@ContentChild(ren)` rather than use `@Input()`  with `TemplateRef` type.
+
+Advantages of using structural directive:
+- Typechecking;
+- Passing data to directive and potentially transform it for further usage inside template block.
