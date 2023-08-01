@@ -1,8 +1,8 @@
 # Angular Version Support
 We are happy to announce that `@fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `@fundamental-ngx` minor versions:
 
-- npm package **`@fundamental-ngx/core`** version **`0.45.y`** will be compiled with Angular 16.1
-- npm package **`@fundamental-ngx/core`** version **`0.44.y`** compiled with Angular 16.1
+- npm package **`@fundamental-ngx/core`** version **`0.45.y`** will be compiled with Angular **16.1**
+- npm package **`@fundamental-ngx/core`** version **`0.44.y`** compiled with Angular **16.1**
 - npm package **`@fundamental-ngx/core`** version **`0.43.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.42.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15 *
