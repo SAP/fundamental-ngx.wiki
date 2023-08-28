@@ -13,10 +13,11 @@ The **Libraries** are isolated units of code that can be shared code, features, 
 
 ## Adding a new component to the library
 Let's add a new component called Generic Tag to Fundamental-NGX Core library. 
-1. Create a new empty folder in `fundamental-ngx/libs/core/src/lib` called `generic-tag`
+
+### 1. Create a new empty folder in `fundamental-ngx/libs/core/src/lib` called `generic-tag`
 <img width="342" alt="scheme2" src="https://github.com/SAP/fundamental-ngx/assets/39598672/f48fc27a-e18e-4d7d-ac5a-ed55f31ac00f">
 
-2. In the newly created folder add the following new (empty) files:
+### 2. In the newly created folder add the following new (empty) files:
 - `index.ts`
 - `ng-package.json`
 
@@ -25,8 +26,6 @@ Go to the `tsconfig.base.json` file of the root project and add the `index.ts` t
 ```
  "@fundamental-ngx/core/generic-tag": ["libs/core/src/lib/generic-tag/index.ts"],
 ```
-
-
 
 In the `ng-package.json` file add the following code:
 
@@ -42,7 +41,7 @@ In the `ng-package.json` file add the following code:
 ```
 With this step, the new component is included in the Angular eco-system.
 
-4. Create a new `project.json` file. 
+### 3. Create a new `project.json` file. 
 
 `project.json` tells NX that this component folder is now an NX project.
 
@@ -103,17 +102,17 @@ For example, `"outputs": ["{workspaceRoot}/dist/libs/core/generic-tag"]` tells N
 - **Configurations** allows you to create presets of options for different scenarios. All the configurations start with the properties defined in options as a baseline and then overwrite those options. 
 - **Tags** are used for expressing constraints on project dependencies. You can check the base configuration in the `.eslintrc.json` file in the `depConstraints` array. 
 
-5. Add the tsconfig files.
+### 4. Add the tsconfig files.
 From another component in the `fundamental-ngx/libs/core/src/lib` folder copy the following 4 configuration files:
 - `tsconfig.json` - specifies the root files and the compiler options required to compile the project
 - `tsconfig.lib.json`
 - `tsconfig.lib.prod.json`
 - `tsconfig.spec.json`
 
-6. Add the `.eslintrc.json` file
+### 5. Add the `.eslintrc.json` file
 Like for the tsconfig files, copy this file from another projects. It's identical for all components and is used for defining the configuration structure of ESLint. This file will overwrite the parent `.eslintrc.json` file
 
-7. Create a `package.json` and add the following code:
+### 6. Create a `package.json` and add the following code:
 
 ```
 {
@@ -129,7 +128,7 @@ Like for the tsconfig files, copy this file from another projects. It's identica
 }
 ```
 
-8. Create the component files
+### 7. Create the component files
 - `generic-tag.component.scss` - the component CSS file. Imports the CSS code from Fundamental-styles `dist` folder
 
 ```
@@ -204,7 +203,7 @@ export * from './tokens';
 Note: please note that this example is very simplified for illustration purposes. Your component folder can contain services, directives, etc. 
 
 
-9. Create the Jest config file `jest.config.ts` with the following configuration:
+### 8. Create the Jest config file `jest.config.ts` with the following configuration:
 
 ```
 import baseConfig from '../../../../../jest.config.base';
@@ -218,7 +217,7 @@ export default {
 };
 ```
 
-10. Add component `README.md` file
+### 9. Add component `README.md` file
 
 You can copy the README.md file from another component and modify it per your needs. 
 
