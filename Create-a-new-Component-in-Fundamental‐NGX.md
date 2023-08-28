@@ -11,7 +11,7 @@ The **Libraries** are isolated units of code that can be shared code, features, 
 
 ![scheme1](https://github.com/SAP/fundamental-ngx/assets/39598672/ac40d5be-ce7a-4a31-8e11-0964ff26eddc)
 
-### Adding a new component to the library
+## Adding a new component to the library
 Let's add a new component called Generic Tag to Fundamental-NGX Core library. 
 
 ### 1. Create a new empty folder in `fundamental-ngx/libs/core/src/lib` called `generic-tag`
