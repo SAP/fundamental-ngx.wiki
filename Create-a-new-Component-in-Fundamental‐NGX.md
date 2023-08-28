@@ -21,7 +21,7 @@ Let's add a new component called Generic Tag to Fundamental-NGX Core library.
 - `index.ts`
 - `ng-package.json`
 
-Go to the `tsconfig.base.json` file of the root project and add the `index.ts` to the `paths`. 
+Go to the `tsconfig.base.json` file of the root project and add the `index.ts` to the `paths` object of `compilerOptions`. 
 
 ```
  "@fundamental-ngx/core/generic-tag": ["libs/core/src/lib/generic-tag/index.ts"],
