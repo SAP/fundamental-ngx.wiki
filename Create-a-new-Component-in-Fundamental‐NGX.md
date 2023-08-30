@@ -226,3 +226,51 @@ Your final file structure should look something like this:
 
 <img width="256" alt="scheme3" src="https://github.com/SAP/fundamental-ngx/assets/39598672/1c304aaa-0775-4f8c-be09-73bc7eb855ff">
 
+With this step we concluded the implementation of the component in the Core library. Now is time to add it to the documentation website.
+
+### 10. Add the component link to the Side Navigation
+in the `apps/docs/src/app/core/documentation/core-documentation-data.ts` file add the new component to the `components` array.
+
+
+<img width="1226" alt="Screenshot 2023-08-30 at 1 26 48 PM" src="https://github.com/SAP/fundamental-ngx/assets/39598672/b161b18b-d68c-4c27-a753-0073ba0c6b36">
+
+The newly created component is now in the Side Nav:
+
+<img width="285" alt="Screenshot 2023-08-30 at 1 30 24 PM" src="https://github.com/SAP/fundamental-ngx/assets/39598672/a860217e-2acb-45f6-91aa-730b468ce2a6">
+
+### 11. Create the component examples
+The component documentation, just like the component logic, is a separate NX project. To create it go to `libs/docs/core` folder and create a new subfolder called `generic-tag`.
+
+> 11.1. To tell NX that this is a project, create `project.json` file with the following code:
+
+```
+{
+    "name": "docs-core-generic-tag",
+    "sourceRoot": "libs/docs/core/generic-tag",
+    "projectType": "library",
+    "prefix": "fundamental-ngx",
+    "targets": {
+        "e2e": {
+            "executor": "@fundamental-ngx/nx-plugin:e2e-test",
+            "options": {
+                "e2eFiles": ["libs/docs/core/generic-tag/e2e/**/*.e2e-spec.ts"],
+                "devServerTarget": "docs:serve:e2e"
+            },
+            "outputs": ["{workspaceRoot}/allure-results/docs-core-generic-tag"]
+        }
+    },
+    "tags": ["type:lib", "scope:docs"]
+}
+```
+
+> 11.2. from another component copy the `tsconfig.json` file, which is the same for all components. 
+
+### 00. Create the component route
+in the `apps/docs/src/app/core/core-documentation.routes.ts` add the following code to the `ROUTES` array:
+
+```
+{
+    path: 'generic-tag',
+    loadChildren: () => import('@fundamental-ngx/docs/core/generic-tag').then((m) => m.GenericTagDocsModule)
+},
+```
