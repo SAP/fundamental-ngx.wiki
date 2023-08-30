@@ -265,8 +265,27 @@ The component documentation, just like the component logic, is a separate NX pro
 
 > 11.2. from another component copy the `tsconfig.json` file, which is the same for all components. 
 
-### 00. Create the component route
-in the `apps/docs/src/app/core/core-documentation.routes.ts` add the following code to the `ROUTES` array:
+> 11.3. create the documentation component 
+
+- `generic-tag-docs.component.html`
+- `generic-tag-docs.component.ts`
+- `generic-tag-docs.module.ts`
+
+> 11.4. create `index.ts` file for the exports and add it to the `paths` array of `compilerOptions` in `tsconfig.base.json` file, where you added the component logic `index.ts` file.
+
+```
+"@fundamental-ngx/docs/core/generic-tag": ["libs/docs/core/generic-tag/index.ts"],
+```
+
+The `index.ts` file should export the component module:
+
+```
+export * from './generic-tag-docs.module';
+```
+
+> 11.4. Create the component route
+
+In the `apps/docs/src/app/core/core-documentation.routes.ts` add the following code to the `ROUTES` array:
 
 ```
 {
@@ -274,3 +293,90 @@ in the `apps/docs/src/app/core/core-documentation.routes.ts` add the following c
     loadChildren: () => import('@fundamental-ngx/docs/core/generic-tag').then((m) => m.GenericTagDocsModule)
 },
 ```
+
+> 11.5. Component header
+
+Each component documentation page has a header containing information related to the use of the component, links, etc. 
+To create the header add a new folder called `generic-tag-header` and inside it place the component logic:
+
+- `generic-tag-header.component.html`
+```
+<fd-doc-page>
+    <header>Generic Tag</header>
+    <description>
+        Generic Tag description...
+    </description>
+    <import module="GenericTagModule" subPackage="generic-tag"></import>
+    <fd-header-tabs></fd-header-tabs>
+</fd-doc-page>
+
+```
+
+-  `generic-tag-header.component.ts`
+```
+import { Component } from '@angular/core';
+
+@Component({
+    selector: 'fd-generic-tag-header',
+    templateUrl: './generic-tag-header.component.html'
+})
+export class GenericTagHeaderComponent {}
+```
+
+> 11.6. Add the new component to the API Files in the `libs/docs/core/shared/src/lib` folder
+
+```
+export const API_FILES = {
+    ...
+    genericTag: [
+        'GenericTagComponent',
+    ],
+    ....
+};
+```
+
+> 11.6. Setup the routes, imports, exports, declarations, providers, etc. in the doc module. 
+
+The min setup of the `generic-tag-docs.module.ts` should look like this:
+
+```
+import { NgModule } from '@angular/core';
+import { RouterModule, Routes } from '@angular/router';
+import { ApiComponent, currentComponentProvider, SharedDocumentationPageModule } from '@fundamental-ngx/docs/shared';
+import { API_FILES } from '@fundamental-ngx/docs/core/shared';
+import { GenericTagModule } from '@fundamental-ngx/core/generic-tag';
+import { GenericTagDocsComponent } from './generic-tag-docs.component';
+import { GenericTagHeaderComponent } from './generic-tag-header/generic-tag-header.component';
+
+
+const routes: Routes = [
+    {
+        path: '',
+        component: GenericTagHeaderComponent,
+        children: [
+            { path: '', component: GenericTagDocsComponent },
+            { path: 'api', component: ApiComponent, data: { content: API_FILES.genericTag } }
+        ]
+    }
+];
+
+@NgModule({
+    imports: [RouterModule.forChild(routes), SharedDocumentationPageModule, GenericTagModule],
+    exports: [RouterModule],
+    declarations: [
+        GenericTagDocsComponent,
+        GenericTagHeaderComponent,
+    ],
+    providers: [currentComponentProvider('generic-tag')]
+})
+export class GenericTagDocsModule {}
+
+```
+
+
+> 11.7. Create the examples
+
+At this point you are ready to create your component examples in a subfolder called `examples`. 
+
+Your file structure should look like this:
+<img width="366" alt="Screenshot 2023-08-30 at 2 40 35 PM" src="https://github.com/SAP/fundamental-ngx/assets/39598672/98510320-2b2e-40de-aba9-579ad7e354c7">
