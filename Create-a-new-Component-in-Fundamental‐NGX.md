@@ -382,4 +382,4 @@ Your file structure should look like this:
 
 <img width="366" alt="Screenshot 2023-08-30 at 2 40 35 PM" src="https://github.com/SAP/fundamental-ngx/assets/39598672/98510320-2b2e-40de-aba9-579ad7e354c7">
 
-Check this[PR](https://github.com/SAP/fundamental-ngx/pull/10435) for Generic Tag implementation code.
+Check this [PR](https://github.com/SAP/fundamental-ngx/pull/10435) for Generic Tag implementation code.
