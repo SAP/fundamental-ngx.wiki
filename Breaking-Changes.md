@@ -1,4 +1,5 @@
 The goal of this page is to document all the breaking changes that take place in the library. For minor version bumps, these will be posted here in list format. For feature or major version bumps, independent pages will be set up and linked here to provide more details for the upgrading process.
+* Version 0.46 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.46-Breaking-Changes)
 * Version 0.45 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.45-Breaking-Changes)
 * Version 0.42 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.42.0-Breaking-Changes)
 * Version 0.41 [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/0.41.0-Breaking-changes)
