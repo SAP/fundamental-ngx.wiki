@@ -4,7 +4,7 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 - npm package **`@fundamental-ngx/core`** version **`0.46.y`** will be compiled with Angular **16.2**
 - npm package **`@fundamental-ngx/core`** version **`0.45.y`** compiled with Angular **16.1**
 - npm package **`@fundamental-ngx/core`** version **`0.44.y`** compiled with Angular **16.1**
-- npm package **`@fundamental-ngx/core`** version **`0.43.y`** compiled with Angular 15 *
+- npm package **`@fundamental-ngx/core`** version **`0.43.y`** compiled with Angular 15 * 📌
 - npm package **`@fundamental-ngx/core`** version **`0.42.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15 *
@@ -40,12 +40,13 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 - npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 **
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7 **
 
+➡️ 📌 version `0.43.x` will be the last Angular 15 release
+ 
+➡️ * Angular v. 14 and 15 are not longer actively supported - make sure to migrate your application to the latest.
 
--> * Angular v. 14 and 15 are not longer actively supported - make sure to migrate your application to the latest.
+➡️ ** Angular v. 7, 8, 9, 10, 11, 12, and 13 are not any longer supported - make sure to migrate your application to the latest.
 
--> ** Angular v. 7, 8, 9, 10, 11, 12, and 13 are not any longer supported - make sure to migrate your application to the latest.
-
--> *** Angular v. 12 won't be supported after November 12, 2022 - make sure to migrate your application to the latest.
+➡️ *** Angular v. 12 won't be supported after November 12, 2022 - make sure to migrate your application to the latest.
 
 More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
