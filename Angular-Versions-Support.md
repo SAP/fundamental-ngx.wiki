@@ -50,7 +50,7 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 
 ➡️ ** Angular v. 7, 8, 9, 10, 11, 12, 13, and 14 are not any longer supported - make sure to migrate your application to the latest.
 
-➡️ *** Angular v. 12 won't be supported after November 12, 2022 - make sure to migrate your application to the latest.
+➡️ *** Angular v. 14 is not supported after November 18, 2023 - make sure to migrate your application to the latest.
 
 More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
