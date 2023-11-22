@@ -43,6 +43,7 @@ We are happy to announce that `@fundamental-ngx` is supporting multiple Angular 
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7 **
 
 ➡️ 📍 version `0.47.y` will be the last Angular 16 release
+
 ➡️ 📌 version `0.43.x` will be the last Angular 15 release
  
 ➡️ * Angular v. 15 and 16 are not longer actively supported - make sure to migrate your application to the latest.
