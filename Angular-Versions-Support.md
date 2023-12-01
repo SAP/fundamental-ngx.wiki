@@ -40,7 +40,11 @@
 - npm package **`@fundamental-ngx/core`** version **`0.12.y`** compiled with Angular 8 **
 - npm package **`@fundamental-ngx/core`** version **`0.11.x`** compiled with Angular 7 **
 - npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 **
+
+<details>
+  <summary>older versions</summary>
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7 **
+</details>
 
 ➡️ 📍 version `0.47.y` will be the last Angular 16 release
 
