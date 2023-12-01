@@ -60,7 +60,3 @@
 More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
 Version `0.12.*` is compiled with Angular 8 and with IVY opted in. It can be used by applications running on Angular 8 or higher.
-
-The last minor version of fundamental-ngx that will be compiled with Angular 8 is `0.15.*`. Only fixes and patches will be pushed to those version (e.g. `0.12.1`, `0.12.2`, etc.). It can be used by applications using Angular 8 and up.
-
-The last minor version of fundamental-ngx that will be compiled with Angular 9 will be `0.20.*`. Only fixes and patches will be pushed to those versions(e.g. `0.17.1`, `0.18.2`, etc.). It can be used by applications using Angular 9 and up.
