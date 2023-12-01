@@ -55,8 +55,6 @@
 
 ➡️ ** Angular v. 7, 8, 9, 10, 11, 12, 13, and 14 are not any longer supported - make sure to migrate your application to the latest.
 
-➡️ *** Angular v. 14 is not supported after November 18, 2023 - make sure to migrate your application to the latest.
-
 More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
 Version `0.12.*` is compiled with Angular 8 and with IVY opted in. It can be used by applications running on Angular 8 or higher.
