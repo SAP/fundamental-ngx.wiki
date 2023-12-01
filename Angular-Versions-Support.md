@@ -10,6 +10,7 @@
 
 <details>
   <summary>older versions</summary>
+
 - npm package **`@fundamental-ngx/core`** version **`0.42.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15 *
