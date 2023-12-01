@@ -12,6 +12,9 @@
 - npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.39.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.38.y`** compiled with Angular 15 *
+
+<details>
+  <summary>older versions</summary>
 - npm package **`@fundamental-ngx/core`** version **`0.37.y`** compiled with Angular 14 **
 - npm package **`@fundamental-ngx/core`** version **`0.36.y`** compiled with Angular 14 **
 - npm package **`@fundamental-ngx/core`** version **`0.35.y`** compiled with Angular 13 **
@@ -40,9 +43,6 @@
 - npm package **`@fundamental-ngx/core`** version **`0.12.y`** compiled with Angular 8 **
 - npm package **`@fundamental-ngx/core`** version **`0.11.x`** compiled with Angular 7 **
 - npm package **`@fundamental-ngx/core`** version **`0.10.1`** compiled with Angular 7 **
-
-<details>
-  <summary>older versions</summary>
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7 **
 </details>
 
