@@ -58,7 +58,7 @@
  
 ➡️ * Angular v. 16 and 17 are not longer actively supported - make sure to migrate your application to the latest.
 
-➡️ ** Angular v. 7, 8, 9, 10, 11, 12, 13, 14, and 15 are not any longer supported - make sure to migrate your application to the latest.
+➡️ ** Angular v. 15 and lower are not any longer supported - make sure to migrate your application to the latest.
 
 More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
