@@ -5,14 +5,14 @@
 - npm package **`@fundamental-ngx/core`** version **`0.49.y`** compiled with Angular **17**
 - npm package **`@fundamental-ngx/core`** version **`0.48.y`** compiled with Angular **17**
 - npm package **`@fundamental-ngx/core`** version **`0.47.y`** compiled with Angular 16.2 * 📍
-- npm package **`@fundamental-ngx/core`** version **`0.46.y`** compiled with Angular 16.2 *
-- npm package **`@fundamental-ngx/core`** version **`0.45.y`** compiled with Angular 16.1 *
-- npm package **`@fundamental-ngx/core`** version **`0.44.y`** compiled with Angular 16.1 *
-- npm package **`@fundamental-ngx/core`** version **`0.43.y`** compiled with Angular 15 * 📌
 
 <details>
   <summary>older versions</summary>
 
+- npm package **`@fundamental-ngx/core`** version **`0.46.y`** compiled with Angular 16.2 *
+- npm package **`@fundamental-ngx/core`** version **`0.45.y`** compiled with Angular 16.1 *
+- npm package **`@fundamental-ngx/core`** version **`0.44.y`** compiled with Angular 16.1 *
+- npm package **`@fundamental-ngx/core`** version **`0.43.y`** compiled with Angular 15 * 📌
 - npm package **`@fundamental-ngx/core`** version **`0.42.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15 *
 - npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15 *
@@ -53,9 +53,9 @@
 
 ➡️ 📌 version `0.43.x` will be the last Angular 15 release
  
-➡️ * Angular v. 15 and 16 are not longer actively supported - make sure to migrate your application to the latest.
+➡️ * Angular v. 16 and 17 are not longer actively supported - make sure to migrate your application to the latest.
 
-➡️ ** Angular v. 7, 8, 9, 10, 11, 12, 13, and 14 are not any longer supported - make sure to migrate your application to the latest.
+➡️ ** Angular v. 7, 8, 9, 10, 11, 12, 13, 14, and 15 are not any longer supported - make sure to migrate your application to the latest.
 
 More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
 
