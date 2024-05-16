@@ -51,6 +51,7 @@
 </details>
 
 ➡️ 📍📍 version `0.50.x` will be the last Angular 17 release
+
 ➡️ 📍  version `0.47.y` will be the last Angular 16 release
 
 ➡️ 📌  version `0.43.x` will be the last Angular 15 release
