@@ -60,6 +60,6 @@
 
 ➡️ ** Angular v. 15 and lower are not any longer supported - make sure to migrate your application to the latest.
 
-More info about Angular version support can be found [here](https://angular.io/guide/releases#support-policy-and-schedule)
+More info about Angular version support can be found [here](https://angular.dev/reference/releases#actively-supported-versions)
 
 Version `0.12.*` is compiled with Angular 8 and with IVY opted in. It can be used by applications running on Angular 8 or higher.
