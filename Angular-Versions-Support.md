@@ -3,9 +3,9 @@
 
 - npm package **`@fundamental-ngx/core`** version **`0.55.y`** will be compiled with Angular **19**
 - npm package **`@fundamental-ngx/core`** version **`0.54.y`** will be compiled with Angular 18 * 📍
-- npm package **`@fundamental-ngx/core`** version **`0.53.y`** compiled with Angular 18
-- npm package **`@fundamental-ngx/core`** version **`0.52.y`** compiled with Angular 18
-- npm package **`@fundamental-ngx/core`** version **`0.51.y`** compiled with Angular 18
+- npm package **`@fundamental-ngx/core`** version **`0.53.y`** compiled with Angular 18 *
+- npm package **`@fundamental-ngx/core`** version **`0.52.y`** compiled with Angular 18 *
+- npm package **`@fundamental-ngx/core`** version **`0.51.y`** compiled with Angular 18 *
 - npm package **`@fundamental-ngx/core`** version **`0.50.y`** compiled with Angular 17 * 📍
 - npm package **`@fundamental-ngx/core`** version **`0.49.y`** compiled with Angular 17 *
 - npm package **`@fundamental-ngx/core`** version **`0.48.y`** compiled with Angular 17 *
@@ -62,9 +62,9 @@
 
 ➡️ 📌  version `0.43.x` will be the last Angular 15 release
  
-➡️ * Angular v. 16 and 17 are not longer actively supported - make sure to migrate your application to the latest.
+➡️ * Angular v. 17 and 18 are not longer actively supported - make sure to migrate your application to the latest.
 
-➡️ ** Angular v. 15 and lower are not any longer supported - make sure to migrate your application to the latest.
+➡️ ** Angular v. 16 and lower are not any longer supported - make sure to migrate your application to the latest.
 
 More info about Angular version support can be found [here](https://angular.dev/reference/releases#actively-supported-versions)
 
