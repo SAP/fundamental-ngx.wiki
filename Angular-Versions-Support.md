@@ -1,8 +1,8 @@
 # Angular Version Support
 `fundamental-ngx` is supporting multiple Angular major versions. This is achieved by supporting multiple `fundamental-ngx` minor versions:
 
-- npm package **`@fundamental-ngx/core`** version **`0.55.3`** compiled with Angular **19.2**
-- npm package **`@fundamental-ngx/core`** version **`0.55.y`** compiled with Angular **19**
+- npm package **`@fundamental-ngx/core`** version **`0.55.3`** compiled with Angular **19.2** *
+- npm package **`@fundamental-ngx/core`** version **`0.55.y`** compiled with Angular **19** *
 - npm package **`@fundamental-ngx/core`** version **`0.54.y`** compiled with Angular 18 * 📍
 - npm package **`@fundamental-ngx/core`** version **`0.53.y`** compiled with Angular 18 *
 - npm package **`@fundamental-ngx/core`** version **`0.52.y`** compiled with Angular 18 *
@@ -11,19 +11,19 @@
 <details>
   <summary>older versions</summary>
 
-- npm package **`@fundamental-ngx/core`** version **`0.50.y`** compiled with Angular 17 * 📍
-- npm package **`@fundamental-ngx/core`** version **`0.49.y`** compiled with Angular 17 *
-- npm package **`@fundamental-ngx/core`** version **`0.48.y`** compiled with Angular 17 *
-- npm package **`@fundamental-ngx/core`** version **`0.47.y`** compiled with Angular 16.2 * 📍
-- npm package **`@fundamental-ngx/core`** version **`0.46.y`** compiled with Angular 16.2 *
-- npm package **`@fundamental-ngx/core`** version **`0.45.y`** compiled with Angular 16.1 *
-- npm package **`@fundamental-ngx/core`** version **`0.44.y`** compiled with Angular 16.1 *
-- npm package **`@fundamental-ngx/core`** version **`0.43.y`** compiled with Angular 15 * 📌
-- npm package **`@fundamental-ngx/core`** version **`0.42.y`** compiled with Angular 15 *
-- npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15 *
-- npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15 *
-- npm package **`@fundamental-ngx/core`** version **`0.39.y`** compiled with Angular 15 *
-- npm package **`@fundamental-ngx/core`** version **`0.38.y`** compiled with Angular 15 *
+- npm package **`@fundamental-ngx/core`** version **`0.50.y`** compiled with Angular 17 ** 📍
+- npm package **`@fundamental-ngx/core`** version **`0.49.y`** compiled with Angular 17 **
+- npm package **`@fundamental-ngx/core`** version **`0.48.y`** compiled with Angular 17 **
+- npm package **`@fundamental-ngx/core`** version **`0.47.y`** compiled with Angular 16.2 ** 📍
+- npm package **`@fundamental-ngx/core`** version **`0.46.y`** compiled with Angular 16.2 **
+- npm package **`@fundamental-ngx/core`** version **`0.45.y`** compiled with Angular 16.1 **
+- npm package **`@fundamental-ngx/core`** version **`0.44.y`** compiled with Angular 16.1 **
+- npm package **`@fundamental-ngx/core`** version **`0.43.y`** compiled with Angular 15 ** 📌
+- npm package **`@fundamental-ngx/core`** version **`0.42.y`** compiled with Angular 15 **
+- npm package **`@fundamental-ngx/core`** version **`0.41.y`** compiled with Angular 15 **
+- npm package **`@fundamental-ngx/core`** version **`0.40.y`** compiled with Angular 15 **
+- npm package **`@fundamental-ngx/core`** version **`0.39.y`** compiled with Angular 15 **
+- npm package **`@fundamental-ngx/core`** version **`0.38.y`** compiled with Angular 15 **
 - npm package **`@fundamental-ngx/core`** version **`0.37.y`** compiled with Angular 14 **
 - npm package **`@fundamental-ngx/core`** version **`0.36.y`** compiled with Angular 14 **
 - npm package **`@fundamental-ngx/core`** version **`0.35.y`** compiled with Angular 13 **
@@ -63,9 +63,9 @@
 
 ➡️ 📌  version `0.43.x` will be the last Angular 15 release
  
-➡️ * Angular v. 17 and 18 are not longer actively supported - make sure to migrate your application to the latest.
+➡️ * Angular v. 18 and 19 are not longer actively supported - make sure to migrate your application to the latest.
 
-➡️ ** Angular v. 16 and lower are not any longer supported - make sure to migrate your application to the latest.
+➡️ ** Angular v. 17 and lower are not any longer supported - make sure to migrate your application to the latest.
 
 More info about Angular version support can be found [here](https://angular.dev/reference/releases#actively-supported-versions)
 
