@@ -57,6 +57,8 @@
 - npm package **`fundamental-ngx`** version **`0.10.0`** compiled with Angular 7 **
 </details>
 
+➡️ 📍 version `0.56.x` will be the last Angular 19 release
+
 ➡️ 📍 version `0.54.x` will be the last Angular 18 release
 
 ➡️ 📍 version `0.50.x` will be the last Angular 17 release
