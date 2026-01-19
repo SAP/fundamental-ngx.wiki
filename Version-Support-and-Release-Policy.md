@@ -40,7 +40,7 @@ Versions that have reached **End of Life**:
 
 ## Release Cycle
 
-`fundamental-ngx` follows the UI5 Web Components release schedule:
+`fundamental-ngx` follows the [UI5 Web Components](https://github.com/UI5/webcomponents) release schedule:
 
 - 📅 **UI5 Web Components** typically [releases](https://github.com/UI5/webcomponents/issues/10568) in the **first week of each month**
 - 🚀 **fundamental-ngx** releases shortly after each UI5 Web Components release
@@ -58,9 +58,9 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 
 | fundamental-ngx | Angular Version | UI5 Web Components | Support Status |
 |-----------------|-----------------|-------------------|----------------|
-| **0.59.x** ✅ | 21 | [version] | 🟢 PLANNED |
-| **0.58.x** ✅ | 20 | [version] | 🟢 PLANNED |
-| **0.57.x** 🚧 | 20 | N.A. | 🟢 Active |
+| **0.59.x** 🚧 | 21 | [version] | 🟢 PLANNED |
+| **0.58.x** 🚧 | 20 | [version] | 🟢 PLANNED LTS (Last Angular 20 release) |
+| **0.57.x** ✅ | 20 | N.A. | 🟢 Active |
 | **0.56.x** 📍 ✅ | 19.2 | N.A. | 🟡 LTS (Last Angular 19 release) |
 | ~~**0.55.3**~~ | ~~19.2~~ | N.A. | ⚫ Superseded by 0.56.x |
 | ~~**0.55.y**~~ | ~~19~~ | N.A. | ⚫ Superseded by 0.56.x |
@@ -72,50 +72,50 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 <details>
   <summary><strong>Older Versions (Limited or No Support)</strong></summary>
 
-| fundamental-ngx | Angular Version | UI5 Web Components | Support Status |
-|-----------------|-----------------|-------------------|----------------|
-| **0.50.y** 📍 | 17 | N.A. | 🔴 End of Life (Last Angular 17 release) |
-| ~~**0.49.y**~~ | ~~17~~ | N.A. | ⚫ Superseded |
-| ~~**0.48.y**~~ | ~~17~~ | ~~[version]~~ | ⚫ Superseded |
-| **0.47.y** 📍 | 16.2 | [version] | 🔴 End of Life (Last Angular 16 release) |
-| ~~**0.46.y**~~ | ~~16.2~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.45.y**~~ | ~~16.1~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.44.y**~~ | ~~16.1~~ | ~~[version]~~ | ⚫ Superseded |
-| **0.43.y** 📌 | 15 | [version] | 🔴 End of Life (Last Angular 15 release) |
-| ~~**0.42.y**~~ | ~~15~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.41.y**~~ | ~~15~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.40.y**~~ | ~~15~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.39.y**~~ | ~~15~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.38.y**~~ | ~~15~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.37.y**~~ | ~~14~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.36.y**~~ | ~~14~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.35.y**~~ | ~~13~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.34.y**~~ | ~~13~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.33.y**~~ | ~~13~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.32.y**~~ | ~~11~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.31.y**~~ | ~~11~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.30.y**~~ | ~~11~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.29.y**~~ | ~~11~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.28.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.27.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.26.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.25.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.24.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.23.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.22.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.21.y**~~ | ~~10~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.20.y**~~ | ~~9~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.19.y**~~ | ~~9~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.18.y**~~ | ~~9~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.17.y**~~ | ~~9~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.16.y**~~ | ~~9~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.15.y**~~ | ~~8~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.14.y**~~ | ~~8~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.13.y**~~ | ~~8~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.12.y**~~ | ~~8 (IVY)~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.11.x**~~ | ~~7~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.10.1**~~ | ~~7~~ | ~~[version]~~ | ⚫ Superseded |
-| ~~**0.10.0**~~ (as `fundamental-ngx`) | ~~7~~ | ~~[version]~~ | ⚫ Superseded |
+| fundamental-ngx | Angular Version | Support Status |
+|-----------------|-----------------|----------------|
+| **0.50.y** 📍 | 17 | 🔴 End of Life (Last Angular 17 release) |
+| ~~**0.49.y**~~ | ~~17~~ | ⚫ Superseded |
+| ~~**0.48.y**~~ | ~~17~~ | ⚫ Superseded |
+| **0.47.y** 📍 | 16.2 | 🔴 End of Life (Last Angular 16 release) |
+| ~~**0.46.y**~~ | ~~16.2~~ | ⚫ Superseded |
+| ~~**0.45.y**~~ | ~~16.1~~ | ⚫ Superseded |
+| ~~**0.44.y**~~ | ~~16.1~~ | ⚫ Superseded |
+| **0.43.y** 📌 | 15 | 🔴 End of Life (Last Angular 15 release) |
+| ~~**0.42.y**~~ | ~~15~~ | ⚫ Superseded |
+| ~~**0.41.y**~~ | ~~15~~ | ⚫ Superseded |
+| ~~**0.40.y**~~ | ~~15~~ | ⚫ Superseded |
+| ~~**0.39.y**~~ | ~~15~~ | ⚫ Superseded |
+| ~~**0.38.y**~~ | ~~15~~ | ⚫ Superseded |
+| ~~**0.37.y**~~ | ~~14~~ | ⚫ Superseded |
+| ~~**0.36.y**~~ | ~~14~~ | ⚫ Superseded |
+| ~~**0.35.y**~~ | ~~13~~ | ⚫ Superseded |
+| ~~**0.34.y**~~ | ~~13~~ | ⚫ Superseded |
+| ~~**0.33.y**~~ | ~~13~~ | ⚫ Superseded |
+| ~~**0.32.y**~~ | ~~11~~ | ⚫ Superseded |
+| ~~**0.31.y**~~ | ~~11~~ | ⚫ Superseded |
+| ~~**0.30.y**~~ | ~~11~~ | ⚫ Superseded |
+| ~~**0.29.y**~~ | ~~11~~ | ⚫ Superseded |
+| ~~**0.28.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.27.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.26.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.25.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.24.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.23.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.22.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.21.y**~~ | ~~10~~ | ⚫ Superseded |
+| ~~**0.20.y**~~ | ~~9~~ | ⚫ Superseded |
+| ~~**0.19.y**~~ | ~~9~~ | ⚫ Superseded |
+| ~~**0.18.y**~~ | ~~9~~ | ⚫ Superseded |
+| ~~**0.17.y**~~ | ~~9~~ | ⚫ Superseded |
+| ~~**0.16.y**~~ | ~~9~~ | ⚫ Superseded |
+| ~~**0.15.y**~~ | ~~8~~ | ⚫ Superseded |
+| ~~**0.14.y**~~ | ~~8~~ | ⚫ Superseded |
+| ~~**0.13.y**~~ | ~~8~~ | ⚫ Superseded |
+| ~~**0.12.y**~~ | ~~8 (IVY)~~ | ⚫ Superseded |
+| ~~**0.11.x**~~ | ~~7~~ | ⚫ Superseded |
+| ~~**0.10.1**~~ | ~~7~~ | ⚫ Superseded |
+| ~~**0.10.0**~~ (as `fundamental-ngx`) | ~~7~~ | ⚫ Superseded |
 
 </details>
 
@@ -168,7 +168,7 @@ Documentation is available for:
 1. **Check your current Angular version** - Run `ng version` in your project
 2. **Review the compatibility matrix** - Find the appropriate `fundamental-ngx` version
 3. **Check the documentation** - Switch to your target version's documentation using the version selector
-4. **Update Angular first** - Follow [Angular Update Guide](https://update.angular.io/)
+4. **Update Angular first** - Follow [Angular Update Guide](https://angular.dev/update-guide)
 5. **Update fundamental-ngx** - Update to the corresponding version
 6. **Review breaking changes** - Check the release notes for any breaking changes
 7. **Test thoroughly** - Verify all components work as expected
