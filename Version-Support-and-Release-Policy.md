@@ -2,8 +2,10 @@ This document outlines the version support policy, release cycles, and compatibi
 
 ## Table of Contents
 - [Support Policy](#support-policy)
+- [Bugs vs. Features: What Gets Fixed in LTS](#bugs-vs-features-what-gets-fixed-in-lts)
 - [Release Cycle](#release-cycle)
-- [Version Compatibility Matrix](#version-compatibility-matrix)
+- [Current Version Matrix](#current-version-matrix)
+- [Documentation Versions](#documentation-versions)
 - [Legend](#legend)
 - [Migration Recommendations](#migration-recommendations)
 - [Additional Information](#additional-information)
@@ -37,6 +39,41 @@ Versions that have reached **End of Life**:
 - When the corresponding Angular major version reaches End of Life
 - When a version is superseded by a newer LTS version for the same Angular major
 - When critical dependencies are no longer maintained
+
+## Bugs vs. Features: What Gets Fixed in LTS
+
+### ✅ What We Fix in LTS
+
+| Type | Definition | Example |
+|------|------------|---------|
+| **Security Issue** | Vulnerability that could be exploited | XSS in input component |
+| **Regression** | Previously working functionality now broken | Dialog stopped opening after update |
+| **Critical Bug** | Severe issue blocking core functionality | Component crashes, data loss |
+
+### ❌ What We Don't Backport to LTS
+
+| Type | Definition | Example |
+|------|------------|---------|
+| **Feature** | New functionality or API | New property, method, or event |
+| **Enhancement** | Improvement to existing functionality | Performance optimization, better UX |
+| **New Component** | Component that didn't exist before | New Carousel component |
+| **Non-Critical Bug** | Minor issues with workarounds | Visual inconsistency, edge case |
+
+### Key Distinctions
+
+**Bug** = Existing functionality doesn't work as documented
+- ✅ Button click doesn't fire → **Bug**
+- ❌ Button needs a new "size" property → **Feature**
+
+**Regression** = Previously working functionality broke after an update
+- ✅ Table sorting worked in v0.56.0, fails in v0.56.1 → **Regression**
+- ❌ Table needs faster rendering → **Enhancement**
+
+**Enhancement** = Making something better, not fixing something broken
+- ❌ Improving table performance by 20% → **Enhancement**
+- ✅ Table crashes with large datasets → **Bug**
+
+> 💡 **To get features, enhancements, or new components, upgrade to the latest actively supported version.**
 
 ## Release Cycle
 
