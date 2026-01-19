@@ -161,9 +161,9 @@ Documentation is available for:
 
 ## Migration Recommendations
 
-> ⚠️ **Angular 18 and 19 (LTS):** These versions are in LTS mode and receive only critical fixes. Please plan migration to Angular 20 or later for active support.
+> ⚠️ **Angular 20 and 19 (LTS):** These versions are in LTS mode and receive only critical fixes. Please plan migration to Angular 21 or later for active support.
 
-> 🚫 **Angular 17 and lower:** These versions are no longer supported. Please migrate your application to the latest Angular version.
+> 🚫 **Angular 18 and lower:** These versions are no longer supported. Please migrate your application to the latest Angular version.
 
 ### Migration Path
 1. **Check your current Angular version** - Run `ng version` in your project
