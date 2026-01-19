@@ -113,6 +113,29 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 
 </details>
 
+## Documentation Versions
+
+We maintain documentation for multiple versions of `fundamental-ngx` to support teams working with different Angular versions.
+
+### Accessing Version-Specific Documentation
+
+📚 **Multiple API documentation versions are available** on our [documentation site](https://sap.github.io/fundamental-ngx/).
+
+To switch between documentation versions:
+1. Visit the [fundamental-ngx documentation](https://sap.github.io/fundamental-ngx/)
+2. Look for the **version selector** in the **shellbar** (top navigation bar) on the **right side**
+3. Select your desired version from the dropdown menu
+
+### Available Documentation Versions
+
+Documentation is available for:
+- ✅ **Latest version** (default) - Always shows the most recent release
+- ✅ **Active support versions** - All versions receiving active development
+- ✅ **LTS versions** - Versions in long-term support mode
+- 📦 **Archived versions** - Older versions for reference (limited availability)
+
+> 💡 **Tip:** Always refer to the documentation version that matches your installed `fundamental-ngx` version to ensure API accuracy.
+
 ## Legend
 
 ### Release Status
@@ -135,8 +158,25 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 
 > 🚫 **Angular 17 and lower:** These versions are no longer supported. Please migrate your application to the latest Angular version.
 
+### Migration Path
+1. **Check your current Angular version** - Run `ng version` in your project
+2. **Review the compatibility matrix** - Find the appropriate `fundamental-ngx` version
+3. **Check the documentation** - Switch to your target version's documentation using the version selector
+4. **Update Angular first** - Follow [Angular Update Guide](https://update.angular.io/)
+5. **Update fundamental-ngx** - Update to the corresponding version
+6. **Review breaking changes** - Check the release notes for any breaking changes
+7. **Test thoroughly** - Verify all components work as expected
+
 ## Additional Information
 
 - **Angular Version Support:** [Angular Release Schedule](https://angular.dev/reference/releases#actively-supported-versions)
 - **UI5 Web Components:** [Release Information](https://github.com/SAP/ui5-webcomponents/releases)
+- **fundamental-ngx Releases:** [GitHub Releases](https://github.com/SAP/fundamental-ngx/releases)
+- **Documentation:** [fundamental-ngx Docs](https://sap.github.io/fundamental-ngx/)
+- **Migration Guides:** Available in the documentation for each version
+
+### Special Notes
 - Version `0.12.*` was compiled with Angular 8 with IVY enabled and can be used by applications running Angular 8 or higher
+- For questions or issues, please visit our [GitHub Issues](https://github.com/SAP/fundamental-ngx/issues)
+- Join our community discussions on [GitHub Discussions](https://github.com/SAP/fundamental-ngx/discussions)
+
