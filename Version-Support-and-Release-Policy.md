@@ -31,6 +31,12 @@ Versions that have reached **End of Life**:
 - ❌ No longer receive any updates or fixes
 - 📦 Remain available on npm for legacy projects
 - ⚠️ Not recommended for new projects
+- 🔴 Includes versions supporting Angular major versions that are no longer in [Angular's active support or LTS](https://angular.dev/reference/releases#actively-supported-versions)
+
+**EOL Criteria:**
+- When the corresponding Angular major version reaches End of Life
+- When a version is superseded by a newer LTS version for the same Angular major
+- When critical dependencies are no longer maintained
 
 ## Release Cycle
 
