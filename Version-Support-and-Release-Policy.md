@@ -36,7 +36,7 @@ Versions that have reached **End of Life**:
 
 `fundamental-ngx` follows the UI5 Web Components release schedule:
 
-- 📅 **UI5 Web Components** typically releases in the **first week of each month**
+- 📅 **UI5 Web Components** typically [releases](https://github.com/UI5/webcomponents/issues/10568) in the **first week of each month**
 - 🚀 **fundamental-ngx** releases shortly after each UI5 Web Components release
 - 🔄 This ensures compatibility with the latest UI5 Web Components features and fixes
 - 🎯 **Angular major version** support is added as new Angular versions are released
