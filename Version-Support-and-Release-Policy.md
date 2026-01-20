@@ -1,5 +1,13 @@
 This document outlines the version support policy, release cycles, and compatibility matrix for `fundamental-ngx` with Angular and UI5 Web Components.
 
+> **TL;DR**
+> - ✅ **One LTS version per Angular major version** - receives critical fixes (security & regressions)
+> - 🚀 **Monthly releases** aligned with UI5 Web Components (first week of each month)
+> - 🔒 **LTS = Bug fixes only** | **Active Support = New features + fixes**
+> - ⏰ **Support ends** when Angular version reaches End of Life
+> - 📞 **Need help?** File issues on [GitHub](https://github.com/SAP/fundamental-ngx/issues) or contact the team (see [Contact Information](#contact-information))
+> - ⚠️ **Critical fix needed for non-LTS?** See [Exception Process](#exception-process-for-non-lts-versions)
+
 ## Table of Contents
 - [Support Policy](#support-policy)
 - [Bugs vs. Features: What Gets Fixed in LTS](#bugs-vs-features-what-gets-fixed-in-lts)
