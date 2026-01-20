@@ -25,6 +25,7 @@ Versions under **active support** receive:
 **One version per Angular major version** receives **LTS** with **critical fixes only**:
 - 🔒 Security vulnerability patches
 - 🐛 Regression fixes
+- Accessibility (TBD scope)
 
 **LTS Policy:** The latest `fundamental-ngx` version for each major Angular version that is in [Angular's LTS mode](https://angular.dev/reference/releases#actively-supported-versions) will receive LTS support.
 
