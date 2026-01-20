@@ -5,7 +5,7 @@ This document outlines the version support policy, release cycles, and compatibi
 > - 🚀 **Monthly releases** aligned with UI5 Web Components (first week of each month)
 > - 🔒 **LTS = Bug fixes only** | **Active Support = New features + fixes**
 > - ⏰ **Support ends** when Angular version reaches End of Life
-> - 📞 **Need help?** File issues on [GitHub](https://github.com/SAP/fundamental-ngx/issues) or contact the team (see [Contact Information](#contact-information))
+> - 📞 **Need help?** File issues on [GitHub](https://github.com/SAP/fundamental-ngx/issues)
 > - ⚠️ **Critical fix needed for non-LTS?** See [Exception Process](#exception-process-for-non-lts-versions)
 
 ## Table of Contents
@@ -33,11 +33,12 @@ Versions under **active support** receive:
 **One version per Angular major version** receives **LTS** with **critical fixes only**:
 - 🔒 Security vulnerability patches
 - 🐛 Regression fixes
-- Accessibility (TBD scope)
+- ♿ Accessibility fixes (critical issues affecting WCAG compliance)
 
 **LTS Policy:** The latest `fundamental-ngx` version for each major Angular version that is in [Angular's LTS mode](https://angular.dev/reference/releases#actively-supported-versions) will receive LTS support.
 
 ### End of Life (EOL)
+
 Versions that have reached **End of Life**:
 - ❌ No longer receive any updates or fixes
 - 📦 Remain available on npm for legacy projects
@@ -58,6 +59,7 @@ Versions that have reached **End of Life**:
 | **Security Issue** | Vulnerability that could be exploited | XSS in input component |
 | **Regression** | Previously working functionality now broken | Dialog stopped opening after update |
 | **Critical Bug** | Severe issue blocking core functionality | Component crashes, data loss |
+| **Accessibility (Critical)** | WCAG compliance issue preventing usage | Screen reader cannot access critical functionality |
 
 ### ❌ What We Don't Backport to LTS
 
@@ -67,6 +69,7 @@ Versions that have reached **End of Life**:
 | **Enhancement** | Improvement to existing functionality | Performance optimization, better UX |
 | **New Component** | Component that didn't exist before | New Carousel component |
 | **Non-Critical Bug** | Minor issues with workarounds | Visual inconsistency, edge case |
+| **Accessibility (Minor)** | Non-blocking accessibility improvements | Design improvement |
 
 ### Key Distinctions
 
@@ -105,9 +108,9 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 | fundamental-ngx | Angular Version | UI5 Web Components | Support Status |
 |-----------------|-----------------|-------------------|----------------|
 | **0.59.x** 🚧 | 21 | [version] | 🟢 PLANNED |
-| **0.58.x** 📍 ✅ | 20 | [2.18.1](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | 🟡 LTS (Last Angular 20 release) |
-| ~~**0.57.x**~~ ✅ | 20 | N.A. | ⚫ Superseded by 0.58.x |
-| **0.56.x** 📍 ✅ | 19.2 | N.A. | 🟡 LTS (Last Angular 19 release) |
+| **0.58.x** 📍🎉 | 20 | [2.18.1](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | 🟡 LTS (Last Angular 20 release) |
+| ~~**0.57.x**~~ | 20 | N.A. | ⚫ Superseded by 0.58.x |
+| **0.56.x** 📍🎉 | 19.2 | N.A. | 🟡 LTS (Last Angular 19 release) |
 | ~~**0.55.3**~~ | 19.2 | N.A. | ⚫ Superseded by 0.56.x |
 | ~~**0.55.y**~~ | 19 | N.A. | ⚫ Superseded by 0.56.x |
 
@@ -179,27 +182,20 @@ To switch between documentation versions:
 2. Look for the **version selector** in the **shellbar** (top navigation bar) on the **right side**
 3. Select your desired version from the dropdown menu
 
-### Available Documentation Versions
-
-Documentation is available for:
-- ✅ **Latest version** (default) - Always shows the most recent release
-- ✅ **Active support versions** - All versions receiving active development
-- ✅ **LTS versions** - Versions in long-term support mode
-- 📦 **Archived versions** - Older versions for reference (limited availability)
-
-> 💡 **Tip:** Always refer to the documentation version that matches your installed `fundamental-ngx` version to ensure API accuracy.
-
 ## Legend
 
 ### Release Status
-- ✅ **Released** - Available on npm
+
+- 🎉 **Released** - Available on npm
 - 🚧 **Planned** - Scheduled for upcoming release
 
 ### Version Markers
+
 - 📍 **Last release** for that Angular major version (LTS candidate)
 - 📌 **Final release** before major breaking changes
 
 ### Support Status
+
 - 🟢 **Active Support** - Full feature development and all fixes
 - 🟡 **LTS** - Critical fixes only (security & regressions) - **One version per Angular major**
 - 🔴 **End of Life** - No support provided
