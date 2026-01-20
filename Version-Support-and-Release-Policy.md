@@ -98,7 +98,7 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 |-----------------|-----------------|-------------------|----------------|
 | **0.59.x** 🚧 | 21 | [version] | 🟢 PLANNED |
 | **0.58.x** 📍 ✅ | 20 | [2.18.1](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | 🟡 LTS (Last Angular 20 release) |
-| **0.57.x** ✅ | 20 | N.A. | ⚫ Superseded by 0.58.x |
+| ~~**0.57.x**~~ ✅ | 20 | N.A. | ⚫ Superseded by 0.58.x |
 | **0.56.x** 📍 ✅ | 19.2 | N.A. | 🟡 LTS (Last Angular 19 release) |
 | ~~**0.55.3**~~ | 19.2 | N.A. | ⚫ Superseded by 0.56.x |
 | ~~**0.55.y**~~ | 19 | N.A. | ⚫ Superseded by 0.56.x |
