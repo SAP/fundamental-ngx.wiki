@@ -6,7 +6,6 @@ This document outlines the version support policy, release cycles, and compatibi
 > - 🔒 **LTS = Bug fixes only** | **Active Support = New features + fixes**
 > - ⏰ **Support ends** when Angular version reaches End of Life
 > - 📞 **Need help?** File issues on [GitHub](https://github.com/SAP/fundamental-ngx/issues)
-> - ⚠️ **Critical fix needed for non-LTS?** See [Exception Process](#exception-process-for-non-lts-versions)
 
 ## Table of Contents
 - [Support Policy](#support-policy)
