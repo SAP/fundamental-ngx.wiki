@@ -1,7 +1,6 @@
+## [Version Support and Release Policy](https://github.com/SAP/fundamental-ngx/wiki/Version-Support-and-Release-Policy)
 
 ## [Breaking Changes](https://github.com/SAP/fundamental-ngx/wiki/Breaking-Changes)
-
-## [Angular Version Support](https://github.com/SAP/fundamental-ngx/wiki/Angular-Versions-Support)
 
 ## [Supported Browsers](https://github.com/SAP/fundamental-ngx/wiki/Browser-Support)
 
