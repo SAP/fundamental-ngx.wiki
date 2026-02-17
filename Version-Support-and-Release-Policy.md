@@ -106,10 +106,11 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 
 | fundamental-ngx | Angular Version | UI5 Web Components | Support Status |
 |-----------------|-----------------|-------------------|----------------|
-| **0.60.0** 🚧 | 21 | [2.19.0](https://github.com/UI5/webcomponents/releases/tag/v2.19.0) | 🟢 PLANNED (END OF FEBRUARY) |
-| **0.59.1** 🎉 | 21 | [2.19.0](https://github.com/UI5/webcomponents/releases/tag/v2.19.0) | 🟢 ACTIVE |
-| ~~**0.59.0**~~  | 21 | [2.18.1](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | ⚫ Superseded by 0.59.1 |
-| **0.58.x** 📍🎉 | 20 | [2.18.1](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | 🟡 LTS (Last Angular 20 release) |
+| **0.61.0** 🚧 | 21 | 2.20.0 | 🟢 PLANNED (BEGINNING OF MARCH) |
+| **0.60.0** 🎉 | 21 | [2.19.x](https://github.com/UI5/webcomponents/releases/tag/v2.19.0) | 🟢 ACTIVE |
+| ~~**0.59.1**~~ | 21 | [2.19.x](https://github.com/UI5/webcomponents/releases/tag/v2.19.0) | ⚫ Superseded by 0.60.x |
+| ~~**0.59.0**~~  | 21 | [2.18.x](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | ⚫ Superseded by 0.59.1 |
+| **0.58.x** 📍🎉 | 20 | [2.18.x](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | 🟡 LTS (Last Angular 20 release) |
 | ~~**0.57.x**~~ | 20 | N.A. | ⚫ Superseded by 0.58.x |
 | **0.56.x** 📍🎉 | 19.2 | N.A. | 🟡 LTS (Last Angular 19 release) |
 | ~~**0.55.3**~~ | 19.2 | N.A. | ⚫ Superseded by 0.56.x |
