@@ -109,7 +109,7 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 | **0.62.0** 🚧 | 21 | TBD | 🟢 PLANNED (MIDDLE OF MARCH) |
 | **0.61.0** 🎉 | 21 | [2.20.x](https://github.com/UI5/webcomponents/releases/tag/v2.20.0) | 🟢 ACTIVE  |
 | ~~**0.60.x**~~ | 21 | [2.19.x](https://github.com/UI5/webcomponents/releases/tag/v2.19.0) | ⚫ Superseded by 0.61.x |
-| ~~**0.59.x**~~  | 21 | [2.18.x](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | ⚫ Superseded by 0.60.x |
+| ~~**0.59.x**~~  | 21 | [2.18.x](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | ⚫ Superseded by 0.61.x |
 | **0.58.x** 📍🎉 | 20 | [2.18.x](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | 🟡 LTS (Last Angular 20 release) |
 | ~~**0.57.x**~~ | 20 | N.A. | ⚫ Superseded by 0.58.x |
 | **0.56.x** 📍🎉 | 19.2 | N.A. | 🟡 LTS (Last Angular 19 release) |
