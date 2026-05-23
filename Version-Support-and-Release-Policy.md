@@ -108,6 +108,7 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 |-----------------|-----------------|-------------------|----------------|
 | **0.64.0** 🚧 | 22 | TBD | 🟢 PLANNED (August) |
 | **0.63.0** 🚧 | 21 | TBD | 🟢 PLANNED (Beginning of June) |
+| **0.62.2** 🎉 | 21 | [2.22.x](https://github.com/UI5/webcomponents/releases/tag/v2.21.0) | 🟢 ACTIVE |
 | **0.62.0** 🎉 | 21 | [2.21.x](https://github.com/UI5/webcomponents/releases/tag/v2.21.0) | 🟢 ACTIVE |
 | ~~**0.61.0**~~  | 21 | [2.20.x](https://github.com/UI5/webcomponents/releases/tag/v2.20.0) | ⚫ Superseded by 0.62.x  |
 | ~~**0.60.x**~~ | 21 | [2.19.x](https://github.com/UI5/webcomponents/releases/tag/v2.19.0) | ⚫ Superseded by 0.62.x |
