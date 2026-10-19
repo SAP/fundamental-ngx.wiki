@@ -110,7 +110,7 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 | ~~**0.64.3**~~ | 22 | [2.26.x](https://github.com/UI5/webcomponents/releases/tag/v2.26.0) | ⚫ Superseded by 0.65.x |
 | ~~**0.64.1**~~ | 22 | [2.25.x](https://github.com/UI5/webcomponents/releases/tag/v2.25.0) | ⚫ Superseded by 0.65.x |
 | ~~**0.64.0**~~ | 22 | [2.24.x](https://github.com/UI5/webcomponents/releases/tag/v2.24.0) | ⚫ Superseded by 0.65.x |
-| **0.63.1** 📍 | 21 | [2.24.x](https://github.com/UI5/webcomponents/releases/tag/v2.24.0) | 🟡 LTS (Last Angular 21 release)  |
+| **0.63.2** 📍 | 21 | [2.24.x](https://github.com/UI5/webcomponents/releases/tag/v2.24.0) | 🟡 LTS (Last Angular 21 release)  |
 | ~~**0.63.0**~~  | 21 | [2.23.x](https://github.com/UI5/webcomponents/releases/tag/v2.23.0) | ⚫ Superseded by 0.63.x  |
 | ~~**0.62.4**~~  | 21 | [2.22.x](https://github.com/UI5/webcomponents/releases/tag/v2.22.0) | ⚫ Superseded by 0.63.x |
 | ~~**0.62.0**~~  | 21 | [2.21.x](https://github.com/UI5/webcomponents/releases/tag/v2.21.0) | ⚫ Superseded by 0.63.x |
