@@ -124,8 +124,8 @@ For the latest UI5 Web Components release schedule, see the [UI5 Web Components 
 <details>
   <summary><strong>Older Versions (Limited or No Support)</strong></summary>
 
-| fundamental-ngx | Angular Version | Support Status |
-|-----------------|-----------------|----------------|
+| fundamental-ngx | Angular Version | UI5 Web Components | Support Status |
+|-----------------|-----------------|--------------------|----------------|
 | ~~**0.58.x**~~| 20 | [2.18.x](https://github.com/UI5/webcomponents/releases/tag/v2.18.1) | 🔴 End of Life (Last Angular 20 release) |
 | ~~**0.57.x**~~ | 20 | N.A. | ⚫ Superseded by 0.58.x |
 | ~~**0.56.x**~~ | 19.2 | N.A. | 🔴 End of Life (Last Angular 19 release) |
